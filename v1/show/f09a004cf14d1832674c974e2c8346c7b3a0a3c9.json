@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "NOVA Remix",
+  "apple_collection_id": "1872438725",
+  "erzeugt_am": "2026-11-29T00:28:03+00:00",
+  "folgen": [
+    {
+      "guid": "prx_322_6fcd3aa2-1bb4-4ed6-a693-40e12757aa70_15450",
+      "audio_url": "https://dovetail.prxu.org/322/nova-remix/6fcd3aa2-1bb4-4ed6-a693-40e12757aa70/NOVA_Remix_The_Battle_to_Beat_Malaria_Audio_A_FINAL.wav_01.mp3",
+      "pfad": "/v1/episode/4982db88bcbd4bbbe2b1634a8d2035835429fd16.json",
+      "titel": "Battle to Beat Malaria",
+      "veroeffentlicht": "2026-05-12T10:00:00+00:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "How scientists developed a new malaria vaccine to protect children worldwide.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3"
+    }
+  ]
+}

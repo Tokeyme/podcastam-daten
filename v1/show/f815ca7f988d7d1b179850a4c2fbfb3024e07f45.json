@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "The Thoughtful Travel Podcast",
+  "apple_collection_id": "1269489189",
+  "erzeugt_am": "2026-11-29T00:28:03+00:00",
+  "folgen": [
+    {
+      "guid": "317f8fb6-78f1-49d9-a36a-b4ba0036c5c3",
+      "audio_url": "https://traffic.omny.fm/d/clips/6efc4c6b-15e2-4db8-8c29-a7ba00789602/e9ed44d0-116a-47da-a617-a7ba007991d6/317f8fb6-78f1-49d9-a36a-b4ba0036c5c3/audio.mp3?utm_source=Podcast&in_playlist=efc73303-b81c-4c70-8ef4-a7ba007991e0",
+      "pfad": "/v1/episode/06c66f3293133b3119c842714752542d8fab4544.json",
+      "titel": "402 Ireland: Chats with Locals",
+      "veroeffentlicht": "2026-09-03T03:23:33+00:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "Local insights, unique traditions, and cultural stories from across Ireland.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3"
+    }
+  ]
+}

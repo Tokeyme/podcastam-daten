@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "Travel with Rick Steves",
+  "apple_collection_id": "79063354",
+  "erzeugt_am": "2026-11-29T00:28:03+00:00",
+  "folgen": [
+    {
+      "guid": "http://podcasts.ricksteves.com/feeds/pgm839_pod.mp3",
+      "audio_url": "https://www.podtrac.com/pts/redirect.mp3/podcasts.ricksteves.com/feeds/pgm839_pod.mp3",
+      "pfad": "/v1/episode/fd32dbc0f5889a179039ddeedcaac04cdff2dc48.json",
+      "titel": "839 Circumambulating with Nicos; South Pacific Islands",
+      "veroeffentlicht": "2026-09-05T00:00:00+00:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "Exploring South Pacific islands and the profound philosophy of travel with two experts.",
+      "clips_anzahl": 4,
+      "clips_art": "mp3"
+    }
+  ]
+}

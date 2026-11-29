@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "Condé Nast Traveller Podcast",
+  "apple_collection_id": "1537556562",
+  "erzeugt_am": "2026-11-29T00:28:03+00:00",
+  "folgen": [
+    {
+      "guid": "c698b39a-a6fd-11ed-ad2e-0344c381498f",
+      "audio_url": "https://traffic.megaphone.fm/CNE4270242350.mp3",
+      "pfad": "/v1/episode/7cf9753eb21bbf4c17dab71b0af394a5fa905be3.json",
+      "titel": "Escape Routes: Rewilding Argentina",
+      "veroeffentlicht": "2023-02-07T15:40:23+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Exploring Argentina's massive rewilding efforts to restore damaged ecosystems.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3_suche"
+    }
+  ]
+}

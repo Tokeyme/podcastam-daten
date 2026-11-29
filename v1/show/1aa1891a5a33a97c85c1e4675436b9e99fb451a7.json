@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "The Travel Diaries",
+  "apple_collection_id": "1471130008",
+  "erzeugt_am": "2026-11-29T00:28:03+00:00",
+  "folgen": [
+    {
+      "guid": "6a2ae0a9479dfe546faad8f3",
+      "audio_url": "https://sphinx.acast.com/p/acast/s/thetraveldiaries/e/6a2ae0a9479dfe546faad8f3/media.mp3",
+      "pfad": "/v1/episode/0ee6f3f356651e41330f93d9d3be26c52ddb6d2d.json",
+      "titel": "Sir Michael Palin returns",
+      "veroeffentlicht": "2026-06-16T03:30:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Sir Michael Palin returns to discuss his recent journeys to Nigeria, Iraq, and beyond.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3_suche"
+    }
+  ]
+}

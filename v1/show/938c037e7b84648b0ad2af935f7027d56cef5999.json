@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "Science Times",
+  "apple_collection_id": "120316173",
+  "erzeugt_am": "2026-11-29T00:28:03+00:00",
+  "folgen": [
+    {
+      "guid": "http://podcasts.nytimes.com/podcasts/2015/04/07/science/07chickens_redjunglefowlcrowing/RedJunglefowlRoosterCrow.mp3",
+      "audio_url": "http://podcasts.nytimes.com/podcasts/2015/04/07/science/07chickens_redjunglefowlcrowing/RedJunglefowlRoosterCrow.mp3",
+      "pfad": "/v1/episode/ef4a58664a3b2c87cefcd2556d748a8ed6162d0e.json",
+      "titel": "Crowing of a Red Junglefowl",
+      "veroeffentlicht": "2015-04-07T00:00:00-04:00",
+      "clips": false,
+      "kapitel": true,
+      "einzeiler": "A brief expression of gratitude opens the episode.",
+      "clips_anzahl": 0,
+      "clips_art": null
+    }
+  ]
+}
