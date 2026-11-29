@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "The Upgraded Points Podcast",
+  "apple_collection_id": "1807133164",
+  "erzeugt_am": "2026-11-29T11:49:24+00:00",
+  "folgen": [
+    {
+      "guid": "0ac08674-58f3-4f3a-a532-905af98c484d",
+      "audio_url": "https://media.transistor.fm/3d022d88/9ee79bdc.mp3",
+      "pfad": "/v1/episode/968976a99b99cdf30b2d227268d4096a4392d689.json",
+      "titel": "What We've Been Up To: Boston, Barcelona, Rome, and a Solar Eclipse Cruise",
+      "veroeffentlicht": "2026-08-31T06:05:00-04:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "Travel stories from Boston, Barcelona, Rome, and a solar eclipse cruise.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3"
+    }
+  ]
+}
