@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "The Joy of Cooking Podcast",
+  "apple_collection_id": "1779376136",
+  "erzeugt_am": "2026-11-30T14:33:46+00:00",
+  "folgen": [
+    {
+      "guid": "ec44bf39-3489-4afd-880a-6d4b18ac66a9",
+      "audio_url": "https://cdn.simplecast.com/media/audio/transcoded/9844c320-cc49-4b2e-9fbc-a34531fadd85/69fbd02e-28c6-412e-a3bd-af22f9e611e1/episodes/audio/group/a2fbbfa5-09a4-46ce-9a63-a1604fc09aec/group-item/2e5c151f-b501-4fc1-9390-c76583f8a09c/128_default_tc.mp3?aid=rss_feed&feed=_XcpUebj",
+      "pfad": "/v1/episode/16bdfceb6ae2212a8c6ef4b68cc9c724b8dc43d3.json",
+      "titel": "Arnab Chakladar on Upcoming Book Contemporary Indian Cooking",
+      "veroeffentlicht": "2026-08-05T12:00:00+00:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "Arnab Chakladar discusses contemporary Indian cooking and home kitchen stories.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3"
+    }
+  ]
+}

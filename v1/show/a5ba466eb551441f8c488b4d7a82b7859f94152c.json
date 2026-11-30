@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "Royal Caribbean Blog Podcast",
+  "apple_collection_id": "685427740",
+  "erzeugt_am": "2026-11-30T14:33:46+00:00",
+  "folgen": [
+    {
+      "guid": "https://www.royalcaribbeanblog.com/episodes/Episode0624-09-02-26.mp3",
+      "audio_url": "https://www.royalcaribbeanblog.com/episodes/Episode0624-09-02-26.mp3",
+      "pfad": "/v1/episode/51b20cac822469b5f15f8c86f2364ec99e2a33ad.json",
+      "titel": "The truth about hurricane season",
+      "veroeffentlicht": "2026-09-02T13:15:03-04:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "Everything you need to know about cruising during the peak of hurricane season.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3"
+    }
+  ]
+}

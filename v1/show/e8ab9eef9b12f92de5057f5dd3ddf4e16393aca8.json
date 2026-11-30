@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "Travel Goals Podcast",
+  "apple_collection_id": "1492482231",
+  "erzeugt_am": "2026-11-30T14:33:46+00:00",
+  "folgen": [
+    {
+      "guid": "a5f1925c-0ee6-401b-9efe-38a93b77f50e",
+      "audio_url": "https://traffic.libsyn.com/secure/travelgoalspodcast/Travel_Goals_E87_-_FINAL_MIX_-_Tagged.mp3?dest-id=1679195",
+      "pfad": "/v1/episode/27ff7f3fbca21fa3e378b711af40cda8ced09170.json",
+      "titel": "Pack your bags - Here's where we're going next on Travel Goals",
+      "veroeffentlicht": "2026-08-27T10:40:00+00:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "Preview of upcoming travel destinations on the Travel Goals podcast.",
+      "clips_anzahl": 2,
+      "clips_art": "mp3"
+    }
+  ]
+}
