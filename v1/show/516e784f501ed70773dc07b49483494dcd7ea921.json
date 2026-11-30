@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "Three Ingredients",
+  "apple_collection_id": "1718609910",
+  "erzeugt_am": "2026-11-30T21:00:18+00:00",
+  "folgen": [
+    {
+      "guid": "substack:post:190142932",
+      "audio_url": "https://api.substack.com/feed/podcast/190142932/9d64607378af5f1377e0e9ced40e72e0.mp3",
+      "pfad": "/v1/episode/861689215925abcdc06227ad95744cf6b826fdd4.json",
+      "titel": "Live with Three Ingredients at the Ojai Food & Wine Festival 2026",
+      "veroeffentlicht": "2026-03-06T21:20:12+00:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "Food festivals, hospitality, and farm-fresh produce from the Ojai Food & Wine Festival",
+      "clips_anzahl": 3,
+      "clips_art": "mp3"
+    }
+  ]
+}

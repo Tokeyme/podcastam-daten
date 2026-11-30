@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "The Fantastic History Of Food",
+  "apple_collection_id": "1470375638",
+  "erzeugt_am": "2026-11-30T21:00:18+00:00",
+  "folgen": [
+    {
+      "guid": "https://api.spreaker.com/episode/74682401",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/74682401/sublime_beefsteaks_finalepisode.mp3",
+      "pfad": "/v1/episode/3a4f483903b7d8afc7609836b78e6cf39b2e74c1.json",
+      "titel": "The Sublime Society of Beefsteaks",
+      "veroeffentlicht": "2026-08-28T03:35:01+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "The rise and fall of London's most exclusive and eccentric steak-loving dining club.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3_suche"
+    }
+  ]
+}
