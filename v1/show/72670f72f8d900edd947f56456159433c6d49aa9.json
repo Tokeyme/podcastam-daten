@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "The Dave Chang Show",
+  "apple_collection_id": "1375877915",
+  "erzeugt_am": "2026-12-04T02:54:50+00:00",
+  "folgen": [
+    {
+      "guid": "2f409636-a74c-11f1-b498-2f63c7e235c6",
+      "audio_url": "https://chrt.fm/track/DE611C/traffic.megaphone.fm/GLT8741096552.mp3",
+      "pfad": "/v1/episode/800ba6191ec6f3aaddc2af25494ca8c9c40e4c85.json",
+      "titel": "Money and Gambling It Away with Joe House and Cousin Sal",
+      "veroeffentlicht": "2026-09-03T10:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Dave Chang, Joe House, and Cousin Sal talk wealth, wallets, and gambling habits.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3_suche"
+    }
+  ]
+}

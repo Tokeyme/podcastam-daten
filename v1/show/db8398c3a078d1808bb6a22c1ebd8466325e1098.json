@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "SOMM TV wine & food",
+  "apple_collection_id": "1470283431",
+  "erzeugt_am": "2026-12-04T02:54:50+00:00",
+  "folgen": [
+    {
+      "guid": "https://www.podomatic.com/podcasts/sommtv/episodes/2026-08-21T08_24_41-07_00",
+      "audio_url": "https://pdcn.co/e/sommtv.podomatic.com/enclosure/2026-08-21T08_24_41-07_00.mp3?_=1787325887.17854800",
+      "pfad": "/v1/episode/f0910dc5c779ceb079c155bcf4311fcf33a4e316.json",
+      "titel": "Episode 298: The mother of all Harvest Festivals",
+      "veroeffentlicht": "2026-08-21T15:24:41+00:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "Inside Mexico's oldest winery for an ancient, multi-day harvest festival celebration",
+      "clips_anzahl": 5,
+      "clips_art": "mp3"
+    }
+  ]
+}

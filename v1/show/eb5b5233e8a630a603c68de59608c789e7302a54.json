@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "The Pioneer Woman",
+  "apple_collection_id": "1623412008",
+  "erzeugt_am": "2026-12-04T02:54:50+00:00",
+  "folgen": [
+    {
+      "guid": "ae775601-87e3-4806-af26-0bd6bcbcfb64",
+      "audio_url": "https://sphinx.acast.com/p/open/s/64e692ceaa19f10011954c2e/e/ae775601-87e3-4806-af26-0bd6bcbcfb64/media.mp3",
+      "pfad": "/v1/episode/3880a0613b321f032c8078bf474de74cce5bd893.json",
+      "titel": "Feeding Cows, Feeding Cowboys",
+      "veroeffentlicht": "2023-05-03T07:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Ree Drummond prepares hearty ranch meals including French dip sandwiches and baked fudge.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3_suche"
+    }
+  ]
+}

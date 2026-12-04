@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "The Coffee Podcast",
+  "apple_collection_id": "1046421064",
+  "erzeugt_am": "2026-12-04T02:54:50+00:00",
+  "folgen": [
+    {
+      "guid": "1f9cf555-f2eb-4a7f-a1ea-a646a091b306",
+      "audio_url": "https://anchor.fm/s/fb957030/podcast/play/96560856/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-0-3%2Fb9ee7909-a3bd-72d3-d0ad-4dfbb591dbe2.mp3",
+      "pfad": "/v1/episode/1f05ce106bb6976a7929c611369c6a49c0d089cf.json",
+      "titel": "2025 Announcement",
+      "veroeffentlicht": "2025-01-04T08:00:00+00:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "The Coffee Podcast faces an extended hiatus ahead of its tenth anniversary.",
+      "clips_anzahl": 1,
+      "clips_art": "mp3"
+    }
+  ]
+}

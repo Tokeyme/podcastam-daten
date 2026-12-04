@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "Food Junkies Podcast",
+  "apple_collection_id": "1547705773",
+  "erzeugt_am": "2026-12-04T02:54:50+00:00",
+  "folgen": [
+    {
+      "guid": "aa651277-1cb6-4ece-8173-0b208eaa891d",
+      "audio_url": "https://traffic.libsyn.com/secure/foodjunkies/292_episode.mp3?dest-id=2520758",
+      "pfad": "/v1/episode/a9bcde12ce3523166809222205edbbb9211a8adf.json",
+      "titel": "Episode 292: Lucy Loch | Food Addiction in Older Adults - What New Research Reveals",
+      "veroeffentlicht": "2026-08-27T18:10:00+00:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "New research explores food addiction in older adults and its gender disparities.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3"
+    }
+  ]
+}

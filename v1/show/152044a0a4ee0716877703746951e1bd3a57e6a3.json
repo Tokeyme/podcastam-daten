@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "Wine Enthusiast Podcast",
+  "apple_collection_id": "1168716155",
+  "erzeugt_am": "2026-12-04T02:54:50+00:00",
+  "folgen": [
+    {
+      "guid": "1cc1eb59-eb3b-4b79-93cd-00e88a44dd0e",
+      "audio_url": "https://api.riverside.com/hosting-analytics/media/c5829cf73812b7699083b097cc75b3c8e14a6abe29f6fbbfd0f183031023f9b2/eyJlcGlzb2RlSWQiOiIxY2MxZWI1OS1lYjNiLTRiNzktOTNjZC0wMGU4OGE0NGRkMGUiLCJwb2RjYXN0SWQiOiIzYTc1ZDQ1NS1jZDgwLTQyZjUtYThiNy0zNTk0ZGJmMWFiNTIiLCJhY2NvdW50SWQiOiI2OTgzOGFmYTkyMGYyMjEyN2ZhODg1MzkiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmE4ZGVlZDhkOWIwNGJmY2RlYjY2NGYxL3dpbmUtZW50aHVzaWFzdC1wb2RjYXN0LWNvbXBvc2VyLTIwMjYtOC0yNV9fMjEtMzYtNTYubXAzIn0=.mp3",
+      "pfad": "/v1/episode/cedbb33ffe243e714dac06c986f0bf7f7209c0ea.json",
+      "titel": "Episode 223: The New Age of Wine Has Begun—Just Ask the SuperVinoBros",
+      "veroeffentlicht": "2026-08-26T12:45:00+00:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "Twin brothers and creators SuperVinoBros discuss the new age of wine and social media.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3"
+    }
+  ]
+}

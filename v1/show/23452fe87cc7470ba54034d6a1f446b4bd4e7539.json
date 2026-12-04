@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "Good Food",
+  "apple_collection_id": "73331041",
+  "erzeugt_am": "2026-12-04T02:54:50+00:00",
+  "folgen": [
+    {
+      "guid": "ce9ee09a-cf5c-4f54-ac9d-2a17d23117e3",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/pds.cdnstream1.com/p/kcrw/good-food/grill-baby-grill/audio.mp3",
+      "pfad": "/v1/episode/b4f969a087d891147424693f6058d85806155a5f.json",
+      "titel": "Grill, Baby, Grill",
+      "veroeffentlicht": "2026-09-04T17:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Mastering backyard grilling with Noah Galuten and elevating everyday meals with…",
+      "clips_anzahl": 5,
+      "clips_art": "mp3_suche"
+    }
+  ]
+}

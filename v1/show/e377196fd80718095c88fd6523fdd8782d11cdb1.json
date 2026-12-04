@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "The \"Bon appétit\" Podcast",
+  "apple_collection_id": "6801584165",
+  "erzeugt_am": "2026-12-04T02:54:50+00:00",
+  "folgen": [
+    {
+      "guid": "ade3b178-0501-4e03-ba7e-bb63a6a5e6b7",
+      "audio_url": "https://anchor.fm/s/115e57228/podcast/play/124296719/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-23%2F430377940-44100-2-fe7d7eb752b52.mp3",
+      "pfad": "/v1/episode/199d9ae4763bd455db7b436d7cf106e2da5df605.json",
+      "titel": "Asturias Potatoes",
+      "veroeffentlicht": "2026-09-05T08:11:00+00:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "A family recipe for rustic Asturias Potatoes from northern Spain.",
+      "clips_anzahl": 2,
+      "clips_art": "mp3"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "Walk-In Talk Podcast",
+  "apple_collection_id": "1649630933",
+  "erzeugt_am": "2026-12-04T02:54:50+00:00",
+  "folgen": [
+    {
+      "guid": "1ba14cb7-ab55-4fee-ab81-88c14dcc7224",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/0e2b18b9-337a-4e08-b4d4-121f09ab6d54/Olivia_Episode.mp3?dest-id=5234855",
+      "pfad": "/v1/episode/05dd3978498d2d99d821c06f8660d0b97a05533a.json",
+      "titel": "Chef Olivia Giesler: The Kitchen Made More Sense",
+      "veroeffentlicht": "2026-09-04T01:45:00+00:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "Chef Olivia Giesler on switching from pre-med to leading Michelin-recognized kitchens.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3"
+    }
+  ]
+}

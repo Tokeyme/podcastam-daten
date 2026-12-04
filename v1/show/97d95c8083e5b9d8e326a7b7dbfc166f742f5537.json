@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "The Sourdough Podcast",
+  "apple_collection_id": "1439764868",
+  "erzeugt_am": "2026-12-04T02:54:50+00:00",
+  "folgen": [
+    {
+      "guid": "5b0099c72971145828bbe28e:5b0f1d95aa4a992a3c1be754:628c1710286eb1024856c5da",
+      "audio_url": "https://static1.squarespace.com/static/5b0099c72971145828bbe28e/t/629423fe99a94e79cef7495e/1653875804565/TSP+S3E15.mp3",
+      "pfad": "/v1/episode/1384020974179078f46b27ebb095a536dafb54f0.json",
+      "titel": "Elaine Boddy, Author of The Sourdough Whisperer",
+      "veroeffentlicht": "2022-05-30T02:27:34+00:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "Author Elaine Boddy discusses her approach to stress-free sourdough baking and new book.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3"
+    }
+  ]
+}

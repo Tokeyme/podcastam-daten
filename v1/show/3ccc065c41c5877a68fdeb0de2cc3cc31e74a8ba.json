@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "The Golden Hour Baking Podcast",
+  "apple_collection_id": "1826948882",
+  "erzeugt_am": "2026-12-04T02:54:50+00:00",
+  "folgen": [
+    {
+      "guid": "3e873dd3-4271-4921-a909-ce793e1422e7",
+      "audio_url": "https://content.rss.com/episodes/338677/2541678/the-golden-hour/2026_02_11_14_21_20_0ccedfb6-ffc6-466a-b07c-765070fa716f.mp3",
+      "pfad": "/v1/episode/b1f4c6dc1e6c59e874d7efb3800339956b73f1f5.json",
+      "titel": "Did you say Chocolate?",
+      "veroeffentlicht": "2026-02-11T17:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Everything you ever wanted to know about chocolate, just in time for Valentine's Day",
+      "clips_anzahl": 5,
+      "clips_art": "mp3_suche"
+    }
+  ]
+}
