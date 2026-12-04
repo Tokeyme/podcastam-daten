@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "Meet Me at the Wagon",
+  "apple_collection_id": "1685922373",
+  "erzeugt_am": "2026-12-04T18:09:46+00:00",
+  "folgen": [
+    {
+      "guid": "https://api.spreaker.com/episode/53711201",
+      "audio_url": "https://api.spreaker.com/download/episode/53711201/episode_1_v_2_finalcut.mp3",
+      "pfad": "/v1/episode/b822d8bae8e5a7ce29823a535d69634dffe172bb.json",
+      "titel": "Episode 1: A Sense of Place",
+      "veroeffentlicht": "2023-05-01T13:53:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Celebrating forty years of Perini Ranch Steakhouse through the history of Texas cattle…",
+      "clips_anzahl": 5,
+      "clips_art": "mp3_suche"
+    }
+  ]
+}

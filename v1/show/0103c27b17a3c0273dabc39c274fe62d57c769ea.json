@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "The Pub Trivia Group",
+  "apple_collection_id": "1548979818",
+  "erzeugt_am": "2026-12-04T18:09:46+00:00",
+  "folgen": [
+    {
+      "guid": "8cd628ca-d776-41b4-bddc-feaf783884b4",
+      "audio_url": "https://traffic.megaphone.fm/APO6300857340.mp3",
+      "pfad": "/v1/episode/ff90402cf842a656ff8d2d0caae76db8802d34c1.json",
+      "titel": "Game 174",
+      "veroeffentlicht": "2026-09-04T12:01:14+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Pub trivia game featuring rounds on common initials, acrostics, and a cross-country route.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3_suche"
+    }
+  ]
+}

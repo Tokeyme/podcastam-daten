@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "TRIVIA TIME",
+  "apple_collection_id": "1481728195",
+  "erzeugt_am": "2026-12-04T18:09:46+00:00",
+  "folgen": [
+    {
+      "guid": "18089ae0-d8c8-4061-b1df-de7a9117abe6",
+      "audio_url": "https://cdn.simplecast.com/media/audio/transcoded/3ddf52d3-1542-4752-9ef1-52ff7affda63/47dcc2b4-f956-4adf-ac55-26bf58109ce6/episodes/audio/group/77be2593-757a-4981-a43a-f76a7e18f5e7/group-item/c7c5288b-6056-49d3-abf1-350fe0c3d90d/128_default_tc.mp3?aid=rss_feed&feed=vxnHA4AZ",
+      "pfad": "/v1/episode/e6b5f52f2182f794af64d9a0c593d1583b262d20.json",
+      "titel": "Trivia Time Podcast 362",
+      "veroeffentlicht": "2026-09-01T07:00:00+00:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "Pub quiz covering grass, Dolly Parton, Pokemon, and oil-based connections.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3"
+    }
+  ]
+}

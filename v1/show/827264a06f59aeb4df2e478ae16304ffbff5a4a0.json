@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "Video Gamers Podcast",
+  "apple_collection_id": "1501880187",
+  "erzeugt_am": "2026-12-04T18:09:46+00:00",
+  "folgen": [
+    {
+      "guid": "53049c06-a806-11f1-a618-ff08287de0a2",
+      "audio_url": "https://traffic.megaphone.fm/AMGAC5686819811.mp3",
+      "pfad": "/v1/episode/5b783bf5465b0ac5c25306bcadc547527b829c51.json",
+      "titel": "[Deep Dive] The Outlast Trials [REMASTERED] - Gaming Podcast",
+      "veroeffentlicht": "2026-09-04T09:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "A deep dive into the chaotic, gory multiplayer horror experience of The Outlast Trials.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3_suche"
+    }
+  ]
+}

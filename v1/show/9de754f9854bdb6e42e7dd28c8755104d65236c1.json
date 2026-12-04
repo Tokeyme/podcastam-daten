@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "The Ultimate Trivia Podcast",
   "apple_collection_id": "1763829987",
-  "erzeugt_am": "2026-12-04T02:54:50+00:00",
+  "erzeugt_am": "2026-12-04T18:09:46+00:00",
   "folgen": [
+    {
+      "guid": "36d1e7af-953e-40d5-b8a9-307637bc0ca8",
+      "audio_url": "https://audio2.redcircle.com/episodes/95ad6a53-a522-4a56-94b0-a5b37d15409c/stream.mp3",
+      "pfad": "/v1/episode/8fc415d4542ffa9bdb9ccce0ea51f62c6ebde923.json",
+      "titel": "Seinfeld Trivia I (1st annual)📺🥨",
+      "veroeffentlicht": "2026-09-03T09:00:22+00:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "Friends compete in a high-stakes, 15-question trivia challenge all about Seinfeld.",
+      "clips_anzahl": 4,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "9f30d447-183c-4e6c-8d68-f42e85f30a56",
       "audio_url": "https://audio2.redcircle.com/episodes/eb6cbfbd-c3dc-4c47-a303-e62cc790812a/stream.mp3",
