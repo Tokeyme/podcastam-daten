@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "Operation: REDACTED",
+  "apple_collection_id": "6799788371",
+  "erzeugt_am": "2026-12-06T06:41:21+00:00",
+  "folgen": [
+    {
+      "guid": "6195ec98-015c-4add-95a5-1a54c81f21f9",
+      "audio_url": "https://anchor.fm/s/11446ba30/podcast/play/122051581/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-26%2F2659c58f-b2e0-7b72-def4-cf7ee705745a.mp3",
+      "pfad": "/v1/episode/f81b8869a445876aa6e71195ac66ba34220f0aad.json",
+      "titel": "S1Ep.1 | Operation: GOLDWATCH",
+      "veroeffentlicht": "2026-09-17T03:40:01+00:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "Five unlikely investigators gather in Cincinnati for a grim, secret Delta Green mission.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3"
+    }
+  ]
+}
