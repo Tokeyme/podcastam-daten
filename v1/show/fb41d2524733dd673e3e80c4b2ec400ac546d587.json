@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "Nerd Trivia",
+  "apple_collection_id": "1696521988",
+  "erzeugt_am": "2026-12-07T20:10:08+00:00",
+  "folgen": [
+    {
+      "guid": "ca08badc-9acc-4824-a894-11533a14c7e3",
+      "audio_url": "https://anchor.fm/s/e58b8748/podcast/play/73388147/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-6-14%2F839781e5-cead-4c22-8730-5e25713aa14e.mp3",
+      "pfad": "/v1/episode/9535aafa7a210daeef8f1de39e9b9d44dd216825.json",
+      "titel": "Nerd Trivia episode 10: Young Sheldon",
+      "veroeffentlicht": "2023-07-15T02:57:00+00:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "Test your knowledge on the hit sitcom Young Sheldon with a trivia quiz.",
+      "clips_anzahl": 2,
+      "clips_art": "mp3"
+    }
+  ]
+}

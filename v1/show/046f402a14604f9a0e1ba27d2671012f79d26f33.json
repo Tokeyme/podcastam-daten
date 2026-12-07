@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "America's Pop Culture Trivia Show with Joe Parisi",
+  "apple_collection_id": "1445875677",
+  "erzeugt_am": "2026-12-07T20:10:08+00:00",
+  "folgen": [
+    {
+      "guid": "041cdf10-4a9b-42c8-aa17-ff918e66844b",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/americaspopculturetriviashow/228_trivia.mp3?dest-id=924254",
+      "pfad": "/v1/episode/4698b574fb5dda11e7a7a015a7019ca5bf183e1f.json",
+      "titel": "228 - General Pop Culture Trivia, Music Trivia, and TV Trivia",
+      "veroeffentlicht": "2026-08-27T04:10:00+00:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "Test your knowledge with pop culture, music, and television trivia questions.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3"
+    }
+  ]
+}

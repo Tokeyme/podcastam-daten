@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "The Official Red Chip Poker Podcast",
+  "apple_collection_id": "1047430562",
+  "erzeugt_am": "2026-12-07T20:10:08+00:00",
+  "folgen": [
+    {
+      "guid": "bc9653f6-5187-4cfb-8c8b-15893abdf283",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/redchippoker/S8E18_Audio.mp3?dest-id=314030",
+      "pfad": "/v1/episode/add160ba3a482db80ee282389a94b87dff2dec35.json",
+      "titel": "A Novel Poker Play: Shoving With A Capped Range · S8E18",
+      "veroeffentlicht": "2026-09-01T12:00:00+00:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "Why poker solvers aggressively shove with a capped range in three-bet pots.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3"
+    }
+  ]
+}

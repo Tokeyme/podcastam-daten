@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "Between Two Cairns",
+  "apple_collection_id": "1645352624",
+  "erzeugt_am": "2026-12-07T20:10:08+00:00",
+  "folgen": [
+    {
+      "guid": "https://pinecast.com/guid/df835ea9-efbd-4204-99f9-6c8a7913e884",
+      "audio_url": "https://pinecast.com/listen/df835ea9-efbd-4204-99f9-6c8a7913e884.mp3?source=rss&ext=asset.mp3",
+      "pfad": "/v1/episode/2cb0dfee0097a01f834d0c1325d87f9e32ca5f8c.json",
+      "titel": "S5E33 - Cabinet of Curiosities",
+      "veroeffentlicht": "2026-09-03T12:00:00+00:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "A review of Cabinet of Curiosities, a mouse-scaled trifold dungeon crawl for MouseRitter.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3"
+    }
+  ]
+}
