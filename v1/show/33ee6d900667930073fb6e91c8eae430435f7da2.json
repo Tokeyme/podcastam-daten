@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "Get Played",
+  "apple_collection_id": "1466286684",
+  "erzeugt_am": "2026-12-08T20:28:45+00:00",
+  "folgen": [
+    {
+      "guid": "gid://art19-episode-locator/V0/69jyaCkO7QMAp9n2MywHlxEJPUPiR-qsb2QtseBy_cA",
+      "audio_url": "https://s.gum.fm/s-6542d6b4252913c3a874655f/prfx.byspotify.com/e/rss.art19.com/episodes/4d6ab4b9-5cff-46f7-aa66-65099f3f44ab.mp3?rss_browser=BAhJIg9Qb2RjYXN0c0FNBjoGRVQ%3D--c9d0f227393eba43755ba678b9790bd53109b948",
+      "pfad": "/v1/episode/8b63f4807922dbeacb572375f0390909501a9c42.json",
+      "titel": "Video Game Anthology Collections",
+      "veroeffentlicht": "2026-08-31T08:00:00+00:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "The hosts discuss video game anthologies, compilations, and retro game collections.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3"
+    }
+  ]
+}

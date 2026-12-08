@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "Trivia Time!",
+  "apple_collection_id": "1550346276",
+  "erzeugt_am": "2026-12-08T20:28:45+00:00",
+  "folgen": [
+    {
+      "guid": "f1e970a6-d550-4bb5-876b-bce899e8b902",
+      "audio_url": "https://anchor.fm/s/49102810/podcast/play/39643135/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-09-01%2Fe5f37f8847a6fff620f10e5ce55c6fc9.m4a",
+      "pfad": "/v1/episode/f8eba3a60dd7d150f34cbb62f599d931476a6d47.json",
+      "titel": "8 Minute General Knowledge Trivia - Episode 22",
+      "veroeffentlicht": "2021-09-01T05:10:52+00:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "Test your knowledge with twenty general trivia questions in eight minutes.",
+      "clips_anzahl": 3,
+      "clips_art": "aac"
+    }
+  ]
+}

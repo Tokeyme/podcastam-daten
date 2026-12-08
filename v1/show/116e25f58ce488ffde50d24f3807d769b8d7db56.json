@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "MTGGoldfish Podcast",
+  "apple_collection_id": "956638541",
+  "erzeugt_am": "2026-12-08T20:28:45+00:00",
+  "folgen": [
+    {
+      "guid": "030c220a-c83c-4963-bfe1-729e34defae0",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/podcast.mtggoldfish.com/2e6a4e98-fcd7-42ea-956d-7eabeab0eba4/mtggoldfish_podcast_603_IsCommanderComingToArenaBadForCommander.mp3",
+      "pfad": "/v1/episode/fa8ea80ce0204b79c5329bb377f4ed57f1796db4.json",
+      "titel": "Is Commander Coming to Arena Bad for Commander?",
+      "veroeffentlicht": "2026-08-31T22:09:30+00:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "Discussing Commander on Arena, Zeta playtest boosters, Panama Canal shipping delays, and…",
+      "clips_anzahl": 5,
+      "clips_art": "mp3"
+    }
+  ]
+}
