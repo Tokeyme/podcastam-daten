@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "The Sports Gossip Show",
+  "apple_collection_id": "1769969236",
+  "erzeugt_am": "2026-12-10T01:52:37+00:00",
+  "folgen": [
+    {
+      "guid": "4b6fba77-9a46-4ffd-93e5-635cce15e006",
+      "audio_url": "https://anchor.fm/s/116982d3c/podcast/play/125123222/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-2%2F431072576-44100-2-3af7f677f92dd.mp3",
+      "pfad": "/v1/episode/d344278093b8ee6be1b227252e2e4e2c3582d928.json",
+      "titel": "All the juiciest college football gossip you need before Week 1 with Jessica Smetana and Lucy Rohden",
+      "veroeffentlicht": "2026-09-03T10:00:00+00:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "College football gossip and week one preview with guests Jessica Smetana and Lucy Rohden",
+      "clips_anzahl": 5,
+      "clips_art": "mp3"
+    }
+  ]
+}

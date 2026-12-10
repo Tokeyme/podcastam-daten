@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "This Was SportsCenter",
+  "apple_collection_id": "1896859339",
+  "erzeugt_am": "2026-12-10T01:52:37+00:00",
+  "folgen": [
+    {
+      "guid": "e557c4b0-5b63-11f1-a782-53a113ca3c37",
+      "audio_url": "https://www.podtrac.com/pts/redirect.mp3/traffic.megaphone.fm/ESP5448472058.mp3",
+      "pfad": "/v1/episode/d111139073ba32665b1e19c24b98e3f9d2a61798.json",
+      "titel": "This Was SportsCenter: Craig Kilborn - Season 1, Ep. 6",
+      "veroeffentlicht": "2026-07-03T10:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Rich Eisen is joined by Craig Kilborn for the season finale of This Was SportsCenter.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3_suche"
+    }
+  ]
+}

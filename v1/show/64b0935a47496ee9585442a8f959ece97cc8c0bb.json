@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "Spittin Chiclets",
   "apple_collection_id": "1112425552",
-  "erzeugt_am": "2026-12-08T20:28:45+00:00",
+  "erzeugt_am": "2026-12-10T01:52:37+00:00",
   "folgen": [
     {
       "guid": "2f193bef-5e64-4f6e-8b73-ced98e0bed53",
@@ -25,6 +25,18 @@
       "clips": false,
       "kapitel": true,
       "einzeiler": "Spittin' Chiclets breaks down the Atlantic Division preview with special guests and…",
+      "clips_anzahl": 0,
+      "clips_art": null
+    },
+    {
+      "guid": "6e752b73-9474-4c78-886f-fd6ae300e637",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/landmark-dynamic.barstoolsports.com/stream/v2/NMLaU1rmbbFaxFaFeah9LfDQ/audio.mp3?v=2&etag=eccbc87e",
+      "pfad": "/v1/episode/baff35deeec0bb357a11c652fe4b57056f05f848.json",
+      "titel": "Spittin' Chiclets Episode 667: Featuring Jody Shelley, Colby Armstrong, Spencer Carbery, & Sunny Mehta",
+      "veroeffentlicht": "2026-09-01T10:07:19+00:00",
+      "clips": false,
+      "kapitel": true,
+      "einzeiler": "Spittin' Chicklets delivers hockey talk with Jody Shelley, Colby Armstrong, and guests.",
       "clips_anzahl": 0,
       "clips_art": null
     }

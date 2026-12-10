@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "NFL Live",
+  "apple_collection_id": "1042028608",
+  "erzeugt_am": "2026-12-10T01:52:37+00:00",
+  "folgen": [
+    {
+      "guid": "f6d9ce32-b365-11f0-8267-c343b7214252",
+      "audio_url": "https://www.podtrac.com/pts/redirect.mp3/traffic.megaphone.fm/ESP5864351784.mp3",
+      "pfad": "/v1/episode/46d7b64924f6e035ecd4b382f62efe755cac2637.json",
+      "titel": "Less than a Week to go!",
+      "veroeffentlicht": "2026-09-03T04:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "NFL season kickoff is less than a week away with major team updates and preview analysis.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3_suche"
+    }
+  ]
+}

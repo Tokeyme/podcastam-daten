@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "The Ringer NBA Show",
+  "apple_collection_id": "1109271715",
+  "erzeugt_am": "2026-12-10T01:52:37+00:00",
+  "folgen": [
+    {
+      "guid": "d0a59ba2-a800-11f1-9448-f3946c4d1479",
+      "audio_url": "https://pdst.fm/e/traffic.megaphone.fm/GLT9340161105.mp3",
+      "pfad": "/v1/episode/6bdb49f0cbb48ea1a10d94a9c544481cba83b9ea.json",
+      "titel": "NBA Drops Hammer on the Clippers. Plus, the Western Conference Hierarchy",
+      "veroeffentlicht": "2026-09-04T01:34:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Breaking down the NBA offseason drama and the Western Conference power rankings",
+      "clips_anzahl": 3,
+      "clips_art": "mp3_suche"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "The Joy of Baseball Podcast",
+  "apple_collection_id": "6800480918",
+  "erzeugt_am": "2026-12-10T01:52:37+00:00",
+  "folgen": [
+    {
+      "guid": "substack:post:213752014",
+      "audio_url": "https://api.substack.com/feed/podcast/213752014/5c6c9b6c149c0f411e837f514d237dd3.mp3",
+      "pfad": "/v1/episode/e19a826fd1b4f930a5b6d00a4a7f3028b1524cba.json",
+      "titel": "The Joy of Storytelling with Ken Burns",
+      "veroeffentlicht": "2026-09-01T19:00:28+00:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "Filmmaker Ken Burns shares his lifelong passion for baseball and memories of Buck O'Neill.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3"
+    }
+  ]
+}
