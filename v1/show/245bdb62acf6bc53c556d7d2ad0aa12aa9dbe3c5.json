@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "The Daily",
   "apple_collection_id": "1200361736",
-  "erzeugt_am": "2026-12-12T23:01:32+00:00",
+  "erzeugt_am": "2026-12-13T12:35:58+00:00",
   "folgen": [
+    {
+      "guid": "efd34c19-80b3-4a7f-a5c3-c22c1bbf2c12",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/56ffdefa-73ec-426c-bd7c-41e39fea212c/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=56ffdefa-73ec-426c-bd7c-41e39fea212c&feed=Sl5CSM3S",
+      "pfad": "/v1/episode/04e8306569a358a97aa02b0fb3a0479830b9ff3f.json",
+      "titel": "Sarah Huckabee Sanders Says MAGA Isn’t Dead",
+      "veroeffentlicht": "2026-12-12T11:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Arkansas Governor Sarah Huckabee Sanders on the future of the Republican party and MAGA.",
+      "clips_anzahl": 4,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "657707df-b84a-4835-af8d-d04c7cda4e2c",
       "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/61a2969e-d107-405b-9ce5-ab96d16ea7cc/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=61a2969e-d107-405b-9ce5-ab96d16ea7cc&feed=Sl5CSM3S",

@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Hotel Matze",
   "apple_collection_id": "1168045239",
-  "erzeugt_am": "2026-12-12T23:01:32+00:00",
+  "erzeugt_am": "2026-12-13T12:35:58+00:00",
   "folgen": [
+    {
+      "guid": "a993e2a40657a4a21586b173f01ad145",
+      "audio_url": "https://audio.podigee-cdn.net/2673579-m-06af5664bdd409e65dc5fd12fe7fc76c.mp3?source=feed",
+      "pfad": "/v1/episode/a48903076e960f931ccd20e9ed03e3be19cbbde7.json",
+      "titel": "Richard David Precht (2026) –  Verlernen wir das Denken?",
+      "veroeffentlicht": "2026-12-09T16:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Richard David Precht über den Tod seines Vaters, Kultur und die Krise der Demokratie",
+      "clips_anzahl": 3,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "bed309fb4be08062d933efd9e235713b",
       "audio_url": "https://audio.podigee-cdn.net/2648658-m-dfbdbd8117c8a57ea866b0c6d3727c01.mp3?source=feed",

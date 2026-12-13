@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Apokalypse & Filterkaffee",
   "apple_collection_id": "1505993848",
-  "erzeugt_am": "2026-12-12T23:01:32+00:00",
+  "erzeugt_am": "2026-12-13T12:35:58+00:00",
   "folgen": [
+    {
+      "guid": "b0eeca24913d77dd7858df6aa68f3ec5",
+      "audio_url": "https://audio.podigee-cdn.net/2673244-m-70094ece078ab51e6560e826599ea84e.mp3?source=feed",
+      "pfad": "/v1/episode/2d2e098b89542b5aa577837a8a3dc06f88a397c9.json",
+      "titel": "Presseklub: Was die Siegmund-Wahl für die Republik bedeutet",
+      "veroeffentlicht": "2026-12-12T04:01:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Die politische Lage nach der Wahl des ersten AfD-Ministerpräsidenten.",
+      "clips_anzahl": 2,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "f5cf2a3e323bd8907a64b15c25c729ca",
       "audio_url": "https://audio.podigee-cdn.net/2646369-m-6b01a6bc3710b13c2a46960ceb071d0a.mp3?source=feed",

@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "The Joe Rogan Experience",
   "apple_collection_id": "360084272",
-  "erzeugt_am": "2026-12-12T23:01:32+00:00",
+  "erzeugt_am": "2026-12-13T12:35:58+00:00",
   "folgen": [
+    {
+      "guid": "62b8337a-f4f4-11f1-94ab-ffd1bba9fe2e",
+      "audio_url": "https://traffic.megaphone.fm/GLT9590839885.mp3",
+      "pfad": "/v1/episode/62191abd2687d6127ca29964b13dd28b048f7ede.json",
+      "titel": "JRE MMA Show #190 with Arman Tsarukyan",
+      "veroeffentlicht": "2026-12-11T18:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Arman Tsarukyan on his elite MMA career, back surgery, and path to the title.",
+      "clips_anzahl": 1,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "8ea2bc8c-df8a-11f1-b646-13979babfcd7",
       "audio_url": "https://traffic.megaphone.fm/GLT2131296942.mp3",

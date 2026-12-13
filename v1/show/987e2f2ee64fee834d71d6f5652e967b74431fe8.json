@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "RONZHEIMER.",
   "apple_collection_id": "1700432142",
-  "erzeugt_am": "2026-12-12T23:01:32+00:00",
+  "erzeugt_am": "2026-12-13T12:35:58+00:00",
   "folgen": [
+    {
+      "guid": "b3712013e8b44ac9ebbec5bce9cb1358",
+      "audio_url": "https://audio.podigee-cdn.net/2677054-m-06f82b7244807fe954dc3c1704bceb45.mp3?source=feed",
+      "pfad": "/v1/episode/d8d766c464b729ae8cef6279aba8568095bf3940.json",
+      "titel": "Es beginnt: Der Staat gegen die AfD. Mit Wolfgang Schmidt",
+      "veroeffentlicht": "2026-12-12T03:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Was eine AfD-Regierung in Sachsen-Anhalt praktisch verändern kann und wo Grenzen liegen",
+      "clips_anzahl": 4,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "6cc19830f495f396071724c552aa563c",
       "audio_url": "https://audio.podigee-cdn.net/2650840-m-4bb1b5654085e2b498af55f8af540fd0.mp3?source=feed",
