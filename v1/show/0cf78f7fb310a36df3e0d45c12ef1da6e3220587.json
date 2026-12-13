@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "The Money with Katie Show",
+  "apple_collection_id": "1589146097",
+  "erzeugt_am": "2026-12-12T23:01:32+00:00",
+  "folgen": [
+    {
+      "guid": "c6458160-697a-11f0-9b9a-6fd81101d959",
+      "audio_url": "https://api.substack.com/feed/podcast/216185889/02dca06f5860997c938f56541cbf1987.mp3",
+      "pfad": "/v1/episode/57d99fa6864852a595b9a2d8ea717447f9020b8b.json",
+      "titel": "Curtain Call: All Stars Return to Talk Financial Independence, Fear, and Growth",
+      "veroeffentlicht": "2025-12-31T08:00:00+00:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "All-star guests return to discuss financial independence, shifting mindsets, and the…",
+      "clips_anzahl": 4,
+      "clips_art": "mp3"
+    }
+  ]
+}
