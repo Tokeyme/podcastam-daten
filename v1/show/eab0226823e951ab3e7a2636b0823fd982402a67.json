@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Lage der Nation - der Politik-Podcast aus Berlin",
   "apple_collection_id": "1092957894",
-  "erzeugt_am": "2026-12-13T12:35:58+00:00",
+  "erzeugt_am": "2026-12-14T07:09:49+00:00",
   "folgen": [
+    {
+      "guid": "dadddb59-6d4c-4f73-affe-571c7073df32",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/files.lagedernation.org/lagedernation/LdN506.mp3?ptm_source=feed&ptm_context=mp3&ptm_file=LdN506.mp3",
+      "pfad": "/v1/episode/78f19108f2afb6e53eaf9a9bba3ecacff014be8a.json",
+      "titel": "LdN506 Demokraten versagen: Rechtsextreme übernehmen das Ruder in Sachsen-Anhalt",
+      "veroeffentlicht": "2026-12-09T15:32:59+00:00",
+      "clips": false,
+      "kapitel": true,
+      "einzeiler": "Erster rechtsextremer Ministerpräsident, Krise der Autoindustrie und neue Energiegesetze",
+      "clips_anzahl": 0,
+      "clips_art": null
+    },
     {
       "guid": "8c0f0fbc-3ef7-4e3e-8619-58cf23b9db2c",
       "audio_url": "https://dts.podtrac.com/redirect.mp3/files.lagedernation.org/lagedernation/LdN502.mp3?ptm_source=feed&ptm_context=mp3&ptm_file=LdN502.mp3",

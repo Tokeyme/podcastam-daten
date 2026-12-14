@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "The Daily",
   "apple_collection_id": "1200361736",
-  "erzeugt_am": "2026-12-13T12:35:58+00:00",
+  "erzeugt_am": "2026-12-14T07:09:49+00:00",
   "folgen": [
+    {
+      "guid": "2d6af0cf-b6d0-4d28-987b-ce043005306d",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/550f8734-1e43-46e2-b6d7-641b09950f50/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=550f8734-1e43-46e2-b6d7-641b09950f50&feed=Sl5CSM3S",
+      "pfad": "/v1/episode/0ad7d8d114fb43585ecab2dd2835596e87e8561e.json",
+      "titel": "2026 Was the Year of …",
+      "veroeffentlicht": "2026-12-13T11:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "New York Times critics and reporters look back at the most defining moments of 2026.",
+      "clips_anzahl": 3,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "efd34c19-80b3-4a7f-a5c3-c22c1bbf2c12",
       "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/56ffdefa-73ec-426c-bd7c-41e39fea212c/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=56ffdefa-73ec-426c-bd7c-41e39fea212c&feed=Sl5CSM3S",

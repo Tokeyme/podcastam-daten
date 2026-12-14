@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Pivot",
   "apple_collection_id": "1073226719",
-  "erzeugt_am": "2026-12-13T12:35:58+00:00",
+  "erzeugt_am": "2026-12-14T07:09:49+00:00",
   "folgen": [
+    {
+      "guid": "2063417e-d47d-11f0-95d3-37b2863f73fc",
+      "audio_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5615500043.mp3",
+      "pfad": "/v1/episode/99d07e370ec545342bd9cb64e0c1fb6930113c6e.json",
+      "titel": "Microsoft’s AI Warning, Trump’s Ukraine Threat, and Guest Zohran Mamdani",
+      "veroeffentlicht": "2026-12-11T11:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Microsoft warns on AI, Trump threatens Ukraine aid, and NYC Mayor Zohran Mamdani joins.",
+      "clips_anzahl": 2,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "1fae2370-d47d-11f0-95d3-370b1889aa08",
       "audio_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP9100922179.mp3",

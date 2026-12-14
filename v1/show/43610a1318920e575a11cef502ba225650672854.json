@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "TRUE CRIME 187",
   "apple_collection_id": "1837481313",
-  "erzeugt_am": "2026-12-13T12:35:58+00:00",
+  "erzeugt_am": "2026-12-14T07:09:49+00:00",
   "folgen": [
+    {
+      "guid": "28dc1828-f4af-11f1-ae14-671d0e6906b2",
+      "audio_url": "https://traffic.megaphone.fm/TC1380275148.mp3",
+      "pfad": "/v1/episode/96c8a3c9b0283193ff10370793e5672bece604ee.json",
+      "titel": "#61 Das perfekte Versteck",
+      "veroeffentlicht": "2026-12-10T23:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Ein vermeintlicher Einbruchmord in den USA entpuppt sich als kaltblütiges Verbrechen.",
+      "clips_anzahl": 1,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "3f4da1f8-de8e-11f1-ae2c-5f5704a69182",
       "audio_url": "https://traffic.megaphone.fm/TC3401691425.mp3",

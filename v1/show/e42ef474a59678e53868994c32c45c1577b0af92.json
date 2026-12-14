@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Up First from NPR",
   "apple_collection_id": "1222114325",
-  "erzeugt_am": "2026-12-13T12:35:58+00:00",
+  "erzeugt_am": "2026-12-14T07:09:49+00:00",
   "folgen": [
+    {
+      "guid": "ccd6fa5d-895f-4d3f-bc7f-f8fcb27267c2",
+      "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/c6b37180-41b6-416e-8929-b345808433e0/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=c6b37180-41b6-416e-8929-b345808433e0&feed=HMwRVgVt&t=podcast&e=nx-s1-6075591&p=510318&d=1551&size=24823100",
+      "pfad": "/v1/episode/ee9afb725254989f1f1415a815ad58b3874099da.json",
+      "titel": "More Americans are dying from heat. NPR finds the U.S. underestimates the number",
+      "veroeffentlicht": "2026-12-13T08:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "An NPR investigation reveals that heat-related deaths in the U.S. are vastly undercounted.",
+      "clips_anzahl": 4,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "55804dad-9c7c-4f5a-a03f-efce19b35704",
       "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/5cf59a8c-184e-4c7b-9a75-db4ee1cac36d/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=5cf59a8c-184e-4c7b-9a75-db4ee1cac36d&feed=HMwRVgVt&t=podcast&e=nx-s1-6075893&p=510318&d=883&size=14140439",

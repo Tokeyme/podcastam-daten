@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "Das wahre Leben",
   "apple_collection_id": "1506781810",
-  "erzeugt_am": "2026-12-13T12:35:58+00:00",
+  "erzeugt_am": "2026-12-14T07:09:49+00:00",
   "folgen": [
     {
       "guid": "ffee8278-b4a9-49fe-a1ad-dcdc5d551c1a",
@@ -10,11 +10,11 @@
       "pfad": "/v1/episode/d8512071e6da7b9f5efebf417dad7256bfc9f176.json",
       "titel": "7 Jahre Angst vor meinem Stalker",
       "veroeffentlicht": "2026-11-01T06:00:00+01:00",
-      "clips": true,
+      "clips": false,
       "kapitel": true,
-      "einzeiler": "Isabella wurde jahrelang von einem Fremden gestalkt, der sich im Internet in sie…",
-      "clips_anzahl": 1,
-      "clips_art": "mp3"
+      "einzeiler": "Isabella wurde jahrelang von einem Fremden gestalkt, der sie auf Instagram gesehen hatte.",
+      "clips_anzahl": 0,
+      "clips_art": null
     }
   ]
 }

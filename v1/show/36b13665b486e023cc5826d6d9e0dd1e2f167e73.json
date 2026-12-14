@@ -2,8 +2,32 @@
   "schema_version": 1,
   "show": "Pod Save America",
   "apple_collection_id": "1192761536",
-  "erzeugt_am": "2026-12-13T12:35:58+00:00",
+  "erzeugt_am": "2026-12-14T07:09:49+00:00",
   "folgen": [
+    {
+      "guid": "audioboom-01a2671a-67aa-72ae-bccd-30b1b6bbf047",
+      "audio_url": "https://clrtpod.com/m/pscrb.fm/rss/p/mgln.ai/e/284/arttrk.com/p/CRMDA/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8991781.mp3?modified=1797026215&sid=5166624&source=rss",
+      "pfad": "/v1/episode/74023d28e510cd9680af3da8c6435db16a1b527c.json",
+      "titel": "The Super Unintelligence of Trump’s AI Policy",
+      "veroeffentlicht": "2026-12-13T10:55:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Kevin Roose breaks down NVIDIA, AI geopolitics, and the race toward superintelligence.",
+      "clips_anzahl": 1,
+      "clips_art": "mp3_suche"
+    },
+    {
+      "guid": "audioboom-01a26339-7656-7862-a901-00fd15e6c1cc",
+      "audio_url": "https://clrtpod.com/m/pscrb.fm/rss/p/mgln.ai/e/284/arttrk.com/p/CRMDA/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8991474.mp3?modified=1796961202&sid=5166624&source=rss",
+      "pfad": "/v1/episode/60b0c1fb084136b93db472c96585953950736ab0.json",
+      "titel": "Ossoff or OssON?",
+      "veroeffentlicht": "2026-12-11T10:55:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Analyzing political developments, early 2028 maneuvers, and AI safety legislation.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "audioboom-01a1d27a-deac-708b-bca1-8c61dbe0b640",
       "audio_url": "https://clrtpod.com/m/pscrb.fm/rss/p/mgln.ai/e/284/arttrk.com/p/CRMDA/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8976609.mp3?modified=1794541135&sid=5166624&source=rss",
