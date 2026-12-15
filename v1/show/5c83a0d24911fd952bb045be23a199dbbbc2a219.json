@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "故事FM",
   "apple_collection_id": "1256399960",
-  "erzeugt_am": "2026-12-14T07:09:49+00:00",
+  "erzeugt_am": "2026-12-15T06:21:43+00:00",
   "folgen": [
+    {
+      "guid": "56b140c6-0497-4c61-b9f3-8ce2cac83ea4",
+      "audio_url": "https://tk.wavpub.com/WPTK_Pd2U3hPRnaNFWOo8.m4a",
+      "pfad": "/v1/episode/529b6e72521660d21838fee991c4c34af3a6f9a8.json",
+      "titel": "E920.为了给儿子找工作，我跑遍了整个县城的工厂",
+      "veroeffentlicht": "2026-12-10T20:51:13+08:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "一位母亲多年来为患有脑神经发育障碍的儿子四处求职并最终找到合适工作的历程。",
+      "clips_anzahl": 3,
+      "clips_art": "aac"
+    },
     {
       "guid": "7f65777d-c4a0-4420-9ac5-5eb723e90638",
       "audio_url": "https://tk.wavpub.com/WPTK_vvbDy13gA7pQlO1C-48a40130f223.m4a",

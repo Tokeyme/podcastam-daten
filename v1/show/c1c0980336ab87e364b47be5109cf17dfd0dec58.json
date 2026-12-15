@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Apokalypse & Filterkaffee",
   "apple_collection_id": "1505993848",
-  "erzeugt_am": "2026-12-14T07:09:49+00:00",
+  "erzeugt_am": "2026-12-15T06:21:43+00:00",
   "folgen": [
+    {
+      "guid": "08b647cac467611fc1f54286718065ba",
+      "audio_url": "https://audio.podigee-cdn.net/2673248-m-d53f22b06c040d0ea4ce4c0b7c90295b.mp3?source=feed",
+      "pfad": "/v1/episode/cc4e0d92ed121aca0e17adc32c423a798529bd8f.json",
+      "titel": "Eisenkot für alle Fälle (mit Nikki Hassan-Nia)",
+      "veroeffentlicht": "2026-12-14T04:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Micky Beisenherz und Nikki Hassan-Nia besprechen die News des Tages.",
+      "clips_anzahl": 2,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "373e78527b64222695563b5d77002005",
       "audio_url": "https://audio.podigee-cdn.net/2673247-m-aef00ca2868550b2aa20394985adfb66.mp3?source=feed",
@@ -60,7 +72,7 @@
       "veroeffentlicht": "2026-11-12T04:00:00+00:00",
       "clips": true,
       "kapitel": false,
-      "einzeiler": "Markus Feldenkirchen und TikTok-Creator Levi Penel besprechen die Nachrichten des Tages.",
+      "einzeiler": "Markus Feldenkirchen und TikTok-Creator Levi Penell besprechen die Nachrichten des Tages.",
       "clips_anzahl": 4,
       "clips_art": "mp3_suche"
     },
@@ -96,7 +108,7 @@
       "veroeffentlicht": "2026-11-09T04:00:00+00:00",
       "clips": true,
       "kapitel": false,
-      "einzeiler": "Micky Beisenherz und Niki D'Agostino besprechen die Nachrichten der Woche.",
+      "einzeiler": "Micky Beisenherz und Nikki D'Agostino besprechen die Nachrichten der Woche.",
       "clips_anzahl": 3,
       "clips_art": "mp3_suche"
     },
@@ -204,7 +216,7 @@
       "veroeffentlicht": "2026-10-28T04:00:00+00:00",
       "clips": true,
       "kapitel": false,
-      "einzeiler": "Autor Philipp Oemke spricht über seinen Roman Papenburg, US-Wahlen und die 80er-Jahre.",
+      "einzeiler": "Autor Philipp Oehmke spricht über seinen Roman Papenburg, US-Wahlen und die 80er-Jahre.",
       "clips_anzahl": 4,
       "clips_art": "mp3_suche"
     },
@@ -264,7 +276,7 @@
       "veroeffentlicht": "2026-10-20T03:00:00+00:00",
       "clips": true,
       "kapitel": false,
-      "einzeiler": "Der tägliche Nachrichtenpodcast mit Jasmin Mbarek und Markus Feldenkirchen.",
+      "einzeiler": "Der tägliche Nachrichtenpodcast mit Yasmine M'Barek und Markus Feldenkirchen.",
       "clips_anzahl": 5,
       "clips_art": "mp3_suche"
     },

@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Meet the Press",
   "apple_collection_id": "74840240",
-  "erzeugt_am": "2026-12-14T07:09:49+00:00",
+  "erzeugt_am": "2026-12-15T06:21:43+00:00",
   "folgen": [
+    {
+      "guid": "410f4302-d4e7-4eb2-b13a-f6c03a3dc55a",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/WyZndMW35x3t79tHlknd/nbcnews.simplecastaudio.com/acc0d0ed-fc97-4807-aaea-60b44af42bbf/episodes/b5bd575f-29cf-439a-8d2d-b0b7770cf69e/audio/128/default.mp3?aid=rss_feed&awCollectionId=acc0d0ed-fc97-4807-aaea-60b44af42bbf&awEpisodeId=b5bd575f-29cf-439a-8d2d-b0b7770cf69e&feed=yf3E6y7x",
+      "pfad": "/v1/episode/f47f6be7f32328c13c3dcdb601995505c4050485.json",
+      "titel": "Dec. 13 – Zohran Mamdani, Rahm Emanuel and Thom Tillis",
+      "veroeffentlicht": "2026-12-13T15:20:58+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Exclusive interviews with Zohran Mamdani, Rahm Emanuel, and Thom Tillis on Meet the Press.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "3f3ed19e-ba36-4147-98f6-576391722ba9",
       "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/WyZndMW35x3t79tHlknd/nbcnews.simplecastaudio.com/acc0d0ed-fc97-4807-aaea-60b44af42bbf/episodes/a11b6111-391c-43d1-8f27-e09135108ca8/audio/128/default.mp3?aid=rss_feed&awCollectionId=acc0d0ed-fc97-4807-aaea-60b44af42bbf&awEpisodeId=a11b6111-391c-43d1-8f27-e09135108ca8&feed=yf3E6y7x",

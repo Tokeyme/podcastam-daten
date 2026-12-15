@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "RONZHEIMER.",
   "apple_collection_id": "1700432142",
-  "erzeugt_am": "2026-12-14T07:09:49+00:00",
+  "erzeugt_am": "2026-12-15T06:21:43+00:00",
   "folgen": [
+    {
+      "guid": "012a09cff6cfcb12f663e0faa1511146",
+      "audio_url": "https://audio.podigee-cdn.net/2678264-m-b06cd5c3792ddce4b1ed3e42bcd0f8bc.mp3?source=feed",
+      "pfad": "/v1/episode/313e3d4d542f4a377c7c82851d8b1a2505c9a753.json",
+      "titel": "Plötzlich große Angst im Kanzleramt / Putins unmenschlicher Kriegs-Plan",
+      "veroeffentlicht": "2026-12-14T03:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Schwesigs SPD-Kandidatur und Putins Krieg im Fokus der Berliner Politik",
+      "clips_anzahl": 1,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "8a5b9f1d89837de023b025538d03dbd1",
       "audio_url": "https://audio.podigee-cdn.net/2676577-m-5dfd18758c8db5603369aa29519727a0.mp3?source=feed",

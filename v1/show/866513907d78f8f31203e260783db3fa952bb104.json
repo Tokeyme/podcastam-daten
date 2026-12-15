@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Good Hang with Amy Poehler",
   "apple_collection_id": "1795483480",
-  "erzeugt_am": "2026-12-14T07:09:49+00:00",
+  "erzeugt_am": "2026-12-15T06:21:43+00:00",
   "folgen": [
+    {
+      "guid": "bac55584-e531-11f1-8d1d-1772ed87f78a",
+      "audio_url": "https://traffic.megaphone.fm/GLT4124467300.mp3",
+      "pfad": "/v1/episode/9ac5b5d02743fefd955ca16c9ae2f5924f56848f.json",
+      "titel": "Jimmy Kimmel",
+      "veroeffentlicht": "2026-12-08T11:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Jimmy Kimmel reflects on his legendary late-night career, childhood in Vegas, and art.",
+      "clips_anzahl": 3,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "3be7c346-a585-11f1-b239-cf35a1cf2a61",
       "audio_url": "https://traffic.megaphone.fm/GLT7375204565.mp3",
@@ -36,7 +48,7 @@
       "veroeffentlicht": "2026-10-27T10:00:00+00:00",
       "clips": true,
       "kapitel": false,
-      "einzeiler": "Actor Noah Wyle discusses his career, ER memories, and his new series The Pit.",
+      "einzeiler": "Actor Noah Wyle discusses his career, ER memories, and his new series The Pitt.",
       "clips_anzahl": 3,
       "clips_art": "mp3_suche"
     },

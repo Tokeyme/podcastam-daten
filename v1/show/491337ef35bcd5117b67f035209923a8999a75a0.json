@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Was bisher geschah - Geschichtspodcast",
   "apple_collection_id": "1733559978",
-  "erzeugt_am": "2026-12-14T07:09:49+00:00",
+  "erzeugt_am": "2026-12-15T06:21:43+00:00",
   "folgen": [
+    {
+      "guid": "6b1f071a76d914f8cf7863fa",
+      "audio_url": "https://sphinx.acast.com/p/open/s/68935df5eef665d629ba5e4c/e/6b1f071a76d914f8cf7863fa/media.mp3",
+      "pfad": "/v1/episode/a9864b21c56daca0ec42c567fba25bdf322940d2.json",
+      "titel": "#14 Keine Frau greift leichten Herzens zur Abtreibung",
+      "veroeffentlicht": "2026-12-13T23:05:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Wie Simone Veil das Recht auf Abtreibung in Frankreich erkämpfte",
+      "clips_anzahl": 4,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "6b1da1146eaf4b1df97f3109",
       "audio_url": "https://sphinx.acast.com/p/open/s/68935df5eef665d629ba5e4c/e/6b1da1146eaf4b1df97f3109/media.mp3",

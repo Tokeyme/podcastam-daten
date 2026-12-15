@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "ARD Presseclub",
   "apple_collection_id": "164775707",
-  "erzeugt_am": "2026-12-14T07:09:49+00:00",
+  "erzeugt_am": "2026-12-15T06:21:43+00:00",
   "folgen": [
+    {
+      "guid": "/be6ff8679f9ed9986a9e7b3bbed7f029",
+      "audio_url": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/12/13/5f64117e-4e9d-4ff8-83c3-afd4ae23f2d5/5f64117e-4e9d-4ff8-83c3-afd4ae23f2d5_MP3-128.mp3",
+      "pfad": "/v1/episode/8ca55fad9d20a8371a685f7a1e02f1642e06ab7c.json",
+      "titel": "Signal aus Magdeburg – Wie verändert der Rechtsruck den Westen?",
+      "veroeffentlicht": "2026-12-13T12:00:40+00:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "Wie der Wahlerfolg der AfD in Magdeburg den Westen und Europa verändert",
+      "clips_anzahl": 3,
+      "clips_art": "mp3"
+    },
     {
       "guid": "/fc3187ddbadfc515e38232d7c1f41d24",
       "audio_url": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/11/01/003cdfbe-d9ed-48aa-949e-c0d43be566e5/003cdfbe-d9ed-48aa-949e-c0d43be566e5_MP3-128.mp3",
