@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Morbid",
   "apple_collection_id": "1379959217",
-  "erzeugt_am": "2026-12-15T06:21:43+00:00",
+  "erzeugt_am": "2026-12-16T08:03:21+00:00",
   "folgen": [
+    {
+      "guid": "f3e7b38d-1467-4bb0-b659-846012a180cb",
+      "audio_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/d4d5c1a0-121c-450d-8aed-1ebd2f4dddf0/episodes/e1215360-29ac-4396-9620-54c2ac33253d/audio/128/default.mp3?aid=rss_feed&awCollectionId=d4d5c1a0-121c-450d-8aed-1ebd2f4dddf0&awEpisodeId=e1215360-29ac-4396-9620-54c2ac33253d&feed=ohmVlJZQ",
+      "pfad": "/v1/episode/ff33c6edc0909df5a44b8db298392d3e32cfaa7e.json",
+      "titel": "Leopold and Loeb: The Murder of Bobby Franks",
+      "veroeffentlicht": "2026-12-14T08:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "The 1924 kidnapping and murder of Bobby Franks by Nathan Leopold and Richard Loeb.",
+      "clips_anzahl": 3,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "d5e5de86-b660-4a4c-a6f7-4bebf037c1f8",
       "audio_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/d4d5c1a0-121c-450d-8aed-1ebd2f4dddf0/episodes/9ddef52a-526f-4dac-8173-2f3ae679df63/audio/128/default.mp3?aid=rss_feed&awCollectionId=d4d5c1a0-121c-450d-8aed-1ebd2f4dddf0&awEpisodeId=9ddef52a-526f-4dac-8173-2f3ae679df63&feed=ohmVlJZQ",

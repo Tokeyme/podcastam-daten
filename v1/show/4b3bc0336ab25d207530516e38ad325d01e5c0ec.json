@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "文化有限",
   "apple_collection_id": "1482731836",
-  "erzeugt_am": "2026-12-15T06:21:43+00:00",
+  "erzeugt_am": "2026-12-16T08:03:21+00:00",
   "folgen": [
+    {
+      "guid": "xmly_track_1040844047",
+      "audio_url": "https://tk.wavpub.com/WPTK_IYQnI5v6YNF2EdqS.m4a",
+      "pfad": "/v1/episode/ee8cad97ff0b89f50c80a26adf97c5031c2cd33b.json",
+      "titel": "Vol.365 乡土中国：剪不断理还乱，为什么我们总被人情困扰？",
+      "veroeffentlicht": "2026-12-15T07:00:00+08:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "重读费孝通《乡土中国》，在人情与现代制度的拉扯中理解中国人的行为逻辑。",
+      "clips_anzahl": 1,
+      "clips_art": "aac"
+    },
     {
       "guid": "xmly_track_1039142968",
       "audio_url": "https://tk.wavpub.com/WPTK_QStsG8LzpvpAkn19.m4a",

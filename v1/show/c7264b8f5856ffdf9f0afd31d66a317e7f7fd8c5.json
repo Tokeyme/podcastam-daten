@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "Tatort Kunst",
+  "apple_collection_id": "1704972975",
+  "erzeugt_am": "2026-12-16T08:03:21+00:00",
+  "folgen": [
+    {
+      "guid": "0247ee24-63e7-500d-aaa2-be5e7bc93748",
+      "audio_url": "https://podcast-mp3.dradio.de/podcast/2026/12/14/caspar_david_friedrich_wanderer_im_nebel_12_dlf_20261214_0600_2f69e98d.mp3?refId=tatort-kunst-102",
+      "pfad": "/v1/episode/77c375b160cf2d270a4210a6837d0cd84eebb434.json",
+      "titel": "Caspar David Friedrich – Wanderer im Nebel (1/2)",
+      "veroeffentlicht": "2026-12-14T06:00:00+01:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "Gibt es Zweifel am weltberühmten Wanderer über dem Nebelmeer?",
+      "clips_anzahl": 4,
+      "clips_art": "mp3"
+    }
+  ]
+}

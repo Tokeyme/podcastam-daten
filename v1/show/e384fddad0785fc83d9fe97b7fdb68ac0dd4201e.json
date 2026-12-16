@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "50+2 - Der Fussballpodcast mit Nico & Niklas",
   "apple_collection_id": "1581764540",
-  "erzeugt_am": "2026-12-15T06:21:43+00:00",
+  "erzeugt_am": "2026-12-16T08:03:21+00:00",
   "folgen": [
+    {
+      "guid": "487e7180-f7b6-11f1-b196-cb07f2753717",
+      "audio_url": "https://traffic.megaphone.fm/EYLHE2940518403.mp3",
+      "pfad": "/v1/episode/f5b733099c043b5deb08cd0131d1d106c1e0263d.json",
+      "titel": "SC Freiburg, erwecke den Leicester in dir! Bundesliga Rückblick 26/27, 13. Spieltag",
+      "veroeffentlicht": "2026-12-14T12:09:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Bundesliga-Rückblick auf den 13. Spieltag mit Analysen zu Bayern, BVB, Freiburg und Co.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "ce2c32f6-d6b7-11f1-a12b-c31ac56f7b97",
       "audio_url": "https://traffic.megaphone.fm/EYLHE4281628479.mp3",

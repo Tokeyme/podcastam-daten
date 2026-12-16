@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Dateline NBC",
   "apple_collection_id": "1464919521",
-  "erzeugt_am": "2026-12-15T06:21:43+00:00",
+  "erzeugt_am": "2026-12-16T08:03:21+00:00",
   "folgen": [
+    {
+      "guid": "1f2cb15f-07fc-4728-874b-04b4d81f16c8",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/WyZndMW35x3t79tHlknd/nbcnews.simplecastaudio.com/ae183fe2-c634-458a-93dd-5770f0676f77/episodes/243d5734-f75a-49fa-8e92-d7d954b9e147/audio/128/default.mp3?aid=rss_feed&awCollectionId=ae183fe2-c634-458a-93dd-5770f0676f77&awEpisodeId=243d5734-f75a-49fa-8e92-d7d954b9e147&feed=HL4TzgYC",
+      "pfad": "/v1/episode/55a63943f75bc6cfa9004c52bffe40203eff7fcf.json",
+      "titel": "Dateline Presents: The Jeweler",
+      "veroeffentlicht": "2026-12-14T11:00:00+00:00",
+      "clips": false,
+      "kapitel": false,
+      "einzeiler": "Preview of the Dateline podcast series The Jeweler.",
+      "clips_anzahl": 0,
+      "clips_art": null
+    },
     {
       "guid": "c7a3b70e-da05-42b6-85e4-b86620c03747",
       "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/WyZndMW35x3t79tHlknd/nbcnews.simplecastaudio.com/ae183fe2-c634-458a-93dd-5770f0676f77/episodes/c593b89b-e6a3-450a-bc33-447be956f234/audio/128/default.mp3?aid=rss_feed&awCollectionId=ae183fe2-c634-458a-93dd-5770f0676f77&awEpisodeId=c593b89b-e6a3-450a-bc33-447be956f234&feed=HL4TzgYC",

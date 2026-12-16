@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Apokalypse & Filterkaffee",
   "apple_collection_id": "1505993848",
-  "erzeugt_am": "2026-12-15T06:21:43+00:00",
+  "erzeugt_am": "2026-12-16T08:03:21+00:00",
   "folgen": [
+    {
+      "guid": "57fb7b0c36114eb6982b1ee444377e65",
+      "audio_url": "https://audio.podigee-cdn.net/2673249-m-e159c2a6d1bfc8f72386c930233704cf.mp3?source=feed",
+      "pfad": "/v1/episode/ddadaac0078db192252f2c1f81dbd018119a8106.json",
+      "titel": "Müllers Werk und Siegmunds Beitrag",
+      "veroeffentlicht": "2026-12-15T04:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Weihnachtsdinner im Wandel, VIP-Jets für die Regierung und Zoff um Parteispitzen.",
+      "clips_anzahl": 2,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "08b647cac467611fc1f54286718065ba",
       "audio_url": "https://audio.podigee-cdn.net/2673248-m-d53f22b06c040d0ea4ce4c0b7c90295b.mp3?source=feed",
