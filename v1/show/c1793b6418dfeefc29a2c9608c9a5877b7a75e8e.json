@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Streitkräfte und Strategien",
   "apple_collection_id": "252792204",
-  "erzeugt_am": "2026-12-16T08:03:21+00:00",
+  "erzeugt_am": "2026-12-19T13:44:00+00:00",
   "folgen": [
+    {
+      "guid": "17E1078AF89D11F174E2D4F5EF86AF40",
+      "audio_url": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1215/AU-20261215-1518-1000.mp3",
+      "pfad": "/v1/episode/17674ea66ca24f48c4877b6e37a66e3488a90e86.json",
+      "titel": "G20: Merz kontert Putin (mit Nico Lange)",
+      "veroeffentlicht": "2026-12-15T15:12:00+01:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "G20-Gipfel in Florida: Merz kritisiert Putin scharf und fordert härteres Vorgehen",
+      "clips_anzahl": 4,
+      "clips_art": "mp3"
+    },
     {
       "guid": "134378C8DF6311F17602D4F5EF86AF40",
       "audio_url": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1113/AU-20261113-1401-2300.mp3",

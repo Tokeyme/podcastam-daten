@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Copa TS",
   "apple_collection_id": "1703052768",
-  "erzeugt_am": "2026-12-16T08:03:21+00:00",
+  "erzeugt_am": "2026-12-19T13:44:00+00:00",
   "folgen": [
+    {
+      "guid": "84a50680850911a88f8eff8fae359441",
+      "audio_url": "https://audio.podigee-cdn.net/2672118-m-8d5c6a1bad7c2c5b4261383b85ac55d6.mp3?source=feed",
+      "pfad": "/v1/episode/3f1c362832d8a42fc231245762b5441ec8b8ba82.json",
+      "titel": "#156: The English-speaking guys - mit Chris Kramer",
+      "veroeffentlicht": "2026-12-14T22:51:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Tommi Schmitt und Christoph Kramer sprechen über Fußball, Friseure und die Bundesliga",
+      "clips_anzahl": 2,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "7e21f38211b9f2ad37c44ccc1ef12144",
       "audio_url": "https://audio.podigee-cdn.net/2630525-m-080995c1bc75402783f9abfff71c33f5.mp3?source=feed",

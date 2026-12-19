@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Up First from NPR",
   "apple_collection_id": "1222114325",
-  "erzeugt_am": "2026-12-16T08:03:21+00:00",
+  "erzeugt_am": "2026-12-19T13:44:00+00:00",
   "folgen": [
+    {
+      "guid": "6818b05d-d79c-4d2e-870c-5ebb5e91a162",
+      "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/83bfd95b-b427-4171-aca2-1ecda38b6599/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=83bfd95b-b427-4171-aca2-1ecda38b6599&feed=HMwRVgVt&t=podcast&e=nx-s1-6079599&p=510318&d=838&size=13420295",
+      "pfad": "/v1/episode/87e8fd78ad4d4e9e7cc29ef178a8a519e7102651.json",
+      "titel": "Trump Xi Meeting At G20, Comey Prosecution Fails Again, SCOTUS Ten Commandments",
+      "veroeffentlicht": "2026-12-15T10:58:13+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "G20 summit updates, a dismissed Comey case, and Supreme Court inaction on school laws",
+      "clips_anzahl": 5,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "4b2bb66e-f956-4124-baf0-41d756025c9e",
       "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/cb7146f2-dc9a-446a-b5f6-33d466b4e8e8/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=cb7146f2-dc9a-446a-b5f6-33d466b4e8e8&feed=HMwRVgVt&t=podcast&e=nx-s1-6077990&p=510318&d=849&size=13600017",
