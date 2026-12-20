@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Morbid",
   "apple_collection_id": "1379959217",
-  "erzeugt_am": "2026-12-20T02:14:43+00:00",
+  "erzeugt_am": "2026-12-20T12:09:02+00:00",
   "folgen": [
+    {
+      "guid": "494f12d7-257d-40b8-a00f-eb54d1548082",
+      "audio_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/d4d5c1a0-121c-450d-8aed-1ebd2f4dddf0/episodes/db071fb2-45ad-4359-8e45-d8b11bb37ecd/audio/128/default.mp3?aid=rss_feed&awCollectionId=d4d5c1a0-121c-450d-8aed-1ebd2f4dddf0&awEpisodeId=db071fb2-45ad-4359-8e45-d8b11bb37ecd&feed=ohmVlJZQ",
+      "pfad": "/v1/episode/5b3f176c50abe5476137e01dde131988bef3af71.json",
+      "titel": "Morbid Book Club with Chuck Wendig",
+      "veroeffentlicht": "2026-12-18T08:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Bestselling author Chuck Wendig talks horror, folklore, and his new novel The Calamities.",
+      "clips_anzahl": 3,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "f3e7b38d-1467-4bb0-b659-846012a180cb",
       "audio_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/d4d5c1a0-121c-450d-8aed-1ebd2f4dddf0/episodes/e1215360-29ac-4396-9620-54c2ac33253d/audio/128/default.mp3?aid=rss_feed&awCollectionId=d4d5c1a0-121c-450d-8aed-1ebd2f4dddf0&awEpisodeId=e1215360-29ac-4396-9620-54c2ac33253d&feed=ohmVlJZQ",

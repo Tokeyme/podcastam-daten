@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "潘吉Jenny告诉你|学英语聊美国",
   "apple_collection_id": "520986449",
-  "erzeugt_am": "2026-12-20T02:14:43+00:00",
+  "erzeugt_am": "2026-12-20T12:09:02+00:00",
   "folgen": [
+    {
+      "guid": "d3507ec5-83b7-5040-9576-9a9de96b76a0",
+      "audio_url": "https://media.pjjenny.com/audio/episodes/78820e53bcfff6b1eccac94147b061a40431322627e6b6f43d39de5266c57ea7.mp3",
+      "pfad": "/v1/episode/4bc11af3e5e80cc557a3bef595ac3b720cc4c6e8.json",
+      "titel": "2026年TikTok、Ins最火英语热梗，实在太好用了！",
+      "veroeffentlicht": "2026-12-18T11:24:21+08:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "盘点2026年美国社交媒体上最火爆的网络热梗与流行语。",
+      "clips_anzahl": 5,
+      "clips_art": "mp3"
+    },
     {
       "guid": "a900c39d-fb29-5e70-8ff0-f087b83c9fe1",
       "audio_url": "https://media.pjjenny.com/audio/pj.warrenbuffet.mp3",

@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "不开玩笑 Jokes Aside",
   "apple_collection_id": "1592646595",
-  "erzeugt_am": "2026-12-20T02:14:43+00:00",
+  "erzeugt_am": "2026-12-20T12:09:02+00:00",
   "folgen": [
+    {
+      "guid": "xmly_track_1042160292",
+      "audio_url": "https://tk.wavpub.com/WPTK_3jB5xNtCvx5Hx4xx.m4a",
+      "pfad": "/v1/episode/f8b728e9f0cbaca9f1e9f6377c4ab049d1412657.json",
+      "titel": "276.真是离了个大谱：聊聊离谱",
+      "veroeffentlicht": "2026-12-19T00:00:00+08:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "主播和嘉宾们齐聚一堂，分享了各自生活中遇到的各种离谱经历与趣事。",
+      "clips_anzahl": 3,
+      "clips_art": "aac"
+    },
     {
       "guid": "xmly_track_1040271415",
       "audio_url": "https://tk.wavpub.com/WPTK_IYX7A0tAYaqTMS28.m4a",
