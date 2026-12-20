@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Dateline NBC",
   "apple_collection_id": "1464919521",
-  "erzeugt_am": "2026-12-19T13:44:00+00:00",
+  "erzeugt_am": "2026-12-20T02:14:43+00:00",
   "folgen": [
+    {
+      "guid": "19db126d-2da4-406d-afbd-fdc165b8e456",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/WyZndMW35x3t79tHlknd/nbcnews.simplecastaudio.com/ae183fe2-c634-458a-93dd-5770f0676f77/episodes/aad01366-235b-49f0-b07f-9052355d986a/audio/128/default.mp3?aid=rss_feed&awCollectionId=ae183fe2-c634-458a-93dd-5770f0676f77&awEpisodeId=aad01366-235b-49f0-b07f-9052355d986a&feed=HL4TzgYC",
+      "pfad": "/v1/episode/a3d9b044c9ddd94a716bce3cc292b15d59431bed.json",
+      "titel": "Luigi Mangione's next chapter. John Ramsey talks about JonBenét. Plus, Keith Morrison's new podcast.",
+      "veroeffentlicht": "2026-12-17T12:42:52+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Luigi Mangione faces a state trial, and JonBenét Ramsey's father speaks out.",
+      "clips_anzahl": 2,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "fe46de86-52ee-4752-816e-8e17b0e69902",
       "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/WyZndMW35x3t79tHlknd/nbcnews.simplecastaudio.com/ae183fe2-c634-458a-93dd-5770f0676f77/episodes/e6d755fe-eef8-4ff2-b5f2-98a50e92449b/audio/128/default.mp3?aid=rss_feed&awCollectionId=ae183fe2-c634-458a-93dd-5770f0676f77&awEpisodeId=e6d755fe-eef8-4ff2-b5f2-98a50e92449b&feed=HL4TzgYC",

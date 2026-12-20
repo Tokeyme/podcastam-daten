@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Hotel Matze",
   "apple_collection_id": "1168045239",
-  "erzeugt_am": "2026-12-19T13:44:00+00:00",
+  "erzeugt_am": "2026-12-20T02:14:43+00:00",
   "folgen": [
+    {
+      "guid": "feb20dc71a1316087b3f25de58850207",
+      "audio_url": "https://audio.podigee-cdn.net/2681523-m-53a723bc9841b3d11d395abffb4ff790.mp3?source=feed",
+      "pfad": "/v1/episode/3e0a25238d7861cf147d943b71350305745810c2.json",
+      "titel": "Carolin Kebekus (2026) – Warum dürfen Frauen nicht richtig wütend sein?",
+      "veroeffentlicht": "2026-12-16T16:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Carolin Kebekus über Kontrollverlust, Mutterschaft und den Umgang mit weiblicher Wut",
+      "clips_anzahl": 2,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "a993e2a40657a4a21586b173f01ad145",
       "audio_url": "https://audio.podigee-cdn.net/2673579-m-06af5664bdd409e65dc5fd12fe7fc76c.mp3?source=feed",

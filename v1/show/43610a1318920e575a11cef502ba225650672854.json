@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "TRUE CRIME 187",
   "apple_collection_id": "1837481313",
-  "erzeugt_am": "2026-12-19T13:44:00+00:00",
+  "erzeugt_am": "2026-12-20T02:14:43+00:00",
   "folgen": [
+    {
+      "guid": "1880e264-fa14-11f1-a08c-f3371d1745ba",
+      "audio_url": "https://traffic.megaphone.fm/TC2657446465.mp3",
+      "pfad": "/v1/episode/341adb4bd9d9a5defd54724ac714a25ca5c5fe6d.json",
+      "titel": "#62 Macht GTA dich zum Mörder?",
+      "veroeffentlicht": "2026-12-17T23:00:00+00:00",
+      "clips": false,
+      "kapitel": false,
+      "einzeiler": "Der brutale Mord an einer schwangeren Frau führt zu einem perfiden Alibi-Betrug.",
+      "clips_anzahl": 0,
+      "clips_art": null
+    },
     {
       "guid": "28dc1828-f4af-11f1-ae14-671d0e6906b2",
       "audio_url": "https://traffic.megaphone.fm/TC1380275148.mp3",

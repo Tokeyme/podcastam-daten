@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "The Joe Rogan Experience",
   "apple_collection_id": "360084272",
-  "erzeugt_am": "2026-12-19T13:44:00+00:00",
+  "erzeugt_am": "2026-12-20T02:14:43+00:00",
   "folgen": [
+    {
+      "guid": "e6e1350e-faa6-11f1-a831-bfbcf18fe36b",
+      "audio_url": "https://traffic.megaphone.fm/GLT8696999775.mp3",
+      "pfad": "/v1/episode/95bda657602ebf1bcd8c28d10fc0b7c2589918a6.json",
+      "titel": "#2599 - Lucy Biggers",
+      "veroeffentlicht": "2026-12-18T18:00:00+00:00",
+      "clips": false,
+      "kapitel": false,
+      "einzeiler": "Former climate activist Lucy Biggers explains her shift from alarmism to realism.",
+      "clips_anzahl": 0,
+      "clips_art": null
+    },
     {
       "guid": "d094be70-f820-11f1-a55b-830b27c3ed42",
       "audio_url": "https://traffic.megaphone.fm/GLT7379383758.mp3",

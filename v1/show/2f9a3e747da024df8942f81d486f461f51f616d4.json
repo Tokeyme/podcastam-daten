@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Im Visier – Verbrecherjagd in Berlin und Brandenburg",
   "apple_collection_id": "1534270867",
-  "erzeugt_am": "2026-12-19T13:44:00+00:00",
+  "erzeugt_am": "2026-12-20T02:14:43+00:00",
   "folgen": [
+    {
+      "guid": "https://rbbmediapmdp-a.akamaihd.net/content/81/14/8114264a-ec93-41d6-aa6a-14a929b8082a/8114264a-ec93-41d6-aa6a-14a929b8082a_mp3-256kd.mp3",
+      "audio_url": "https://rbbmediapmdp-a.akamaihd.net/content/81/14/8114264a-ec93-41d6-aa6a-14a929b8082a/8114264a-ec93-41d6-aa6a-14a929b8082a_mp3-256kd.mp3",
+      "pfad": "/v1/episode/b90facc43915d3ca94ce8cad3f506555be1fdf48.json",
+      "titel": "Der Todesfotograf - Verabredung mit einem Killer",
+      "veroeffentlicht": "2026-12-19T00:00:00+01:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "Ein vermeintlicher Sexunfall entpuppt sich als gezielter Mord in Brandenburg.",
+      "clips_anzahl": 1,
+      "clips_art": "mp3"
+    },
     {
       "guid": "https://rbbmediapmdp-a.akamaihd.net/content/27/22/272214b5-bd3d-4a72-912a-9bec3c3df0b6/272214b5-bd3d-4a72-912a-9bec3c3df0b6_mp3-256kd.mp3",
       "audio_url": "https://rbbmediapmdp-a.akamaihd.net/content/27/22/272214b5-bd3d-4a72-912a-9bec3c3df0b6/272214b5-bd3d-4a72-912a-9bec3c3df0b6_mp3-256kd.mp3",

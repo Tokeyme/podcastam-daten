@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Was bisher geschah - Geschichtspodcast",
   "apple_collection_id": "1733559978",
-  "erzeugt_am": "2026-12-19T13:44:00+00:00",
+  "erzeugt_am": "2026-12-20T02:14:43+00:00",
   "folgen": [
+    {
+      "guid": "6b2580059b83123ef5c7d066",
+      "audio_url": "https://sphinx.acast.com/p/open/s/68935df5eef665d629ba5e4c/e/6b2580059b83123ef5c7d066/media.mp3",
+      "pfad": "/v1/episode/3af88adae7520b4d1acbdbdc0f4e8708b80d2d43.json",
+      "titel": "#19 Nach uns die Sintflut (Adventskalender 2026)",
+      "veroeffentlicht": "2026-12-18T23:05:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Die Geschichte hinter dem Zitat Nach uns die Sintflut und seine Bedeutung heute",
+      "clips_anzahl": 3,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "6b21b1e0ed7fde656e6b39fe",
       "audio_url": "https://sphinx.acast.com/p/open/s/68935df5eef665d629ba5e4c/e/6b21b1e0ed7fde656e6b39fe/media.mp3",

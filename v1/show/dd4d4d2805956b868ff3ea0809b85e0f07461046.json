@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "{ungeskriptet} - Der Meinungsfreiheit verpflichtet.",
   "apple_collection_id": "1623077169",
-  "erzeugt_am": "2026-12-19T13:44:00+00:00",
+  "erzeugt_am": "2026-12-20T02:14:43+00:00",
   "folgen": [
+    {
+      "guid": "f8ef9e64-fb07-11f1-8507-87d428a9da9c",
+      "audio_url": "https://traffic.megaphone.fm/UNGESKRIPTETMEDIAGMBH6592686379.mp3",
+      "pfad": "/v1/episode/ba7cc2ce1aa47db2319190fbdd32e3018886c6d9.json",
+      "titel": "#365 - „Es war ein Menschenversuch“ - Dr. Wolfgang Wodarg",
+      "veroeffentlicht": "2026-12-19T09:00:00+00:00",
+      "clips": false,
+      "kapitel": false,
+      "einzeiler": "Wolfgang Wodarg über Pharmaindustrie, Pandemien und die Rolle von Medien und WHO.",
+      "clips_anzahl": 0,
+      "clips_art": null
+    },
     {
       "guid": "4966c090-f4c1-11f1-b556-87579d180837",
       "audio_url": "https://traffic.megaphone.fm/UNGESKRIPTETMEDIAGMBH7175536980.mp3",
