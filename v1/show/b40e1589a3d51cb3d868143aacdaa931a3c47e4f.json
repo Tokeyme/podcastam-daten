@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "怡楽播客",
   "apple_collection_id": "1523249117",
-  "erzeugt_am": "2026-12-20T12:09:02+00:00",
+  "erzeugt_am": "2026-12-21T13:04:41+00:00",
   "folgen": [
+    {
+      "guid": "http://cdn.lizhi.fm/audio/2026/12/09/3250437639008531974_hd.mp3",
+      "audio_url": "https://tk.wavpub.com/WPTK_sYppZuUCpJVSibL6.mp3",
+      "pfad": "/v1/episode/9e8204ca0724c95eb31e79824e20b8540c1538b6.json",
+      "titel": "993.雪中往事",
+      "veroeffentlicht": "2026-12-10T00:00:02+08:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "漫谈关于雪的种种记忆，从交通出行到学生时代的雪仗与往事。",
+      "clips_anzahl": 5,
+      "clips_art": "mp3"
+    },
     {
       "guid": "http://cdn.lizhi.fm/audio/2026/12/06/3249880579297677830_hd.mp3",
       "audio_url": "https://tk.wavpub.com/WPTK_CVbQAuSmRee6KH9o.mp3",

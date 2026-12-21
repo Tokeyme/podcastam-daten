@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Was bisher geschah - Geschichtspodcast",
   "apple_collection_id": "1733559978",
-  "erzeugt_am": "2026-12-20T12:09:02+00:00",
+  "erzeugt_am": "2026-12-21T13:04:41+00:00",
   "folgen": [
+    {
+      "guid": "6b26e1c07e45eb86e0523a7b",
+      "audio_url": "https://sphinx.acast.com/p/open/s/68935df5eef665d629ba5e4c/e/6b26e1c07e45eb86e0523a7b/media.mp3",
+      "pfad": "/v1/episode/a42a87f9c5faffef04c049d3899138791e79bbf4.json",
+      "titel": "#20 Man sieht nur mit dem Herzen gut. Das Wesentliche ist für die Augen unsichtbar (Adventskalender 2026)",
+      "veroeffentlicht": "2026-12-19T23:05:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Die Geschichte hinter Antoine de Saint-Exupéry und seinem Werk Der kleine Prinz",
+      "clips_anzahl": 5,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "6b2580059b83123ef5c7d066",
       "audio_url": "https://sphinx.acast.com/p/open/s/68935df5eef665d629ba5e4c/e/6b2580059b83123ef5c7d066/media.mp3",

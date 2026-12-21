@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "大内密谈",
   "apple_collection_id": "657765158",
-  "erzeugt_am": "2026-12-20T12:09:02+00:00",
+  "erzeugt_am": "2026-12-21T13:04:41+00:00",
   "folgen": [
+    {
+      "guid": "http://cdn.lizhi.fm/audio/2026/12/17/3251857132143465990_hd.mp3",
+      "audio_url": "https://cdn.lizhi.fm/audio/2026/12/17/3251857132143465990_hd.mp3",
+      "pfad": "/v1/episode/95246e4507cf1a9d8f93e21a38cd6b4cedc688fa.json",
+      "titel": "vol.1456 小龙的隐秘往事/ 漫长诡异纠缠&亲人给我下料?",
+      "veroeffentlicht": "2026-12-17T21:00:00+08:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "从小到大的诡异遭遇，她认为背后是一场亲人策划的漫长阴谋。",
+      "clips_anzahl": 2,
+      "clips_art": "mp3"
+    },
     {
       "guid": "http://cdn.lizhi.fm/audio/2026/11/05/3244076558368236550_hd.mp3",
       "audio_url": "https://cdn.lizhi.fm/audio/2026/11/05/3244076558368236550_hd.mp3",

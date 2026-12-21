@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Was jetzt?",
   "apple_collection_id": "1279335230",
-  "erzeugt_am": "2026-12-20T12:09:02+00:00",
+  "erzeugt_am": "2026-12-21T13:04:41+00:00",
   "folgen": [
+    {
+      "guid": "5a382b56-1bde-4dc7-822b-050d6da40e93",
+      "audio_url": "https://zeitonline.simplecastaudio.com/b4b9795f-4b37-4d4f-bbfe-62b735703af8/episodes/ee29c2ee-b40c-414b-9b04-89c396729d54/audio/128/default.mp3?aid=rss_feed&awCollectionId=b4b9795f-4b37-4d4f-bbfe-62b735703af8&awEpisodeId=ee29c2ee-b40c-414b-9b04-89c396729d54&feed=Xtqjn37O",
+      "pfad": "/v1/episode/1a12430e12fb92298374bfb120dfb2b6597500d0.json",
+      "titel": "»Wer krank ist, ist krank« – gilt das bald nicht mehr?",
+      "veroeffentlicht": "2026-12-20T04:55:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Die geplante Teilkrankschreibung und Einblicke aus dem RE1 nach Frankfurt (Oder)",
+      "clips_anzahl": 3,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "1d9631a6-2b40-43a1-a272-0ddf7b992425",
       "audio_url": "https://zeitonline.simplecastaudio.com/b4b9795f-4b37-4d4f-bbfe-62b735703af8/episodes/538234b8-1145-4db7-9687-ed50bc74c134/audio/128/default.mp3?aid=rss_feed&awCollectionId=b4b9795f-4b37-4d4f-bbfe-62b735703af8&awEpisodeId=538234b8-1145-4db7-9687-ed50bc74c134&feed=Xtqjn37O",

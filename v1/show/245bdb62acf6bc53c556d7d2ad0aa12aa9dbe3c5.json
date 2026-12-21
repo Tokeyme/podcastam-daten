@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "The Daily",
   "apple_collection_id": "1200361736",
-  "erzeugt_am": "2026-12-20T12:09:02+00:00",
+  "erzeugt_am": "2026-12-21T13:04:41+00:00",
   "folgen": [
+    {
+      "guid": "e3d30fcf-258e-4c0a-b5f0-bd7458b8898e",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/ef97835c-5fb4-4610-b38c-8524484305e8/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=ef97835c-5fb4-4610-b38c-8524484305e8&feed=Sl5CSM3S",
+      "pfad": "/v1/episode/e2cb170ee9f5ae0697621d4dcfa3b437961fd399.json",
+      "titel": "This List Will Make Your Life Better in 2027",
+      "veroeffentlicht": "2026-12-20T11:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Small rituals and everyday joys to make life better",
+      "clips_anzahl": 3,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "88e32809-2996-4a11-9cad-7b67fa0ace32",
       "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/bf54f59a-d80f-465a-88ca-474a8dd1e040/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=bf54f59a-d80f-465a-88ca-474a8dd1e040&feed=Sl5CSM3S",

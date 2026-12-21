@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "The Big Picture",
   "apple_collection_id": "1439252196",
-  "erzeugt_am": "2026-12-20T12:09:02+00:00",
+  "erzeugt_am": "2026-12-21T13:04:41+00:00",
   "folgen": [
+    {
+      "guid": "c20780aa-fa86-11f1-94ea-677d31e232ab",
+      "audio_url": "https://traffic.megaphone.fm/GLT3299764990.mp3",
+      "pfad": "/v1/episode/a42adade2bbe65a6c8c3fab7e4a45b001d0eff2c.json",
+      "titel": "‘Avengers: Doomsday’ and ‘Dune: Part Three’ Are Here. It’s Dune3Day with Griffin Newman, David Sims, and Denis Villeneuve!",
+      "veroeffentlicht": "2026-12-18T03:27:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Breaking down Avengers: Doomsday and Dune: Part Three with guests and Denis Villeneuve.",
+      "clips_anzahl": 1,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "64854ca2-a58e-11f1-a240-a3cb283d5f16",
       "audio_url": "https://traffic.megaphone.fm/GLT3524771784.mp3",

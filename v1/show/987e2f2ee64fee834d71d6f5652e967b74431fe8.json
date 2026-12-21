@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "RONZHEIMER.",
   "apple_collection_id": "1700432142",
-  "erzeugt_am": "2026-12-20T12:09:02+00:00",
+  "erzeugt_am": "2026-12-21T13:04:41+00:00",
   "folgen": [
+    {
+      "guid": "9e9987998f5b1f31344db4c22216c196",
+      "audio_url": "https://audio.podigee-cdn.net/2685030-m-ca5026fdc7d3b91def8ad2a01d11e0d2.mp3?source=feed",
+      "pfad": "/v1/episode/0a41ded15ef709d939c311182321e217379b2695.json",
+      "titel": "Greift Putin uns früher an als gedacht? Mit Sönke Neitzel",
+      "veroeffentlicht": "2026-12-20T03:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Sönke Neitzel über die Gefahr eines russischen Angriffs und die Aufrüstung.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "e48403d3580fdfddf6d6562ad2203df8",
       "audio_url": "https://audio.podigee-cdn.net/2684553-m-c172452bd374574f079b09f018ec51b2.mp3?source=feed",
