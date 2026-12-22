@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Crime Junkie",
   "apple_collection_id": "1322200189",
-  "erzeugt_am": "2026-12-21T13:04:41+00:00",
+  "erzeugt_am": "2026-12-22T13:54:08+00:00",
   "folgen": [
+    {
+      "guid": "95ba6a2e-9cac-4501-9b86-f5ed63c8ee78",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/rsv.simplecastaudio.com/ec74d48c-cbf1-4764-923e-7d584dce50fa/episodes/53326a55-f03d-43ce-9bca-6292c1ec9cf7/audio/128/default.mp3?aid=rss_feed&awCollectionId=ec74d48c-cbf1-4764-923e-7d584dce50fa&awEpisodeId=53326a55-f03d-43ce-9bca-6292c1ec9cf7&feed=qm_9xx0g",
+      "pfad": "/v1/episode/5b3aaf894ac0c7414d160cdf4dc8a9449f052bc2.json",
+      "titel": "MISSING: Tristen “Buddy” Myers",
+      "veroeffentlicht": "2026-12-21T08:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Inside the 2000 disappearance of 4-year-old Tristen \"Buddy\" Myers in North Carolina",
+      "clips_anzahl": 5,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "be879277-1cd6-417e-bbe0-194dd5a151dc",
       "audio_url": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/rsv.simplecastaudio.com/ec74d48c-cbf1-4764-923e-7d584dce50fa/episodes/12f544e3-ea01-4e9a-a441-217031509d17/audio/128/default.mp3?aid=rss_feed&awCollectionId=ec74d48c-cbf1-4764-923e-7d584dce50fa&awEpisodeId=12f544e3-ea01-4e9a-a441-217031509d17&feed=qm_9xx0g",

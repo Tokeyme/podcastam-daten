@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "The Rest Is History",
   "apple_collection_id": "1537788786",
-  "erzeugt_am": "2026-12-21T13:04:41+00:00",
+  "erzeugt_am": "2026-12-22T13:54:08+00:00",
   "folgen": [
+    {
+      "guid": "94113f4e-fa20-11f1-a7fd-b3b836d3460c",
+      "audio_url": "https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT7965241801.mp3",
+      "pfad": "/v1/episode/dbcc0c1d3df2c54d39ee7042f4129d4b24723142.json",
+      "titel": "733. Dickens: How He Became Britain’s Greatest Writer (Part 1)",
+      "veroeffentlicht": "2026-12-21T00:05:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "How Charles Dickens rose from poverty and debt to become Britain's greatest writer",
+      "clips_anzahl": 3,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "a64c880a-f55a-11f1-ad9f-7f3cdb3d2784",
       "audio_url": "https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT3453232614.mp3",

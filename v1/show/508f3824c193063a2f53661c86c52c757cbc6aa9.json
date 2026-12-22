@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "硅谷101",
   "apple_collection_id": "1498541229",
-  "erzeugt_am": "2026-12-21T13:04:41+00:00",
+  "erzeugt_am": "2026-12-22T13:54:08+00:00",
   "folgen": [
+    {
+      "guid": "828bcc52-5523-4473-81b9-b35074967be7",
+      "audio_url": "https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3",
+      "pfad": "/v1/episode/15280722a3fe8425f4383f232a2c31fa939145de.json",
+      "titel": "E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型",
+      "veroeffentlicht": "2026-12-20T15:00:00-08:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "探讨AI十倍速发展下Skydive与Astra 6.3带来的冲击",
+      "clips_anzahl": 5,
+      "clips_art": "mp3"
+    },
     {
       "guid": "9e6e1db1-f30b-492d-8a09-d8756b9df700",
       "audio_url": "https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/9e6e1db1-f30b-492d-8a09-d8756b9df700.mp3",

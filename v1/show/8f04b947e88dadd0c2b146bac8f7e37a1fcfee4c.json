@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Dateline NBC",
   "apple_collection_id": "1464919521",
-  "erzeugt_am": "2026-12-21T13:04:41+00:00",
+  "erzeugt_am": "2026-12-22T13:54:08+00:00",
   "folgen": [
+    {
+      "guid": "0e558567-afcf-4332-be40-09b8d636a4c8",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/WyZndMW35x3t79tHlknd/nbcnews.simplecastaudio.com/ae183fe2-c634-458a-93dd-5770f0676f77/episodes/f09304af-8792-4848-86e9-2feb18a7a38d/audio/128/default.mp3?aid=rss_feed&awCollectionId=ae183fe2-c634-458a-93dd-5770f0676f77&awEpisodeId=f09304af-8792-4848-86e9-2feb18a7a38d&feed=HL4TzgYC",
+      "pfad": "/v1/episode/22408fed8abf0dfffd60bae5b701ed22fcf88e3c.json",
+      "titel": "1 -  A Christmas Carol: Marley's Ghost",
+      "veroeffentlicht": "2026-12-21T10:20:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Ebenezer Scrooge is visited by Jacob Marley's ghost on Christmas Eve.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "19db126d-2da4-406d-afbd-fdc165b8e456",
       "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/WyZndMW35x3t79tHlknd/nbcnews.simplecastaudio.com/ae183fe2-c634-458a-93dd-5770f0676f77/episodes/aad01366-235b-49f0-b07f-9052355d986a/audio/128/default.mp3?aid=rss_feed&awCollectionId=ae183fe2-c634-458a-93dd-5770f0676f77&awEpisodeId=aad01366-235b-49f0-b07f-9052355d986a&feed=HL4TzgYC",

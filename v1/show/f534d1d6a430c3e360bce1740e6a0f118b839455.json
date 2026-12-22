@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "20/20",
   "apple_collection_id": "987967575",
-  "erzeugt_am": "2026-12-21T13:04:41+00:00",
+  "erzeugt_am": "2026-12-22T13:54:08+00:00",
   "folgen": [
+    {
+      "guid": "67901782-b04e-11f0-856a-ab5650ae8b9d",
+      "audio_url": "https://www.podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/prfx.byspotify.com/e/traffic.megaphone.fm/ESP2692252652.mp3",
+      "pfad": "/v1/episode/6cf954023dceeb3231c8e8d64a38b7cb34d0fb01.json",
+      "titel": "The After Show: Don't Come Looking for Me",
+      "veroeffentlicht": "2026-12-21T08:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Uncovering the dark truth behind the killing of Talina Galloway and her roommate's past.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "1be06430-b04f-11f0-8553-0f248776d408",
       "audio_url": "https://www.podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/prfx.byspotify.com/e/traffic.megaphone.fm/ESP9377678726.mp3",

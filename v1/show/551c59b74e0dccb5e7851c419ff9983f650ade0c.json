@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Hörbar Rust",
   "apple_collection_id": "162372493",
-  "erzeugt_am": "2026-12-21T13:04:41+00:00",
+  "erzeugt_am": "2026-12-22T13:54:08+00:00",
   "folgen": [
+    {
+      "guid": "9d318e0bdfc4afe9d7142bc27664f35d",
+      "audio_url": "https://audio.podigee-cdn.net/2685332-m-a2ddaeaeef2104ff995dcfe9ca313918.mp3?source=feed",
+      "pfad": "/v1/episode/c07fa9cec0c691821799976aec7a5d4b2b9f0576.json",
+      "titel": "Bettina Tietjen",
+      "veroeffentlicht": "2026-12-20T13:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Bettina Tietjen über das Älterwerden, prägende Tagebücher und ihr unkonventionelles Leben",
+      "clips_anzahl": 4,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "3fb27fa80f13f61d8dcbe1d60c0cfe96",
       "audio_url": "https://audio.podigee-cdn.net/2627724-m-ede02677b6e570ff5b849acd2bc51e72.mp3?source=feed",
