@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "文化有限",
   "apple_collection_id": "1482731836",
-  "erzeugt_am": "2026-12-22T13:54:08+00:00",
+  "erzeugt_am": "2026-12-23T14:11:10+00:00",
   "folgen": [
+    {
+      "guid": "xmly_track_1042987975",
+      "audio_url": "https://tk.wavpub.com/WPTK_l6KGROAQJLOxBS2D.m4a",
+      "pfad": "/v1/episode/2e18523118de4ed882620bcf8ff4ee51c4a19a9b.json",
+      "titel": "Vol.366 冬日特辑：幸好还有这些东西可以喜欢",
+      "veroeffentlicht": "2026-12-22T07:00:00+08:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "文化有限冬日特辑：在岁末时差中盘点那些充实心灵的作品",
+      "clips_anzahl": 5,
+      "clips_art": "aac"
+    },
     {
       "guid": "xmly_track_1040844047",
       "audio_url": "https://tk.wavpub.com/WPTK_IYQnI5v6YNF2EdqS.m4a",

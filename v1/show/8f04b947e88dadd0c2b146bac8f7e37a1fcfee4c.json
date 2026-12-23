@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Dateline NBC",
   "apple_collection_id": "1464919521",
-  "erzeugt_am": "2026-12-22T13:54:08+00:00",
+  "erzeugt_am": "2026-12-23T14:11:10+00:00",
   "folgen": [
+    {
+      "guid": "197a257d-9301-44fb-bcd0-9495e8cb7722",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/WyZndMW35x3t79tHlknd/nbcnews.simplecastaudio.com/ae183fe2-c634-458a-93dd-5770f0676f77/episodes/ab418d87-a875-4fd5-9733-ec541beaa822/audio/128/default.mp3?aid=rss_feed&awCollectionId=ae183fe2-c634-458a-93dd-5770f0676f77&awEpisodeId=ab418d87-a875-4fd5-9733-ec541beaa822&feed=HL4TzgYC",
+      "pfad": "/v1/episode/1871ee65eb34d0883bf9b382521b7cb84d5ebce1.json",
+      "titel": "Dr. Seuss' \"How The Grinch Stole Christmas!\" read by Keith Morrison",
+      "veroeffentlicht": "2026-12-22T10:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Keith Morrison reads the classic holiday story of the Grinch and the Whos of Whoville.",
+      "clips_anzahl": 4,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "0e558567-afcf-4332-be40-09b8d636a4c8",
       "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/WyZndMW35x3t79tHlknd/nbcnews.simplecastaudio.com/ae183fe2-c634-458a-93dd-5770f0676f77/episodes/f09304af-8792-4848-86e9-2feb18a7a38d/audio/128/default.mp3?aid=rss_feed&awCollectionId=ae183fe2-c634-458a-93dd-5770f0676f77&awEpisodeId=f09304af-8792-4848-86e9-2feb18a7a38d&feed=HL4TzgYC",
