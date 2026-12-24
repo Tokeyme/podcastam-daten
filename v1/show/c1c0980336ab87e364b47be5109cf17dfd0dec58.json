@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Apokalypse & Filterkaffee",
   "apple_collection_id": "1505993848",
-  "erzeugt_am": "2026-12-23T14:11:10+00:00",
+  "erzeugt_am": "2026-12-23T22:45:54+00:00",
   "folgen": [
+    {
+      "guid": "2894019b5f3a333c789c1e599c3c0d7f",
+      "audio_url": "https://audio.podigee-cdn.net/2687967-m-e72b1effe21c97fa0b88a4a822797b04.mp3?source=feed",
+      "pfad": "/v1/episode/1a8166c6a2094598dd343c0cbf97defb78e57035.json",
+      "titel": "Inas (Weih)nacht  (mit Ina Müller)",
+      "veroeffentlicht": "2026-12-23T07:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Ina Müller zu Gast bei Micky Beisenherz im satirischen Jahresrückblick.",
+      "clips_anzahl": 2,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "c7f0f618354b77e3af898893974be6a5",
       "audio_url": "https://audio.podigee-cdn.net/2680678-m-be83af1221a07d760bd894d915db5043.mp3?source=feed",
