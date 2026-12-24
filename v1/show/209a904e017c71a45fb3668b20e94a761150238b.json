@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "No Chit Chat Trivia",
   "apple_collection_id": "1650142740",
-  "erzeugt_am": "2026-12-24T15:05:55+00:00",
+  "erzeugt_am": "2026-12-24T20:44:59+00:00",
   "folgen": [
     {
       "guid": "gid://art19-episode-locator/V0/_bv6hPaOqRNunGOBUC7gIS6JYK0DJkp7Hi9VnGHGu4k",
@@ -10,11 +10,11 @@
       "pfad": "/v1/episode/7898a6d2fae942be76220fa320fad01b75ec845f.json",
       "titel": "Bob's Burgers Trivia",
       "veroeffentlicht": "2026-09-04T12:00:00+00:00",
-      "clips": true,
+      "clips": false,
       "kapitel": true,
       "einzeiler": "Ten trivia questions all about the animated series Bob's Burgers.",
-      "clips_anzahl": 2,
-      "clips_art": "mp3"
+      "clips_anzahl": 0,
+      "clips_art": null
     }
   ]
 }

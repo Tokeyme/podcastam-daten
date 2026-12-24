@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "Pocket Science",
   "apple_collection_id": "6785577242",
-  "erzeugt_am": "2026-12-24T15:05:55+00:00",
+  "erzeugt_am": "2026-12-24T20:44:59+00:00",
   "folgen": [
     {
       "guid": "0e71d652-7ad0-4fd2-9b9b-b4ab01294f0f",
@@ -10,11 +10,11 @@
       "pfad": "/v1/episode/f12ff96364f5a19ebff7a79a7c3b735333574beb.json",
       "titel": "When worlds collide: A cosmic detective story",
       "veroeffentlicht": "2026-08-31T07:01:00+00:00",
-      "clips": true,
+      "clips": false,
       "kapitel": true,
       "einzeiler": "Astronomers discover evidence of a violent planetary collision in distant space",
-      "clips_anzahl": 5,
-      "clips_art": "mp3"
+      "clips_anzahl": 0,
+      "clips_art": null
     }
   ]
 }

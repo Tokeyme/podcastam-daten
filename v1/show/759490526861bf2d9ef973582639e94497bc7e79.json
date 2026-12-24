@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Alles gesagt?",
   "apple_collection_id": "1374777021",
-  "erzeugt_am": "2026-12-24T15:05:55+00:00",
+  "erzeugt_am": "2026-12-24T20:44:59+00:00",
   "folgen": [
+    {
+      "guid": "7cfa057b-e5fd-4d86-bc8c-b1a648a4591d",
+      "audio_url": "https://zeitonline.simplecastaudio.com/01b8f64d-b315-4918-bacd-dbcfa0b0069f/episodes/62a3c989-c461-4517-a236-83517dfc03cf/audio/128/default.mp3?aid=rss_feed&awCollectionId=01b8f64d-b315-4918-bacd-dbcfa0b0069f&awEpisodeId=62a3c989-c461-4517-a236-83517dfc03cf&feed=Y_bRXaw2",
+      "pfad": "/v1/episode/7f463e520c9f91e0ba051345493b7f1b33788982.json",
+      "titel": "Jonathan Tah, wie wird man einer der besten Verteidiger der Welt?",
+      "veroeffentlicht": "2026-12-22T10:49:18+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Jonathan Tah über Fußballpsychologie, Rassismus und den harten Profialltag",
+      "clips_anzahl": 4,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "5a3eb760-0915-4a22-b10a-6b786c4aed73",
       "audio_url": "https://zeitonline.simplecastaudio.com/01b8f64d-b315-4918-bacd-dbcfa0b0069f/episodes/01d026f3-4fb5-43b1-8609-ef54ebc76052/audio/128/default.mp3?aid=rss_feed&awCollectionId=01b8f64d-b315-4918-bacd-dbcfa0b0069f&awEpisodeId=01d026f3-4fb5-43b1-8609-ef54ebc76052&feed=Y_bRXaw2",

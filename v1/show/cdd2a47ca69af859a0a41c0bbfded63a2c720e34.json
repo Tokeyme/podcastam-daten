@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "老游新说",
   "apple_collection_id": "1836076919",
-  "erzeugt_am": "2026-12-24T15:05:55+00:00",
+  "erzeugt_am": "2026-12-24T20:44:59+00:00",
   "folgen": [
     {
       "guid": "xmly_track_1016831312",
@@ -82,11 +82,11 @@
       "pfad": "/v1/episode/d3382eedbceda43867cef1de41ec728459aa5c27.json",
       "titel": "吞食天地2赤壁之战 所有武器的秘密",
       "veroeffentlicht": "2026-08-23T06:51:51+00:00",
-      "clips": true,
+      "clips": false,
       "kapitel": true,
       "einzeiler": "街机游戏《吞食天地2赤壁之战》中各种武器的秘密与性能测试。",
-      "clips_anzahl": 4,
-      "clips_art": "aac"
+      "clips_anzahl": 0,
+      "clips_art": null
     }
   ]
 }

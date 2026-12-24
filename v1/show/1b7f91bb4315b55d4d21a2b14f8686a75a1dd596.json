@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "The Bulwark Daily",
   "apple_collection_id": "1447684472",
-  "erzeugt_am": "2026-12-24T15:05:55+00:00",
+  "erzeugt_am": "2026-12-24T20:44:59+00:00",
   "folgen": [
+    {
+      "guid": "audioboom-01a2a477-ffa3-757f-b9b4-6e3e17f7bd4b",
+      "audio_url": "https://clrtpod.com/m/pscrb.fm/rss/p/prfx.byspotify.com/e/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8998082.mp3?modified=1798055762&sid=5114286&source=rss",
+      "pfad": "/v1/episode/5758a2c17352bda5d43e0aab769383328ee29ec3.json",
+      "titel": "David French: Trump Is Just Looting the Country",
+      "veroeffentlicht": "2026-12-23T19:54:17+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "David French on presidential corruption, immunity doctrines, and political polarization.",
+      "clips_anzahl": 1,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "audioboom-01a29f58-4322-725f-b05f-daf0b3639aa9",
       "audio_url": "https://clrtpod.com/m/pscrb.fm/rss/p/prfx.byspotify.com/e/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8997574.mp3?modified=1797969805&sid=5114286&source=rss",

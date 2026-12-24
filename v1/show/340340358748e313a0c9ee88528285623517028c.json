@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "Die Ernährungs-Docs - Essen als Medizin",
   "apple_collection_id": "1665195167",
-  "erzeugt_am": "2026-12-24T15:05:55+00:00",
+  "erzeugt_am": "2026-12-24T20:44:59+00:00",
   "folgen": [
     {
       "guid": "9AE8D140D93E11F17DB5D4F5EF86AF40",
@@ -10,11 +10,11 @@
       "pfad": "/v1/episode/bc06e06f96cebd119223d5242a988c712954d92b.json",
       "titel": "(85) Warum Esspausen wichtig sind - Dr. Matthias Riedl über RLS",
       "veroeffentlicht": "2026-11-11T07:00:00+01:00",
-      "clips": true,
+      "clips": false,
       "kapitel": true,
       "einzeiler": "Wie eine Ernährungsumstellung dem rastlosen Beine Syndrom helfen kann",
-      "clips_anzahl": 2,
-      "clips_art": "mp3"
+      "clips_anzahl": 0,
+      "clips_art": null
     }
   ]
 }

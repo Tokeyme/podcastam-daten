@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "财经观察",
   "apple_collection_id": "1870013570",
-  "erzeugt_am": "2026-12-24T15:05:55+00:00",
+  "erzeugt_am": "2026-12-24T20:44:59+00:00",
   "folgen": [
     {
       "guid": "xmly_track_1016088467",
@@ -130,11 +130,11 @@
       "pfad": "/v1/episode/720a176038f33a90abacaa8cc4a48bd4e22983f1.json",
       "titel": "高成本时代割裂的现实",
       "veroeffentlicht": "2026-08-21T12:00:00+00:00",
-      "clips": true,
+      "clips": false,
       "kapitel": true,
       "einzeiler": "探讨高成本时代下资产、负债、现金流与不确定性交织的割裂现实。",
-      "clips_anzahl": 5,
-      "clips_art": "aac"
+      "clips_anzahl": 0,
+      "clips_art": null
     }
   ]
 }

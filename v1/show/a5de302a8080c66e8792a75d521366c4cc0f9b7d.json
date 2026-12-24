@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "Bend the Knee: A Song of Ice and Fire Podcast",
   "apple_collection_id": "1273613024",
-  "erzeugt_am": "2026-12-24T15:05:55+00:00",
+  "erzeugt_am": "2026-12-24T20:44:59+00:00",
   "folgen": [
     {
       "guid": "92880e4c-edaa-414b-b65c-fa4eb4cd4b06",
@@ -10,11 +10,11 @@
       "pfad": "/v1/episode/151a687a86ce525c562639dd5afdfdc08e544f81.json",
       "titel": "Ep. 227: - Boiled Leather Part 1 | AFFC & ADWD Prologues",
       "veroeffentlicht": "2026-09-06T00:47:46+00:00",
-      "clips": true,
+      "clips": false,
       "kapitel": true,
       "einzeiler": "Analyzing the prologues of A Feast for Crows and A Dance with Dragons using Boiled…",
-      "clips_anzahl": 5,
-      "clips_art": "mp3"
+      "clips_anzahl": 0,
+      "clips_art": null
     }
   ]
 }

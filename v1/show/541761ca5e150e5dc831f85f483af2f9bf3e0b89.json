@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "跟着影视去旅行|寻找影视歌文中的风景",
   "apple_collection_id": "1596315515",
-  "erzeugt_am": "2026-12-24T15:05:55+00:00",
+  "erzeugt_am": "2026-12-24T20:44:59+00:00",
   "folgen": [
     {
       "guid": "xmly_track_743544481",
@@ -10,11 +10,11 @@
       "pfad": "/v1/episode/18cbb4bd2e427ca1b713347e5abb9caf09828ffb.json",
       "titel": "Vol.038 美国爱丽丝岛：一场关于爱与救赎的《岛上书店》文学之旅",
       "veroeffentlicht": "2024-07-24T10:35:13+00:00",
-      "clips": true,
+      "clips": false,
       "kapitel": true,
       "einzeiler": "探讨加布瑞·艾拉·泽文的小说《岛上书店》及现实中的爱丽丝岛历史。",
-      "clips_anzahl": 5,
-      "clips_art": "aac"
+      "clips_anzahl": 0,
+      "clips_art": null
     },
     {
       "guid": "xmly_track_740348884",

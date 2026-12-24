@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "The Way I Heard It with Mike Rowe",
   "apple_collection_id": "1087110764",
-  "erzeugt_am": "2026-12-24T15:05:55+00:00",
+  "erzeugt_am": "2026-12-24T20:44:59+00:00",
   "folgen": [
     {
       "guid": "78b3d6d1-492c-4414-b457-503eb4215269",
@@ -10,11 +10,11 @@
       "pfad": "/v1/episode/281fe7a99383b9abbf8cf0d4206e172cc02b8a6a.json",
       "titel": "501: Andy Stumpf—Gray Noise",
       "veroeffentlicht": "2026-09-01T10:00:00+00:00",
-      "clips": true,
+      "clips": false,
       "kapitel": true,
       "einzeiler": "Former Navy SEAL Andy Stumpf on risk, podcasts, and living life after combat.",
-      "clips_anzahl": 2,
-      "clips_art": "mp3"
+      "clips_anzahl": 0,
+      "clips_art": null
     }
   ]
 }

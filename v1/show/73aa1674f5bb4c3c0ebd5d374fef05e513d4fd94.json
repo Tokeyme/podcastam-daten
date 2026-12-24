@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "非参考答案 | 35+ 职场访谈录",
   "apple_collection_id": "6801695919",
-  "erzeugt_am": "2026-12-24T15:05:55+00:00",
+  "erzeugt_am": "2026-12-24T20:44:59+00:00",
   "folgen": [
     {
       "guid": "xmly_track_1015893431",
@@ -58,11 +58,11 @@
       "pfad": "/v1/episode/5a97698173a8bd5d9a0710e464d109af0a29fc12.json",
       "titel": "S1E3：天秤座ENFJ，Jojo五份工作后终于找到人生志趣的奇妙冒险（上）",
       "veroeffentlicht": "2026-08-19T05:11:13+00:00",
-      "clips": true,
+      "clips": false,
       "kapitel": true,
       "einzeiler": "天秤座ENFJ的Jojo历经五份工作与三年Gap，最终找到了应用心理学的志愿。",
-      "clips_anzahl": 4,
-      "clips_art": "aac"
+      "clips_anzahl": 0,
+      "clips_art": null
     },
     {
       "guid": "xmly_track_1006508935",

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "30分钟心理阅读",
   "apple_collection_id": "1491637910",
-  "erzeugt_am": "2026-12-24T15:05:55+00:00",
+  "erzeugt_am": "2026-12-24T20:44:59+00:00",
   "folgen": [
     {
       "guid": "https://aod.cos.tx.xmcdn.com/group34/M06/6C/38/wKgJYFnt_zagj16YBZTZz8CtALs468-aacv2-48K.m4a",
@@ -118,11 +118,11 @@
       "pfad": "/v1/episode/f6033e7ebea95a24c35dd771f2a12203c7e09bdd.json",
       "titel": "心理咨询的正确打开方式",
       "veroeffentlicht": "2016-10-21T10:10:11+00:00",
-      "clips": true,
+      "clips": false,
       "kapitel": true,
       "einzeiler": "探讨心理咨询的真实面貌，澄清常见误解并介绍其正确打开方式。",
-      "clips_anzahl": 5,
-      "clips_art": "aac"
+      "clips_anzahl": 0,
+      "clips_art": null
     }
   ]
 }

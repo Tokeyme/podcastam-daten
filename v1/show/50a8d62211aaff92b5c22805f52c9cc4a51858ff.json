@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "财经观点 ：行业商机与本质",
   "apple_collection_id": "1138196588",
-  "erzeugt_am": "2026-12-24T15:05:55+00:00",
+  "erzeugt_am": "2026-12-24T20:44:59+00:00",
   "folgen": [
     {
       "guid": "https://aod.cos.tx.xmcdn.com/group14/M0A/7D/40/wKgDY1dH5cbgK9vsAG_BhY9cny8903.m4a",
@@ -10,11 +10,11 @@
       "pfad": "/v1/episode/a55a0923098fbcd6f8b2b56baecaf111a32a13c2.json",
       "titel": "骆驼商业本质-发现腾讯成功本质-001",
       "veroeffentlicht": "2016-05-27T06:14:41+00:00",
-      "clips": true,
+      "clips": false,
       "kapitel": true,
       "einzeiler": "探讨腾讯与多款经典产品的成功本质，解析商业上的加法策略与锚定效应。",
-      "clips_anzahl": 5,
-      "clips_art": "aac"
+      "clips_anzahl": 0,
+      "clips_art": null
     }
   ]
 }

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "Therapy and Theology",
   "apple_collection_id": "1641587501",
-  "erzeugt_am": "2026-12-24T15:05:55+00:00",
+  "erzeugt_am": "2026-12-24T20:44:59+00:00",
   "folgen": [
     {
       "guid": "41428e7b-efa7-4edd-9987-41a889b3d21b",
@@ -10,11 +10,11 @@
       "pfad": "/v1/episode/930a003b186b89d090d229be38f6862e4d0cfae7.json",
       "titel": "S13 E1 | You’re Not Controlling — You’re Afraid",
       "veroeffentlicht": "2026-09-03T05:00:00-04:00",
-      "clips": true,
+      "clips": false,
       "kapitel": true,
       "einzeiler": "Unpacking the root of control issues, fear, and how to find relief through faith.",
-      "clips_anzahl": 4,
-      "clips_art": "mp3"
+      "clips_anzahl": 0,
+      "clips_art": null
     }
   ]
 }

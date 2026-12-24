@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "THEMOVE",
   "apple_collection_id": "1254370585",
-  "erzeugt_am": "2026-12-24T15:05:55+00:00",
+  "erzeugt_am": "2026-12-24T20:44:59+00:00",
   "folgen": [
     {
       "guid": "c0a5a294-f75b-441c-b1c1-751432813ae6",
@@ -10,11 +10,11 @@
       "pfad": "/v1/episode/19555ad74880d6b371145a8b21c1042adf3b1c86.json",
       "titel": "Do Movistar's Challengers Have Anything Up Their Sleeves? | La Vuelta a España 2026 Stage 14 | THEMOVE",
       "veroeffentlicht": "2026-09-05T19:42:00+00:00",
-      "clips": true,
+      "clips": false,
       "kapitel": true,
       "einzeiler": "Stage 14 breakdown of La Vuelta, Marco Brenner's win, and a preview of stage 15.",
-      "clips_anzahl": 5,
-      "clips_art": "mp3"
+      "clips_anzahl": 0,
+      "clips_art": null
     }
   ]
 }

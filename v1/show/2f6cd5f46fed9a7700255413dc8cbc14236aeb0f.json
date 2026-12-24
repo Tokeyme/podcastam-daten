@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "UAP Unidentified Alien Podcast",
   "apple_collection_id": "1575781850",
-  "erzeugt_am": "2026-12-24T15:05:55+00:00",
+  "erzeugt_am": "2026-12-24T20:44:59+00:00",
   "folgen": [
     {
       "guid": "gid://art19-episode-locator/V0/aQOPIkx4Q0qLfbIax36tvN-6ItFXxMnO5tjH4mKx7JQ",
@@ -10,11 +10,11 @@
       "pfad": "/v1/episode/c3dab399098b9966b5077820040ec895243cc0c5.json",
       "titel": "UAP EP 227 China's Hidden UFO History part 2",
       "veroeffentlicht": "2026-09-04T04:00:00+00:00",
-      "clips": true,
+      "clips": false,
       "kapitel": true,
       "einzeiler": "Uncovering centuries of hidden UFO history and strange close encounters in China.",
-      "clips_anzahl": 5,
-      "clips_art": "mp3"
+      "clips_anzahl": 0,
+      "clips_art": null
     }
   ]
 }

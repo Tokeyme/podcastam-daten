@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "Rope Drop Radio: A Disney Travel Podcast",
   "apple_collection_id": "1117073822",
-  "erzeugt_am": "2026-12-24T15:05:55+00:00",
+  "erzeugt_am": "2026-12-24T20:44:59+00:00",
   "folgen": [
     {
       "guid": "50e3f209-d04c-4f40-8dd0-dbc3b871a35c",
@@ -10,11 +10,11 @@
       "pfad": "/v1/episode/bee6d63a0d92c45f97fdb6d552c0bb92018564eb.json",
       "titel": "10 WORST-RATED Disney World Attractions — Should You Ride Them?",
       "veroeffentlicht": "2026-09-04T00:00:00+00:00",
-      "clips": true,
+      "clips": false,
       "kapitel": true,
       "einzeiler": "Exploring the 10 lowest-rated Walt Disney World attractions and whether they are worth…",
-      "clips_anzahl": 5,
-      "clips_art": "mp3"
+      "clips_anzahl": 0,
+      "clips_art": null
     }
   ]
 }

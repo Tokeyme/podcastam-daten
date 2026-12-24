@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "职场新生力",
   "apple_collection_id": "1827904733",
-  "erzeugt_am": "2026-12-24T15:05:55+00:00",
+  "erzeugt_am": "2026-12-24T20:44:59+00:00",
   "folgen": [
     {
       "guid": "xmly_track_1016118027",
@@ -46,11 +46,11 @@
       "pfad": "/v1/episode/81ca4e80f37ba3de51b682c85da0cb025d281215.json",
       "titel": "VOL 57丨35岁职场最扎心一问：你已经攒了一身能力，为什么还找不到方向？",
       "veroeffentlicht": "2026-08-18T16:00:00+00:00",
-      "clips": true,
+      "clips": false,
       "kapitel": true,
       "einzeiler": "探讨35岁职场人在主业见顶、副业多赛道选择时的职业迷茫与破局思路。",
-      "clips_anzahl": 5,
-      "clips_art": "aac"
+      "clips_anzahl": 0,
+      "clips_art": null
     },
     {
       "guid": "xmly_track_1004364254",

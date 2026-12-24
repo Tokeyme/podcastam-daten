@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "The Infinite Monkey Cage",
   "apple_collection_id": "343580439",
-  "erzeugt_am": "2026-12-24T15:05:55+00:00",
+  "erzeugt_am": "2026-12-24T20:44:59+00:00",
   "folgen": [
     {
       "guid": "urn:bbc:podcast:m002kjvk",
@@ -10,11 +10,11 @@
       "pfad": "/v1/episode/be23b8e834335f0db8f60f19c7d86f9850f2f77c.json",
       "titel": "The North Pole Unwrapped - Russell Kane, Felicity Aston and Lloyd Peck",
       "veroeffentlicht": "2025-12-24T07:00:00+00:00",
-      "clips": true,
+      "clips": false,
       "kapitel": true,
       "einzeiler": "Exploring the science, exploration challenges, and unique ecosystems of the North Pole.",
-      "clips_anzahl": 5,
-      "clips_art": "mp3"
+      "clips_anzahl": 0,
+      "clips_art": null
     }
   ]
 }

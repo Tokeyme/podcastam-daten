@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "科技有意思",
   "apple_collection_id": "6798534860",
-  "erzeugt_am": "2026-12-24T15:05:55+00:00",
+  "erzeugt_am": "2026-12-24T20:44:59+00:00",
   "folgen": [
     {
       "guid": "xmly_track_1015315400",
@@ -46,11 +46,11 @@
       "pfad": "/v1/episode/48eafb027613ccd0c3f8fa8a99d70ee0df150f1d.json",
       "titel": "科技有意思020|Anthropic的IPO，Dario“唯一公司论”和开源模型",
       "veroeffentlicht": "2026-08-17T15:10:51+00:00",
-      "clips": true,
+      "clips": false,
       "kapitel": true,
       "einzeiler": "探讨Anthropic的IPO与唯一公司论，以及国内开源模型的新进展。",
-      "clips_anzahl": 5,
-      "clips_art": "aac"
+      "clips_anzahl": 0,
+      "clips_art": null
     },
     {
       "guid": "xmly_track_1005686000",

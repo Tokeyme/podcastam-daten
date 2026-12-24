@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "The Viall Files",
   "apple_collection_id": "1448210981",
-  "erzeugt_am": "2026-12-24T15:05:55+00:00",
+  "erzeugt_am": "2026-12-24T20:44:59+00:00",
   "folgen": [
     {
       "guid": "45e58ad0-e017-4d85-b5d1-c1eae20bd29e",
@@ -10,11 +10,11 @@
       "pfad": "/v1/episode/5e0c9fccb19e862dc28ac610d4f2cfd00f9c9b00.json",
       "titel": "E1221 - Special Forces Reunion, Season 5 | Exclusively on The Viall Files",
       "veroeffentlicht": "2026-11-13T08:01:00+00:00",
-      "clips": true,
+      "clips": false,
       "kapitel": true,
       "einzeiler": "Special Forces finalists and winners reunite to share behind-the-scenes stories and deep…",
-      "clips_anzahl": 1,
-      "clips_art": "mp3"
+      "clips_anzahl": 0,
+      "clips_art": null
     },
     {
       "guid": "c4dbbeb3-571a-4670-bb5f-912ac48157cf",

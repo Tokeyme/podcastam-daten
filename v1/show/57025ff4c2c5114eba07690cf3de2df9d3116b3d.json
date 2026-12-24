@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "热点财经深度解",
   "apple_collection_id": "1896894364",
-  "erzeugt_am": "2026-12-24T15:05:55+00:00",
+  "erzeugt_am": "2026-12-24T20:44:59+00:00",
   "folgen": [
     {
       "guid": "xmly_track_985287870",
@@ -10,11 +10,11 @@
       "pfad": "/v1/episode/959fe3e44012ce3907b8b41a4f8b197adf6331df.json",
       "titel": "金价跌破4300美元，普通人该怎么看？",
       "veroeffentlicht": "2026-06-09T10:01:46+00:00",
-      "clips": true,
+      "clips": false,
       "kapitel": true,
       "einzeiler": "金价跌破4300美元创年内新低，分析下跌原因并给出普通人的应对策略。",
-      "clips_anzahl": 2,
-      "clips_art": "aac"
+      "clips_anzahl": 0,
+      "clips_art": null
     },
     {
       "guid": "xmly_track_981854822",
