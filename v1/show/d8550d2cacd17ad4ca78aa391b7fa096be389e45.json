@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Was jetzt?",
   "apple_collection_id": "1279335230",
-  "erzeugt_am": "2026-12-24T02:06:39+00:00",
+  "erzeugt_am": "2026-12-24T15:05:55+00:00",
   "folgen": [
+    {
+      "guid": "fffe078a-bef0-417b-8644-fcf926cf9dba",
+      "audio_url": "https://zeitonline.simplecastaudio.com/b4b9795f-4b37-4d4f-bbfe-62b735703af8/episodes/10838b8b-9954-416a-90e9-5045539126b2/audio/128/default.mp3?aid=rss_feed&awCollectionId=b4b9795f-4b37-4d4f-bbfe-62b735703af8&awEpisodeId=10838b8b-9954-416a-90e9-5045539126b2&feed=Xtqjn37O",
+      "pfad": "/v1/episode/58a8837ad41482afbb69241a26ebc0b37582ecbd.json",
+      "titel": "Spezial: Wie wir auf das Jahr 2026 zurückblicken",
+      "veroeffentlicht": "2026-12-23T23:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Das \"Was jetzt?\"-Team blickt auf die großen Themen des Jahres zurück.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "1e11fd91-f694-4e4b-9d6f-e2ac00a32655",
       "audio_url": "https://zeitonline.simplecastaudio.com/b4b9795f-4b37-4d4f-bbfe-62b735703af8/episodes/0f2164c5-f4e3-420e-827f-8c91fba25c03/audio/128/default.mp3?aid=rss_feed&awCollectionId=b4b9795f-4b37-4d4f-bbfe-62b735703af8&awEpisodeId=0f2164c5-f4e3-420e-827f-8c91fba25c03&feed=Xtqjn37O",

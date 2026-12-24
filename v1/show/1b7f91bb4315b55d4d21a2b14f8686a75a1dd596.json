@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "The Bulwark Daily",
   "apple_collection_id": "1447684472",
-  "erzeugt_am": "2026-12-24T02:06:39+00:00",
+  "erzeugt_am": "2026-12-24T15:05:55+00:00",
   "folgen": [
+    {
+      "guid": "audioboom-01a29f58-4322-725f-b05f-daf0b3639aa9",
+      "audio_url": "https://clrtpod.com/m/pscrb.fm/rss/p/prfx.byspotify.com/e/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8997574.mp3?modified=1797969805&sid=5114286&source=rss",
+      "pfad": "/v1/episode/dc3c491d3e6d9da9caa35113989bd1f4a2ea9b08.json",
+      "titel": "Ben Rhodes: Who Has Marco Rubio Not Betrayed?",
+      "veroeffentlicht": "2026-12-22T20:01:31+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Ben Rhodes on foreign policy, Marco Rubio, and the future of the Democratic Party",
+      "clips_anzahl": 5,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "audioboom-01a29a42-4f35-71ce-870f-f9b7fb2f3cf2",
       "audio_url": "https://clrtpod.com/m/pscrb.fm/rss/p/prfx.byspotify.com/e/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8997158.mp3?modified=1797884531&sid=5114286&source=rss",

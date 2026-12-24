@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Hotel Matze",
   "apple_collection_id": "1168045239",
-  "erzeugt_am": "2026-12-24T02:06:39+00:00",
+  "erzeugt_am": "2026-12-24T15:05:55+00:00",
   "folgen": [
+    {
+      "guid": "ed8e006979b6968ef6966b8365dc75ad",
+      "audio_url": "https://audio.podigee-cdn.net/2688128-m-bcdf912e476c3fbcbeedf348cb360616.mp3?source=feed",
+      "pfad": "/v1/episode/72aadc2364d122f7abd1c09bc1e76054f69f5e32.json",
+      "titel": "Weihnachten im Hotel Matze 2026 – Giulia Enders, Nina Chuba, Guido Maria Kretschmer",
+      "veroeffentlicht": "2026-12-23T16:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Jahresrückblick mit Giulia Enders, Nina Chuba und Guido Maria Kretschmer",
+      "clips_anzahl": 5,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "965e7e7a1df06b8e62e4d6ff479f8042",
       "audio_url": "https://audio.podigee-cdn.net/2683198-m-503bf58cf38822f7a2e83c961666885c.mp3?source=feed",

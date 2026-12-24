@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "悬疑案件 | 扑朔迷离的案件合集",
   "apple_collection_id": "1501849577",
-  "erzeugt_am": "2026-12-24T02:06:39+00:00",
+  "erzeugt_am": "2026-12-24T15:05:55+00:00",
   "folgen": [
+    {
+      "guid": "xmly_track_1041324991",
+      "audio_url": "https://tk.wavpub.com/WPTK_rRn8PXUzQv7bU4QP.m4a",
+      "pfad": "/v1/episode/490cf76340cb5e1c8d604ecd18e9fc3cb8ed532d.json",
+      "titel": "118.禁止打开的西屋谜案",
+      "veroeffentlicht": "2026-12-21T00:00:00+08:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "男子为独吞百万赃款残忍杀害五名同伙，把尸体砌进水泥炕，又把房子免费借给老同学住。",
+      "clips_anzahl": 5,
+      "clips_art": "aac"
+    },
     {
       "guid": "xmly_track_997975512",
       "audio_url": "https://tk.wavpub.com/WPDL_cfmWvpnYusJMDMnwYsMVLupmUNzuDUuaRrBjVSkNvqbTtKvYJDSYqnkhcj-60.m4a",
