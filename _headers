@@ -14,6 +14,12 @@
 /v1/episode/*
   Cache-Control: public, max-age=21600
 
+# Eine Stunde auf den Kopien der AAC-Folgen, nicht sechs: Genau diese
+# Datei fragt die App, ob ein Ausschnitt aus einer aelteren Liste noch
+# gespielt werden darf.
+/v1/ausschnitt/*
+  Cache-Control: public, max-age=3600
+
 # Die Clip-Liste faellt unter dieselbe Stunde wie die Verzeichnisse:
 # Sie nennt Folgen namentlich, und ein Betreiberwiderspruch muss auch
 # aus ihr binnen einer Stunde verschwinden.
