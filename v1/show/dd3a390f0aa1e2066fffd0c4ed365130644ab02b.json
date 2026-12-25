@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "Fore Play",
   "apple_collection_id": "1200343264",
-  "erzeugt_am": "2026-12-24T20:44:59+00:00",
+  "erzeugt_am": "2026-12-25T15:18:03+00:00",
   "folgen": [
     {
       "guid": "92f004da-1cbe-49f8-9d16-9fedcf415440",
@@ -10,11 +10,11 @@
       "pfad": "/v1/episode/4ef130b9e5eb89f2be51b86c81a6754406911139.json",
       "titel": "JACKSON KOIVUN REACTS TO HIS PRESIDENTS CUP SELECTION",
       "veroeffentlicht": "2026-09-03T04:00:00+00:00",
-      "clips": true,
+      "clips": false,
       "kapitel": true,
       "einzeiler": "Jackson Koivun discusses making the U.S. Presidents Cup team and life as a young pro.",
-      "clips_anzahl": 2,
-      "clips_art": "mp3"
+      "clips_anzahl": 0,
+      "clips_art": null
     }
   ]
 }

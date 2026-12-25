@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Matt and Shane's Secret Podcast",
   "apple_collection_id": "1177068388",
-  "erzeugt_am": "2026-12-24T20:44:59+00:00",
+  "erzeugt_am": "2026-12-25T15:18:03+00:00",
   "folgen": [
+    {
+      "guid": "b30d850e-fc9d-11f1-ad08-378da2bb2033",
+      "audio_url": "https://traffic.megaphone.fm/GLT1620807321.mp3",
+      "pfad": "/v1/episode/a8e864641a19ee923d96a51a10f96355ca3c097b.json",
+      "titel": "Ep 651 - McChristmas (feat. Nate Marshall)",
+      "veroeffentlicht": "2026-12-23T13:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Comedians discuss AI taking over jobs, relationship dynamics, and online beefs.",
+      "clips_anzahl": 4,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "273710ec-fa9d-11f1-ba9c-6f1267586c28",
       "audio_url": "https://traffic.megaphone.fm/GLT4703286574.mp3",

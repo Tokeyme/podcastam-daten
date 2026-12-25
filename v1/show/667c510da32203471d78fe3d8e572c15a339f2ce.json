@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "Seattle Eats",
   "apple_collection_id": "1766595591",
-  "erzeugt_am": "2026-12-24T20:44:59+00:00",
+  "erzeugt_am": "2026-12-25T15:18:03+00:00",
   "folgen": [
     {
       "guid": "4a844303-f224-4f41-bc92-b4b9000e0ad7",
@@ -10,11 +10,11 @@
       "pfad": "/v1/episode/5f795b2efc9a4511c4d6187c2892b92143266402.json",
       "titel": "Last bites of Seattle summer",
       "veroeffentlicht": "2026-09-03T07:05:00+00:00",
-      "clips": false,
+      "clips": true,
       "kapitel": true,
       "einzeiler": "Explore Seattle's newest restaurants helping locals hold on to summer vibes.",
-      "clips_anzahl": 0,
-      "clips_art": null
+      "clips_anzahl": 1,
+      "clips_art": "mp3"
     }
   ]
 }

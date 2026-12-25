@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "谐星聊天会",
   "apple_collection_id": "1488080680",
-  "erzeugt_am": "2026-12-24T20:44:59+00:00",
+  "erzeugt_am": "2026-12-25T15:18:03+00:00",
   "folgen": [
+    {
+      "guid": "https://hosting.wavpub.cn/danlirencomedy/?p=1044",
+      "audio_url": "https://tk.wavpub.com/WPTK_X8apPCfQ8nNkmAc1.m4a",
+      "pfad": "/v1/episode/c867c00b8e1e4644a9255d5f234496f7254ea50a.json",
+      "titel": "vol.92 以上内容由人类生成，仅供参考",
+      "veroeffentlicht": "2026-12-23T17:50:00+08:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "主播与现场观众面对面交流，为各种生活难题出谋划策。",
+      "clips_anzahl": 5,
+      "clips_art": "aac"
+    },
     {
       "guid": "https://hosting.wavpub.cn/danlirencomedy/?p=1036",
       "audio_url": "https://tk.wavpub.com/WPTK_UfmaQXOhtHwMVgpa-0910a87a3c82.mp3",

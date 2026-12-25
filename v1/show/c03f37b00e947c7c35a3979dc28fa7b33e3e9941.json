@@ -2,8 +2,32 @@
   "schema_version": 1,
   "show": "Stuff You Should Know",
   "apple_collection_id": "278981407",
-  "erzeugt_am": "2026-12-24T20:44:59+00:00",
+  "erzeugt_am": "2026-12-25T15:18:03+00:00",
   "folgen": [
+    {
+      "guid": "26df8c48-ac0e-495e-9ff9-b52a00360a47",
+      "audio_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/26df8c48-ac0e-495e-9ff9-b52a00360a47/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+      "pfad": "/v1/episode/625de268dbd628d0f25c66897ae33e2c601c03dd.json",
+      "titel": "SYSK’s 2026 Holiday and Christmas Cheerfest Extravaganza!",
+      "veroeffentlicht": "2026-12-24T10:00:00+00:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "Global holiday traditions, copyright mishaps, ghost stories, and Jamaican sorrel punch.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3_suche"
+    },
+    {
+      "guid": "d5d42189-f403-42f1-b3e6-b51301400b98",
+      "audio_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/d5d42189-f403-42f1-b3e6-b51301400b98/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+      "pfad": "/v1/episode/faef60c1ab633db1ae820903d40f3cce136fb9ad.json",
+      "titel": "Short Stuff: Ode to Strawberry Shortcake",
+      "veroeffentlicht": "2026-12-23T10:00:00+00:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "The history and cultural impact of the 1980s toy phenomenon Strawberry Shortcake.",
+      "clips_anzahl": 3,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "72b3c6e2-2b75-4c5a-9ea4-b52100f50287",
       "audio_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/72b3c6e2-2b75-4c5a-9ea4-b52100f50287/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
@@ -85,7 +109,7 @@
       "clips": true,
       "kapitel": true,
       "einzeiler": "Rope is an often overlooked invention that has quietly shaped human history.",
-      "clips_anzahl": 5,
+      "clips_anzahl": 4,
       "clips_art": "mp3_suche"
     }
   ]

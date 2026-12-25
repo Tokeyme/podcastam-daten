@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "The Daily",
   "apple_collection_id": "1200361736",
-  "erzeugt_am": "2026-12-24T20:44:59+00:00",
+  "erzeugt_am": "2026-12-25T15:18:03+00:00",
   "folgen": [
+    {
+      "guid": "700b23c2-18b4-4da7-8a7b-86bc0f261799",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/a536a017-8cfe-4f6f-981e-890e7e863d0c/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=a536a017-8cfe-4f6f-981e-890e7e863d0c&feed=Sl5CSM3S",
+      "pfad": "/v1/episode/7f0c409192ca68b2f3571d40ad244c8abe618ce7.json",
+      "titel": "A Start-Up Brought Prehistoric Wolves Back to Life. Or Did It?",
+      "veroeffentlicht": "2026-12-24T10:45:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Investigation into a biotech startup's claims about bringing back dire wolves.",
+      "clips_anzahl": 4,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "0ba69239-fabd-449c-b941-332894c6ec96",
       "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/1fb4a85c-ca15-41ea-9902-e86a021afbf4/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=1fb4a85c-ca15-41ea-9902-e86a021afbf4&feed=Sl5CSM3S",

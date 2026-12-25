@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "show": "Podcasts von Tichys Einblick",
+  "apple_collection_id": "1473344115",
+  "erzeugt_am": "2026-12-25T15:18:03+00:00",
+  "folgen": [
+    {
+      "guid": "tag:soundcloud,2010:tracks/2463518013",
+      "audio_url": "https://feeds.soundcloud.com/stream/2463518013-tichys-einblick-politik-spaltet-weihnachten.mp3",
+      "pfad": "/v1/episode/4e58493279053e6690cd40719b17d898162dd537.json",
+      "titel": "Politik spaltet, Weihnachten verbindet: Bleiben wir fröhlich | Roland Tichy",
+      "veroeffentlicht": "2026-12-24T14:00:48+00:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "Weihnachtsbotschaft über Zuversicht, Zusammenhalt und Kritik an der Politik.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3"
+    }
+  ]
+}

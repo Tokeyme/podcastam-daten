@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "资讯早7点",
   "apple_collection_id": "1794422481",
-  "erzeugt_am": "2026-12-24T20:44:59+00:00",
+  "erzeugt_am": "2026-12-25T15:18:03+00:00",
   "folgen": [
+    {
+      "guid": "xmly_track_1043683697",
+      "audio_url": "https://jt.ximalaya.com//GKwRIJIPAadJAHXDMwUSIdhD.m4a?channel=rss&album_id=109369793&track_id=1043683697&uid=130911639&jt=https://podcast.xmcdn.com/storages/eb36-audiofreehighqps/85/78/GKwRIJIPAadJAHXDMwUSIdhD.m4a",
+      "pfad": "/v1/episode/1a0eafa488413f749b85d6b91e58abbf469bd7de.json",
+      "titel": "1224 王虹再获奖、全球网安厂商爆单、“懂你意思”、马拉多纳死亡案宣判",
+      "veroeffentlicht": "2026-12-23T23:00:00+00:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "回顾近期热点新闻，涵盖个人所得税、数学奖、网络安全与健康科普等。",
+      "clips_anzahl": 5,
+      "clips_art": "aac"
+    },
     {
       "guid": "xmly_track_1043349093",
       "audio_url": "https://jt.ximalaya.com//GKwRIJEPACr5AJRzUwURnv0v.m4a?channel=rss&album_id=109369793&track_id=1043349093&uid=130911639&jt=https://podcast.xmcdn.com/storages/fdcc-audiofreehighqps/08/F5/GKwRIJEPACr5AJRzUwURnv0v.m4a",

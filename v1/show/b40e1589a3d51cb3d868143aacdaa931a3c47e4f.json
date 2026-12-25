@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "怡楽播客",
   "apple_collection_id": "1523249117",
-  "erzeugt_am": "2026-12-24T20:44:59+00:00",
+  "erzeugt_am": "2026-12-25T15:18:03+00:00",
   "folgen": [
+    {
+      "guid": "http://cdn.lizhi.fm/audio/2026/12/16/3251704280393191942_hd.mp3",
+      "audio_url": "https://tk.wavpub.com/WPTK_Rf2PV0nq5SUOrcbh.mp3",
+      "pfad": "/v1/episode/fa1b9cbd0cfd4f7b0296e67e2a8810ccf1cc1d9e.json",
+      "titel": "995.你会吵架吗？不会我教你！",
+      "veroeffentlicht": "2026-12-17T00:00:01+08:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "探讨吵架的五个层级与方法论，教你如何有效沟通并应对生活中的争执。",
+      "clips_anzahl": 5,
+      "clips_art": "mp3"
+    },
     {
       "guid": "http://cdn.lizhi.fm/audio/2026/12/13/3251143351221884934_hd.mp3",
       "audio_url": "https://tk.wavpub.com/WPTK_dkrgWdLfrNbDh2M0.mp3",
