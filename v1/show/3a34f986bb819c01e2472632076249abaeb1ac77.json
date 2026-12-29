@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "我的生命中只剩下钢琴",
   "apple_collection_id": "1168917319",
-  "erzeugt_am": "2026-12-25T15:18:03+00:00",
+  "erzeugt_am": "2026-12-29T20:30:58+00:00",
   "folgen": [
     {
       "guid": "https://aod.cos.tx.xmcdn.com/group23/M08/0A/2B/wKgJL1gT7LWAC45XAFUJ1wk-b2I973.m4a",
@@ -10,11 +10,11 @@
       "pfad": "/v1/episode/ff2936bb61d45ba2d30ecb03ad71b477df69f3fc.json",
       "titel": "Brahms Piano Concerto No.1 in D minor, Op.15 - III. Rondo. Allegro non troppo（",
       "veroeffentlicht": "2016-10-29T00:26:30+00:00",
-      "clips": true,
+      "clips": false,
       "kapitel": true,
       "einzeiler": "播放勃拉姆斯d小调第一钢琴协奏曲第三乐章。作品编号Op.15。",
-      "clips_anzahl": 3,
-      "clips_art": "aac"
+      "clips_anzahl": 0,
+      "clips_art": null
     }
   ]
 }

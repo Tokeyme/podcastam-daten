@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "The Bill Simmons Podcast",
   "apple_collection_id": "1043699613",
-  "erzeugt_am": "2026-12-25T15:18:03+00:00",
+  "erzeugt_am": "2026-12-29T20:30:58+00:00",
   "folgen": [
+    {
+      "guid": "95ed78c4-f02e-11f1-911c-cb85536e3d37",
+      "audio_url": "https://pdst.fm/e/traffic.megaphone.fm/GLT7286075899.mp3",
+      "pfad": "/v1/episode/ff38dfcefb101b3d8b62400947d0e5bc4e2fbf6f.json",
+      "titel": "2026’s QB Poop-ocalypse, Purdy Vs. Josh, Pittsburgh Vs. Klondike Mike, Minnesota Vs. Suffering, and Guess the Lines With Cousin Sal",
+      "veroeffentlicht": "2026-12-28T08:06:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Analyzing a brutal week of NFL quarterback play, MVP race shifts, and Guess the Lines.",
+      "clips_anzahl": 3,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "95cb80ac-f02e-11f1-911c-9f35d444e167",
       "audio_url": "https://pdst.fm/e/traffic.megaphone.fm/GLT8599856121.mp3",

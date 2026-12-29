@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "TED演讲精选",
   "apple_collection_id": "1852255002",
-  "erzeugt_am": "2026-12-25T15:18:03+00:00",
+  "erzeugt_am": "2026-12-29T20:30:58+00:00",
   "folgen": [
     {
       "guid": "xmly_track_1028038551",
@@ -35,8 +35,8 @@
       "titel": "506 傻瓜无处不在，这里有几个应对之道",
       "veroeffentlicht": "2026-10-24T00:00:00+00:00",
       "clips": false,
-      "kapitel": true,
-      "einzeiler": "探讨如何面对无处不在的愚蠢行为并给出具体应对建议。",
+      "kapitel": false,
+      "einzeiler": "遇到难缠的人怎么聊？约书亚·约翰逊给出三个应对办法。",
       "clips_anzahl": 0,
       "clips_art": null
     },
@@ -95,8 +95,8 @@
       "titel": "485 亿万富翁的问题——以及“真实净资产”榜单的首度登场",
       "veroeffentlicht": "2026-09-16T00:00:00+00:00",
       "clips": false,
-      "kapitel": true,
-      "einzeiler": "探讨亿万富翁的财富分配问题及真实净资产榜单的登场。",
+      "kapitel": false,
+      "einzeiler": "《福布斯》的兰德尔·莱恩首次公布“真实净资产”榜：捐出去的钱也算进身家。",
       "clips_anzahl": 0,
       "clips_art": null
     },

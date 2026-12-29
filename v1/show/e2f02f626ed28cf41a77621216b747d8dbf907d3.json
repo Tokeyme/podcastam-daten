@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "12 Hours Brown Noise",
   "apple_collection_id": "1663636787",
-  "erzeugt_am": "2026-12-25T15:18:03+00:00",
+  "erzeugt_am": "2026-12-29T20:30:58+00:00",
   "folgen": [
     {
       "guid": "50d7ee2f-b5bf-4409-a5db-6b5a1e96f0a1",
@@ -11,8 +11,8 @@
       "titel": "12 Hours Straight Brown Noise (1000Hz) - No Ads, Interruptions, or Loops",
       "veroeffentlicht": "2023-03-30T05:29:17+00:00",
       "clips": false,
-      "kapitel": true,
-      "einzeiler": "Continuous audio recording consisting of spoken phrases repeated over time.",
+      "kapitel": false,
+      "einzeiler": "",
       "clips_anzahl": 0,
       "clips_art": null
     }

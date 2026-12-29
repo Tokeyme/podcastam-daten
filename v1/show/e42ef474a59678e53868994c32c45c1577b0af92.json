@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Up First from NPR",
   "apple_collection_id": "1222114325",
-  "erzeugt_am": "2026-12-25T15:18:03+00:00",
+  "erzeugt_am": "2026-12-29T20:30:58+00:00",
   "folgen": [
+    {
+      "guid": "9baea452-0999-4ba0-ba20-62a095ea7371",
+      "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/6ee36f8f-9d69-4291-aae7-27b45399e1bd/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=6ee36f8f-9d69-4291-aae7-27b45399e1bd&feed=HMwRVgVt&t=podcast&e=nx-s1-6093823&p=510318&d=885&size=14163008",
+      "pfad": "/v1/episode/28d353746386df23eb121e1f1c56710420e0673f.json",
+      "titel": "Strikes in Cuba, Charges Against Megaspeed, Israel’s Violent Protests",
+      "veroeffentlicht": "2026-12-28T10:41:02+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "U.S. airstrikes in Cuba, charges against Megaspeed, and violent protests in Israel.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "2e74848d-50a5-4d95-a909-621509c13b82",
       "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/2d486652-f6bd-4a4d-a244-277929e41478/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=2d486652-f6bd-4a4d-a244-277929e41478&feed=HMwRVgVt&t=podcast&e=nx-s1-6091106&p=510318&d=735&size=11769775",

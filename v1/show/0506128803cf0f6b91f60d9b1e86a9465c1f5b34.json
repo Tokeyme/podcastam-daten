@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Crime Junkie",
   "apple_collection_id": "1322200189",
-  "erzeugt_am": "2026-12-25T15:18:03+00:00",
+  "erzeugt_am": "2026-12-29T20:30:58+00:00",
   "folgen": [
+    {
+      "guid": "a8691688-2c1d-4eda-8b98-b102944015c9",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/rsv.simplecastaudio.com/ec74d48c-cbf1-4764-923e-7d584dce50fa/episodes/453ec243-6ec5-4e65-ae13-9a26ffec804c/audio/128/default.mp3?aid=rss_feed&awCollectionId=ec74d48c-cbf1-4764-923e-7d584dce50fa&awEpisodeId=453ec243-6ec5-4e65-ae13-9a26ffec804c&feed=qm_9xx0g",
+      "pfad": "/v1/episode/4fb4eec00a8dac4c0cda88153b4a7353049b2153.json",
+      "titel": "MURDERED: Cathy Swartz",
+      "veroeffentlicht": "2026-12-28T08:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Decades after a brutal murder in Michigan, genetic genealogy unmasks a hidden killer.",
+      "clips_anzahl": 3,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "95ba6a2e-9cac-4501-9b86-f5ed63c8ee78",
       "audio_url": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/rsv.simplecastaudio.com/ec74d48c-cbf1-4764-923e-7d584dce50fa/episodes/53326a55-f03d-43ce-9bca-6292c1ec9cf7/audio/128/default.mp3?aid=rss_feed&awCollectionId=ec74d48c-cbf1-4764-923e-7d584dce50fa&awEpisodeId=53326a55-f03d-43ce-9bca-6292c1ec9cf7&feed=qm_9xx0g",

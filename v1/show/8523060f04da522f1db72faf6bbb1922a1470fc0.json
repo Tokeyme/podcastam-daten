@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "重度失眠一分钟快速深度入睡【3D大自然催眠曲】",
   "apple_collection_id": "1896478453",
-  "erzeugt_am": "2026-12-25T15:18:03+00:00",
+  "erzeugt_am": "2026-12-29T20:30:58+00:00",
   "folgen": [
     {
       "guid": "xmly_track_962012334",
@@ -10,11 +10,11 @@
       "pfad": "/v1/episode/82cfc96fc3b507b2e8676ecc8f0f4e526dbd4a2c.json",
       "titel": "冥想减压催眠音乐令人放松的氛围音乐用于深度睡眠改善失眠",
       "veroeffentlicht": "2026-03-11T11:30:00+00:00",
-      "clips": true,
-      "kapitel": true,
+      "clips": false,
+      "kapitel": false,
       "einzeiler": "冥想减压催眠音乐带来放松氛围，帮助深度睡眠和改善失眠。",
-      "clips_anzahl": 5,
-      "clips_art": "aac"
+      "clips_anzahl": 0,
+      "clips_art": null
     }
   ]
 }

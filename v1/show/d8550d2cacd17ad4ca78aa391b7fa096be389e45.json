@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Was jetzt?",
   "apple_collection_id": "1279335230",
-  "erzeugt_am": "2026-12-25T15:18:03+00:00",
+  "erzeugt_am": "2026-12-29T20:30:58+00:00",
   "folgen": [
+    {
+      "guid": "1ea52aae-ff8a-4740-8eb6-93f1c8eb41e0",
+      "audio_url": "https://zeitonline.simplecastaudio.com/b4b9795f-4b37-4d4f-bbfe-62b735703af8/episodes/f7e8905a-f7ce-4efa-9706-55974d53bac2/audio/128/default.mp3?aid=rss_feed&awCollectionId=b4b9795f-4b37-4d4f-bbfe-62b735703af8&awEpisodeId=f7e8905a-f7ce-4efa-9706-55974d53bac2&feed=Xtqjn37O",
+      "pfad": "/v1/episode/29fcb8b11001495b48b33600d575af7fb27ec8b1.json",
+      "titel": "US-Militär hat Kuba angegriffen",
+      "veroeffentlicht": "2026-12-28T11:20:06+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "US-Angriff auf Kuba, Präsidentenwahl in Serbien und Hauseinsturz in Leverkusen",
+      "clips_anzahl": 3,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "fffe078a-bef0-417b-8644-fcf926cf9dba",
       "audio_url": "https://zeitonline.simplecastaudio.com/b4b9795f-4b37-4d4f-bbfe-62b735703af8/episodes/10838b8b-9954-416a-90e9-5045539126b2/audio/128/default.mp3?aid=rss_feed&awCollectionId=b4b9795f-4b37-4d4f-bbfe-62b735703af8&awEpisodeId=10838b8b-9954-416a-90e9-5045539126b2&feed=Xtqjn37O",
@@ -397,7 +409,7 @@
       "clips": true,
       "kapitel": true,
       "einzeiler": "Warum viele Unternehmer von Merz enttäuscht sind und was sich bei der Mammografie ändert",
-      "clips_anzahl": 1,
+      "clips_anzahl": 5,
       "clips_art": "mp3"
     },
     {

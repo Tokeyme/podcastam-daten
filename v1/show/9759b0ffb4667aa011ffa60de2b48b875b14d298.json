@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "张晓峰｜财经随心说",
   "apple_collection_id": "1438338076",
-  "erzeugt_am": "2026-12-25T15:18:03+00:00",
+  "erzeugt_am": "2026-12-29T20:30:58+00:00",
   "folgen": [
     {
       "guid": "xmly_track_958815263",
@@ -10,11 +10,11 @@
       "pfad": "/v1/episode/920768c8d699ba029a1b2010f1a72a1f14685f33.json",
       "titel": "河南平顶山打人事件，儿子儿媳当代难得的孝道典范",
       "veroeffentlicht": "2026-02-25T01:34:55+00:00",
-      "clips": true,
-      "kapitel": true,
+      "clips": false,
+      "kapitel": false,
       "einzeiler": "探讨河南平顶山打人事件及家庭孝道伦理",
-      "clips_anzahl": 1,
-      "clips_art": "aac"
+      "clips_anzahl": 0,
+      "clips_art": null
     }
   ]
 }

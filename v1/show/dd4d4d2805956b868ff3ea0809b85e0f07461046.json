@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "{ungeskriptet} - Der Meinungsfreiheit verpflichtet.",
   "apple_collection_id": "1623077169",
-  "erzeugt_am": "2026-12-25T15:18:03+00:00",
+  "erzeugt_am": "2026-12-29T20:30:58+00:00",
   "folgen": [
+    {
+      "guid": "26ebc2e8-ff86-11f1-b1bc-c39981c09b18",
+      "audio_url": "https://traffic.megaphone.fm/UNGESKRIPTETMEDIAGMBH2562761018.mp3",
+      "pfad": "/v1/episode/baf3437ff7c103964932a4fe3582ff6ac7724b66.json",
+      "titel": "#369 - Die Medien wollen, dass ihr uns hasst (Muslima)",
+      "veroeffentlicht": "2026-12-28T17:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Khola Maryam Hübsch über Islam, Scharia, Kopftuch und Medienkritik",
+      "clips_anzahl": 3,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "c56b0fc0-feb7-11f1-8259-0345b411b828",
       "audio_url": "https://traffic.megaphone.fm/UNGESKRIPTETMEDIAGMBH4249526895.mp3",

@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "The Rest Is History",
   "apple_collection_id": "1537788786",
-  "erzeugt_am": "2026-12-25T15:18:03+00:00",
+  "erzeugt_am": "2026-12-29T20:30:58+00:00",
   "folgen": [
+    {
+      "guid": "ad6bb95a-02c8-11f2-9d72-3f11f44098ed",
+      "audio_url": "https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT8031745521.mp3",
+      "pfad": "/v1/episode/926c84260d1df111ae4dce92970e7e4e95bd3908.json",
+      "titel": "ARCHIVE: Cuba, America, and JFK",
+      "veroeffentlicht": "2026-12-28T14:15:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "John F. Kennedy's rise, his presidency and the road to Dallas",
+      "clips_anzahl": 5,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "586b56bc-fa2c-11f1-a09c-1b308880c378",
       "audio_url": "https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT5324485815.mp3",

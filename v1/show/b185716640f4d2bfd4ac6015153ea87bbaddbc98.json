@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Hotel Matze",
   "apple_collection_id": "1168045239",
-  "erzeugt_am": "2026-12-25T15:18:03+00:00",
+  "erzeugt_am": "2026-12-29T20:30:58+00:00",
   "folgen": [
+    {
+      "guid": "c6e41478c90a368b7adaa44ac4b3ba2f",
+      "audio_url": "https://audio.podigee-cdn.net/2688436-m-7558d9deb3036f30083370ceee00e657.mp3?source=feed",
+      "pfad": "/v1/episode/c046565998a702da5a6285d0a9cc2c6c4e2b0625.json",
+      "titel": "Astrologin Kirsten Hanser – Was erwartet dein Sternzeichen 2027?",
+      "veroeffentlicht": "2026-12-27T05:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Der Blick auf das Jahr 2027 und die Welt der Astrologie mit Kirsten Hanser",
+      "clips_anzahl": 5,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "ed8e006979b6968ef6966b8365dc75ad",
       "audio_url": "https://audio.podigee-cdn.net/2688128-m-bcdf912e476c3fbcbeedf348cb360616.mp3?source=feed",

@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Apokalypse & Filterkaffee",
   "apple_collection_id": "1505993848",
-  "erzeugt_am": "2026-12-25T15:18:03+00:00",
+  "erzeugt_am": "2026-12-29T20:30:58+00:00",
   "folgen": [
+    {
+      "guid": "5957b9587775d8b505c212fd52c6b635",
+      "audio_url": "https://audio.podigee-cdn.net/2683604-m-80a823d6036702bb4d374e421aee5b91.mp3?source=feed",
+      "pfad": "/v1/episode/6844b8640722f58accc686f1174a78ca71507e1d.json",
+      "titel": "Grand Theft GroKo: Crashout 2026 (der politische Jahresrückblick mit M‘Barek, Pollmer und Feldenkirchen",
+      "veroeffentlicht": "2026-12-28T04:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Politischer Jahresrückblick mit Micky Beisenherz, M'Barek, Pollmer und Feldenkirchen",
+      "clips_anzahl": 4,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "2894019b5f3a333c789c1e599c3c0d7f",
       "audio_url": "https://audio.podigee-cdn.net/2687967-m-e72b1effe21c97fa0b88a4a822797b04.mp3?source=feed",

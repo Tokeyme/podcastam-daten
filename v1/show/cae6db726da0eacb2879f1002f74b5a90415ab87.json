@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Mit den Waffeln einer Frau",
   "apple_collection_id": "1481054140",
-  "erzeugt_am": "2026-12-25T15:18:03+00:00",
+  "erzeugt_am": "2026-12-29T20:30:58+00:00",
   "folgen": [
+    {
+      "guid": "2d4100022c90bae30257022c6cee81c9",
+      "audio_url": "https://audio.podigee-cdn.net/2681653-m-ab733eeaf4afed793fda04bcb9cddd24.mp3?source=feed",
+      "pfad": "/v1/episode/6a7fb11668850f5289f3fff1ea693efb89da0ed0.json",
+      "titel": "Winterspezial: Sexologin Katrin Hinrichs",
+      "veroeffentlicht": "2026-12-28T05:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Sexologin Katrin Hinrichs über Lust und Leistungsdruck in langen Beziehungen",
+      "clips_anzahl": 5,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "913399dafd2a914ee43cde4ee29ea08d",
       "audio_url": "https://audio.podigee-cdn.net/2641528-m-1d856725473537fc0d4315f4f796e91d.mp3?source=feed",

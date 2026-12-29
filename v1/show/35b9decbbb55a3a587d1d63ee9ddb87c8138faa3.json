@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "睡眠花园|多巴胺分泌 轻松入睡 音乐助眠 提升专注力",
   "apple_collection_id": "1616584717",
-  "erzeugt_am": "2026-12-25T15:18:03+00:00",
+  "erzeugt_am": "2026-12-29T20:30:58+00:00",
   "folgen": [
     {
       "guid": "xmly_track_514021431",
@@ -10,11 +10,11 @@
       "pfad": "/v1/episode/bd8c19ffe7de3b20b13912ddd5fa2e37f4743308.json",
       "titel": "助眠音乐-有助于长期失眠者心灵放松十秒入睡",
       "veroeffentlicht": "2022-03-23T13:46:03+00:00",
-      "clips": true,
-      "kapitel": true,
-      "einzeiler": "助眠音乐与李宗盛作品相关音频内容",
-      "clips_anzahl": 5,
-      "clips_art": "aac"
+      "clips": false,
+      "kapitel": false,
+      "einzeiler": "",
+      "clips_anzahl": 0,
+      "clips_art": null
     }
   ]
 }

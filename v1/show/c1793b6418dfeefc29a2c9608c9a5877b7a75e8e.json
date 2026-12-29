@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Streitkräfte und Strategien",
   "apple_collection_id": "252792204",
-  "erzeugt_am": "2026-12-25T15:18:03+00:00",
+  "erzeugt_am": "2026-12-29T20:30:58+00:00",
   "folgen": [
+    {
+      "guid": "2595A82C02E311F276EDD4F5EF86AF40",
+      "audio_url": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1228/AU-20261228-1753-1000.mp3",
+      "pfad": "/v1/episode/9488cf293e72b40c9c27467aa67fa0203f6ae5e3.json",
+      "titel": "Warum Trump Kuba angreift (Sonderfolge)",
+      "veroeffentlicht": "2026-12-28T17:55:00+01:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "USA bombardieren militärische Anlagen auf Kuba - eine Analyse der Hintergründe",
+      "clips_anzahl": 5,
+      "clips_art": "mp3"
+    },
     {
       "guid": "8E5AEEE6FB0211F17FEDD4F5EF86AF40",
       "audio_url": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1218/AU-20261218-1623-1900.mp3",

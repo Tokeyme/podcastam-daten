@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "BBC 随身英语",
   "apple_collection_id": "1813149436",
-  "erzeugt_am": "2026-12-25T15:18:03+00:00",
+  "erzeugt_am": "2026-12-29T20:30:58+00:00",
   "folgen": [
     {
       "guid": "xmly_track_1028075076",
@@ -11,8 +11,8 @@
       "titel": "260817-Which English accent is the oldest? 哪一种英语口音历史最悠久？",
       "veroeffentlicht": "2026-10-27T14:31:34+00:00",
       "clips": false,
-      "kapitel": true,
-      "einzeiler": "探讨哪一种英语口音历史最悠久。",
+      "kapitel": false,
+      "einzeiler": "哪一种英语口音历史最悠久？线索从东英吉利一路指向英格兰北部。",
       "clips_anzahl": 0,
       "clips_art": null
     },
@@ -35,8 +35,8 @@
       "titel": "150720-Digital detox for children 给孩子们进行电子产品排毒",
       "veroeffentlicht": "2026-01-16T14:00:29+00:00",
       "clips": false,
-      "kapitel": true,
-      "einzeiler": "探讨儿童电子产品排毒与数字设备使用的影响。",
+      "kapitel": false,
+      "einzeiler": "一周不碰电子产品，孩子们受得了吗？英国一所学校做了尝试。",
       "clips_anzahl": 0,
       "clips_art": null
     }

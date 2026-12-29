@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Morbid",
   "apple_collection_id": "1379959217",
-  "erzeugt_am": "2026-12-25T15:18:03+00:00",
+  "erzeugt_am": "2026-12-29T20:30:58+00:00",
   "folgen": [
+    {
+      "guid": "f657de66-b42a-4844-bb5c-0bff94d9cf87",
+      "audio_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/d4d5c1a0-121c-450d-8aed-1ebd2f4dddf0/episodes/98e576ba-9304-4116-ae49-6bf7d178f628/audio/128/default.mp3?aid=rss_feed&awCollectionId=d4d5c1a0-121c-450d-8aed-1ebd2f4dddf0&awEpisodeId=98e576ba-9304-4116-ae49-6bf7d178f628&feed=ohmVlJZQ",
+      "pfad": "/v1/episode/a4b64086a5afce11fb2d0a353d4bc29d7b1a1903.json",
+      "titel": "Episode Revisit: The Hartford Circus Fire",
+      "veroeffentlicht": "2026-12-28T08:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "The tragic 1944 Hartford Circus Fire and the decades-long search for answers",
+      "clips_anzahl": 5,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "7f0c1cbd-8610-4e72-b592-3645f7b97acd",
       "audio_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/d4d5c1a0-121c-450d-8aed-1ebd2f4dddf0/episodes/7b52ec0e-96f6-4b75-863b-48c10bf948cd/audio/128/default.mp3?aid=rss_feed&awCollectionId=d4d5c1a0-121c-450d-8aed-1ebd2f4dddf0&awEpisodeId=7b52ec0e-96f6-4b75-863b-48c10bf948cd&feed=ohmVlJZQ",

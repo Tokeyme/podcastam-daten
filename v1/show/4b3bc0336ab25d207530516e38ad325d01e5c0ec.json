@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "文化有限",
   "apple_collection_id": "1482731836",
-  "erzeugt_am": "2026-12-25T15:18:03+00:00",
+  "erzeugt_am": "2026-12-29T20:30:58+00:00",
   "folgen": [
+    {
+      "guid": "xmly_track_1044196991",
+      "audio_url": "https://tk.wavpub.com/WPTK_GZ2Cka8XI3XvQGTl.m4a",
+      "pfad": "/v1/episode/7681c1307798a0695215c94888d84b170ae1212b.json",
+      "titel": "Vol.367 异类：天才为什么总是扎堆出现？",
+      "veroeffentlicht": "2026-12-29T07:00:00+08:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "探讨非凡成就背后的天赋、努力、运气、家庭及时代机遇",
+      "clips_anzahl": 4,
+      "clips_art": "aac"
+    },
     {
       "guid": "xmly_track_1042987975",
       "audio_url": "https://tk.wavpub.com/WPTK_l6KGROAQJLOxBS2D.m4a",

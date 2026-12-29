@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "The Daily",
   "apple_collection_id": "1200361736",
-  "erzeugt_am": "2026-12-25T15:18:03+00:00",
+  "erzeugt_am": "2026-12-29T20:30:58+00:00",
   "folgen": [
+    {
+      "guid": "b8a3f49b-8e0a-4215-8392-56d67311f76b",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/0447c9a5-997b-43fd-aab5-d385955557a1/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=0447c9a5-997b-43fd-aab5-d385955557a1&feed=Sl5CSM3S",
+      "pfad": "/v1/episode/e1c4057edaf1073b52196c6e8d177769d8fcae0c.json",
+      "titel": "The 30 Greatest Living American Songwriters (Encore)",
+      "veroeffentlicht": "2026-12-28T11:16:28+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "How a massive New York Times project picked the 30 greatest living American songwriters.",
+      "clips_anzahl": 4,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "700b23c2-18b4-4da7-8a7b-86bc0f261799",
       "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/a536a017-8cfe-4f6f-981e-890e7e863d0c/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=a536a017-8cfe-4f6f-981e-890e7e863d0c&feed=Sl5CSM3S",

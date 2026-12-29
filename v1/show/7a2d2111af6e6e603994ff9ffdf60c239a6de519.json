@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "深度睡眠|专业催眠曲音乐",
   "apple_collection_id": "1617098281",
-  "erzeugt_am": "2026-12-25T15:18:03+00:00",
+  "erzeugt_am": "2026-12-29T20:30:58+00:00",
   "folgen": [
     {
       "guid": "xmly_track_514018953",
@@ -10,11 +10,11 @@
       "pfad": "/v1/episode/93fa18dbeafcd8d1ae079fe2f0c5bf2ca23fb07e.json",
       "titel": "最放松的禅味竹笛音乐-冥想、治愈、睡眠、宁静",
       "veroeffentlicht": "2022-03-23T13:41:54+00:00",
-      "clips": true,
+      "clips": false,
       "kapitel": true,
       "einzeiler": "放松身心的禅味竹笛音乐，带来冥想、治愈与宁静。",
-      "clips_anzahl": 5,
-      "clips_art": "aac"
+      "clips_anzahl": 0,
+      "clips_art": null
     }
   ]
 }
