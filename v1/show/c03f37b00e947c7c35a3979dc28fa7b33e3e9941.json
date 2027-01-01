@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Stuff You Should Know",
   "apple_collection_id": "278981407",
-  "erzeugt_am": "2027-01-01T02:47:51+00:00",
+  "erzeugt_am": "2027-01-01T19:29:43+00:00",
   "folgen": [
+    {
+      "guid": "ce344d4e-5833-4ce4-8de3-b5210133792a",
+      "audio_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/ce344d4e-5833-4ce4-8de3-b5210133792a/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+      "pfad": "/v1/episode/32750f4edfcac64cb8f8b40eb9a7646633f22983.json",
+      "titel": "How Ideas Spread",
+      "veroeffentlicht": "2026-12-29T10:00:00+00:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "How information, trends, and beliefs travel through societies and take root.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "26df8c48-ac0e-495e-9ff9-b52a00360a47",
       "audio_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/26df8c48-ac0e-495e-9ff9-b52a00360a47/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
@@ -96,7 +108,7 @@
       "veroeffentlicht": "2026-08-22T09:00:00+00:00",
       "clips": true,
       "kapitel": true,
-      "einzeiler": "A deep dive into the science, symptoms, and history of the chronic sleep disorder…",
+      "einzeiler": "The science, symptoms, and history of narcolepsy, a chronic sleep disorder",
       "clips_anzahl": 5,
       "clips_art": "mp3_suche"
     },

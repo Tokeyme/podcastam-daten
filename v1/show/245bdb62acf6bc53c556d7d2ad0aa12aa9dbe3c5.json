@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "The Daily",
   "apple_collection_id": "1200361736",
-  "erzeugt_am": "2027-01-01T02:47:51+00:00",
+  "erzeugt_am": "2027-01-01T19:29:43+00:00",
   "folgen": [
     {
       "guid": "0b63569c-6ff2-413c-8ef3-2af4a508137c",
@@ -14,6 +14,18 @@
       "kapitel": false,
       "einzeiler": "The nearly 1,000-year-old Bayeux Tapestry makes its historic first-ever return to Britain.",
       "clips_anzahl": 5,
+      "clips_art": "mp3_suche"
+    },
+    {
+      "guid": "96964d69-b9c6-455d-87f6-58fe7b5256f3",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/436e4766-d350-49aa-95e6-15472cd3602e/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=436e4766-d350-49aa-95e6-15472cd3602e&feed=Sl5CSM3S",
+      "pfad": "/v1/episode/a03fb657a2bb5c15fa958085355d9433d6554e54.json",
+      "titel": "The U.S. Attack on Cuba",
+      "veroeffentlicht": "2026-12-29T10:45:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Eric Schmitt of The New York Times on why the U.S. struck Cuba and what may come next",
+      "clips_anzahl": 4,
       "clips_art": "mp3_suche"
     },
     {
@@ -144,7 +156,7 @@
       "veroeffentlicht": "2026-11-14T11:00:00+00:00",
       "clips": true,
       "kapitel": false,
-      "einzeiler": "Olivia Wilde on surviving a tabloid storm, embracing aging, and returning to the…",
+      "einzeiler": "Olivia Wilde on surviving a tabloid storm, turning 40, and her pivot to directing",
       "clips_anzahl": 4,
       "clips_art": "mp3_suche"
     },
@@ -156,7 +168,7 @@
       "veroeffentlicht": "2026-11-13T10:45:00+00:00",
       "clips": true,
       "kapitel": false,
-      "einzeiler": "Gadi Eisenkot is trying to form an Israeli government, but every coalition path is…",
+      "einzeiler": "Gadi Eisenkot has weeks to form an Israeli government, and every path has obstacles",
       "clips_anzahl": 5,
       "clips_art": "mp3_suche"
     },
@@ -216,7 +228,7 @@
       "veroeffentlicht": "2026-11-07T11:00:00+00:00",
       "clips": false,
       "kapitel": false,
-      "einzeiler": "An investigation into the viral fights and high-stakes hustles of New York's Diamond…",
+      "einzeiler": "Sarah Koenig investigates the viral fights and hustles of New York's Diamond District",
       "clips_anzahl": 0,
       "clips_art": null
     },
@@ -300,7 +312,7 @@
       "veroeffentlicht": "2026-10-31T10:00:00+00:00",
       "clips": true,
       "kapitel": false,
-      "einzeiler": "Filmmaker Martin McDonagh on political subversion, punk roots and his film Wild Horse…",
+      "einzeiler": "Filmmaker Martin McDonagh on politics, punk roots, and his film Wild Horse Nine",
       "clips_anzahl": 5,
       "clips_art": "mp3_suche"
     },
@@ -324,7 +336,7 @@
       "veroeffentlicht": "2026-10-27T09:53:32+00:00",
       "clips": true,
       "kapitel": false,
-      "einzeiler": "The first federal terrorism prosecution of American protesters raises alarming legal…",
+      "einzeiler": "The first federal terrorism case against American protesters raises legal alarms",
       "clips_anzahl": 3,
       "clips_art": "mp3_suche"
     },

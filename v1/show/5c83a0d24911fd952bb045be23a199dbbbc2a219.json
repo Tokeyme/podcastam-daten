@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "故事FM",
   "apple_collection_id": "1256399960",
-  "erzeugt_am": "2027-01-01T02:47:51+00:00",
+  "erzeugt_am": "2027-01-01T19:29:43+00:00",
   "folgen": [
+    {
+      "guid": "4653d91d-a4b9-4917-a34c-932c93ef5f3c",
+      "audio_url": "https://tk.wavpub.com/WPTK_UmGeHo8mO4wISzKz-4a4712c44f12.m4a",
+      "pfad": "/v1/episode/86e2a48fe07906aa85cf015e7164d7856a113af4.json",
+      "titel": "E922.为了让孩子留在身边，我攒了八年积分",
+      "veroeffentlicht": "2026-12-29T19:55:11+08:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "打工家庭历时多年通过积分入学，终于让孩子在大城市实现团聚。",
+      "clips_anzahl": 4,
+      "clips_art": "aac"
+    },
     {
       "guid": "56b140c6-0497-4c61-b9f3-8ce2cac83ea4",
       "audio_url": "https://tk.wavpub.com/WPTK_Pd2U3hPRnaNFWOo8.m4a",
@@ -133,7 +145,7 @@
       "clips": true,
       "kapitel": true,
       "einzeiler": "探讨两德统一后史塔西档案的解密、社会转型正义及持续存在的东西部心理隔阂。",
-      "clips_anzahl": 3,
+      "clips_anzahl": 5,
       "clips_art": "mp3"
     },
     {

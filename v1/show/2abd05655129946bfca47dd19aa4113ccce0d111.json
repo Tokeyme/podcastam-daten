@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "The Rest Is History",
   "apple_collection_id": "1537788786",
-  "erzeugt_am": "2027-01-01T02:47:51+00:00",
+  "erzeugt_am": "2027-01-01T19:29:43+00:00",
   "folgen": [
+    {
+      "guid": "60e3b4e6-fa2d-11f1-a2f8-57c60b433013",
+      "audio_url": "https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT8693125244.mp3",
+      "pfad": "/v1/episode/e127e7178f2ca986efe8683a74eae7170c0e6fd7.json",
+      "titel": "736. Dickens: Sex and A Secret Scandal (Part 4)",
+      "veroeffentlicht": "2026-12-31T00:05:00+00:00",
+      "clips": false,
+      "kapitel": false,
+      "einzeiler": "Charles Dickens's later life, massive success, turbulent marriage, and secret affair.",
+      "clips_anzahl": 0,
+      "clips_art": null
+    },
     {
       "guid": "ad6bb95a-02c8-11f2-9d72-3f11f44098ed",
       "audio_url": "https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT8031745521.mp3",

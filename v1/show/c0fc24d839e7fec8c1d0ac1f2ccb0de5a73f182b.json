@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "The Joe Rogan Experience",
   "apple_collection_id": "360084272",
-  "erzeugt_am": "2027-01-01T02:47:51+00:00",
+  "erzeugt_am": "2027-01-01T19:29:43+00:00",
   "folgen": [
     {
       "guid": "b626661a-04af-11f2-9cea-63ca4e4bd817",
@@ -14,6 +14,18 @@
       "kapitel": false,
       "einzeiler": "Comedian Brian Simpson joins Joe Rogan to discuss warp drives, wildlife and tech.",
       "clips_anzahl": 4,
+      "clips_art": "mp3_suche"
+    },
+    {
+      "guid": "cb9c837a-0320-11f2-ad3c-075590be1dc5",
+      "audio_url": "https://traffic.megaphone.fm/GLT8908141753.mp3",
+      "pfad": "/v1/episode/301c1f8d98d9a61f0cb83b5ce6d197300e02d4e1.json",
+      "titel": "#2602 - Brian Cory Dobbs",
+      "veroeffentlicht": "2026-12-29T18:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Filmmaker Brian Cory Dobbs makes the case for ancient life and ruins on Mars",
+      "clips_anzahl": 1,
       "clips_art": "mp3_suche"
     },
     {
@@ -84,7 +96,7 @@
       "veroeffentlicht": "2026-11-13T18:30:00+00:00",
       "clips": true,
       "kapitel": false,
-      "einzeiler": "Joe Rogan, Shane Gillis and Ari Shaffir discuss comedy struggles, history, and pop…",
+      "einzeiler": "Joe Rogan, Shane Gillis, Mark Normand, and Ari Shaffir on comedy, history, and fame",
       "clips_anzahl": 1,
       "clips_art": "mp3_suche"
     },
@@ -144,7 +156,7 @@
       "veroeffentlicht": "2026-11-05T18:00:00+00:00",
       "clips": true,
       "kapitel": false,
-      "einzeiler": "Anthropologist Gregory Forth discusses the evidence for Homo floresiensis and local…",
+      "einzeiler": "Anthropologist Gregory Forth on Homo floresiensis and local accounts of small hominids",
       "clips_anzahl": 4,
       "clips_art": "mp3_suche"
     },
@@ -168,7 +180,7 @@
       "veroeffentlicht": "2026-10-31T17:00:00+00:00",
       "clips": true,
       "kapitel": false,
-      "einzeiler": "Francis Foster and Konstantin Kisin discuss geopolitics, AI, and the nature of human…",
+      "einzeiler": "Francis Foster and Konstantin Kisin on outrage media, AI, and human connection",
       "clips_anzahl": 5,
       "clips_art": "mp3_suche"
     },
@@ -216,7 +228,7 @@
       "veroeffentlicht": "2026-10-20T17:00:00+00:00",
       "clips": true,
       "kapitel": false,
-      "einzeiler": "Endurance athlete Ross Edgley discusses extreme swims, survival challenges, and mental…",
+      "einzeiler": "Endurance athlete Ross Edgley on extreme swims, survival, and mental limits",
       "clips_anzahl": 5,
       "clips_art": "mp3_suche"
     },

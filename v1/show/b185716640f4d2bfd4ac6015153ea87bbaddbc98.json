@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Hotel Matze",
   "apple_collection_id": "1168045239",
-  "erzeugt_am": "2027-01-01T02:47:51+00:00",
+  "erzeugt_am": "2027-01-01T19:29:43+00:00",
   "folgen": [
+    {
+      "guid": "8ba09653c879b5c5b3b739c140e5b7db",
+      "audio_url": "https://audio.podigee-cdn.net/2692432-m-b6914d406d51f2d22c5a75299ada1634.mp3?source=feed",
+      "pfad": "/v1/episode/918ced44acb7beb6cf620c797b281dbfd24e5739.json",
+      "titel": "Eure Lieblingsfolge 2026 – Verhandlungsexperte Matthias Schranner – Was ist die Kunst des Verhandelns?",
+      "veroeffentlicht": "2026-12-30T16:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Matthias Schranner über die Kunst des Verhandelns und das Aushalten von Konflikten",
+      "clips_anzahl": 1,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "c6e41478c90a368b7adaa44ac4b3ba2f",
       "audio_url": "https://audio.podigee-cdn.net/2688436-m-7558d9deb3036f30083370ceee00e657.mp3?source=feed",
@@ -132,7 +144,7 @@
       "veroeffentlicht": "2026-10-16T07:09:16+00:00",
       "clips": true,
       "kapitel": false,
-      "einzeiler": "Christian Schertz über Mediengesetz, den Schutz der Persönlichkeit und Mandate.",
+      "einzeiler": "Christian Schertz über Medienrecht, den Schutz der Persönlichkeit und seine Mandate",
       "clips_anzahl": 5,
       "clips_art": "mp3_suche"
     }

@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "RONZHEIMER.",
   "apple_collection_id": "1700432142",
-  "erzeugt_am": "2027-01-01T02:47:51+00:00",
+  "erzeugt_am": "2027-01-01T19:29:43+00:00",
   "folgen": [
+    {
+      "guid": "166154e0620c94e57d74304e9067f5f2",
+      "audio_url": "https://audio.podigee-cdn.net/2690747-m-65e98b7b9c3aa5aec4c33d7c4913279d.mp3?source=feed",
+      "pfad": "/v1/episode/2f103a9e0d4ba79991a29c24eb0495421481b6a2.json",
+      "titel": "Deutschlands Unterwelt brodelt. Mit Thomas Heise",
+      "veroeffentlicht": "2026-12-31T03:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Thomas Heise über den brutalen Machtkampf und die neue Gewalt in der deutschen Unterwelt",
+      "clips_anzahl": 5,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "b7102cf04f7292054cc221a985dd50a1",
       "audio_url": "https://audio.podigee-cdn.net/2691863-m-30c2d3769bc214e1c9ca8030e15e81af.mp3?source=feed",
@@ -216,7 +228,7 @@
       "veroeffentlicht": "2026-11-09T03:00:00+00:00",
       "clips": true,
       "kapitel": false,
-      "einzeiler": "Hinter Ilse Aigners Kanzler-Nominierung steckt ein Machtkampf.",
+      "einzeiler": "Hinter Ilse Aigners Nominierung zur Bundespräsidentin steckt ein Machtkampf",
       "clips_anzahl": 4,
       "clips_art": "mp3_suche"
     },
@@ -240,7 +252,7 @@
       "veroeffentlicht": "2026-11-07T08:00:00+00:00",
       "clips": true,
       "kapitel": false,
-      "einzeiler": "Hinter dem Stauffenberg-Attentat stand ein breites, zivilmilitärisches…",
+      "einzeiler": "Das breite zivilmilitärische Netzwerk hinter dem Stauffenberg-Attentat",
       "clips_anzahl": 4,
       "clips_art": "mp3_suche"
     },
@@ -252,7 +264,7 @@
       "veroeffentlicht": "2026-11-06T03:00:00+00:00",
       "clips": true,
       "kapitel": false,
-      "einzeiler": "Gregor Gysi über Machtpläne der Linken, scharfe Kritik an der CDU und den Umgang mit AfD",
+      "einzeiler": "Gregor Gysi über Machtpläne der Linken, Kritik an der CDU und den Umgang mit der AfD",
       "clips_anzahl": 3,
       "clips_art": "mp3_suche"
     },

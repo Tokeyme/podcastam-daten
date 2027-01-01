@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "The Bulwark Daily",
   "apple_collection_id": "1447684472",
-  "erzeugt_am": "2027-01-01T02:47:51+00:00",
+  "erzeugt_am": "2027-01-01T19:29:43+00:00",
   "folgen": [
+    {
+      "guid": "audioboom-01a2c88f-3778-72ff-957a-ac547c9a34db",
+      "audio_url": "https://clrtpod.com/m/pscrb.fm/rss/p/prfx.byspotify.com/e/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8999786.mp3?modified=1798661328&sid=5114286&source=rss",
+      "pfad": "/v1/episode/a76c9460eb5c43781c69770c227953de2d202d09.json",
+      "titel": "Marc Polymeropoulos and Dan Le Batard: Cuba Is No Imminent Threat",
+      "veroeffentlicht": "2026-12-30T20:05:58+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Marc Polymeropoulos and Dan Le Batard on Cuba, the state of the CIA and life in Miami",
+      "clips_anzahl": 5,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "audioboom-01a2be13-bd82-78b7-862b-680b4392f83a",
       "audio_url": "https://clrtpod.com/m/pscrb.fm/rss/p/prfx.byspotify.com/e/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8999161.mp3?modified=1798485399&sid=5114286&source=rss",

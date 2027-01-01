@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Alles auf Aktien – Die täglichen Finanzen-News",
   "apple_collection_id": "1549709271",
-  "erzeugt_am": "2027-01-01T02:47:51+00:00",
+  "erzeugt_am": "2027-01-01T19:29:43+00:00",
   "folgen": [
+    {
+      "guid": "5673ceabaeeb184f51d0765cf5ebadec",
+      "audio_url": "https://audio.podigee-cdn.net/2688263-m-19d0672b1ace32e9319d6becaa2364ee.mp3?source=feed",
+      "pfad": "/v1/episode/01a2bad5a663b4b94fbcd5b3334488ad6cf10598.json",
+      "titel": "Die Börsen-Hunde für 2027 und eine Schutz-Option für Euer Depot",
+      "veroeffentlicht": "2026-12-31T03:45:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Rückblick auf das Börsenjahr 2026, die Dividendenstrategie Dogs of the Dow und Anleihen.",
+      "clips_anzahl": 4,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "c8221070334808259585d7e57baff6e8",
       "audio_url": "https://audio.podigee-cdn.net/2683852-m-44c08106abb976d15aa7154c1a6020bf.mp3?source=feed",
@@ -192,7 +204,7 @@
       "veroeffentlicht": "2026-10-31T03:45:00+00:00",
       "clips": true,
       "kapitel": false,
-      "einzeiler": "Rückblick auf eine zweigeteilte Börsenwoche, US-Tech-Rücksetzer und Einblicke in den…",
+      "einzeiler": "Rückblick auf eine zweigeteilte Börsenwoche und Einblicke in den KI-Boom",
       "clips_anzahl": 3,
       "clips_art": "mp3_suche"
     },
@@ -240,7 +252,7 @@
       "veroeffentlicht": "2026-10-23T02:45:00+00:00",
       "clips": true,
       "kapitel": false,
-      "einzeiler": "Meta-Investitionen belasten Tech-Werte, während Apples iPod und Sachdividenden boomen.",
+      "einzeiler": "Meta-Investitionen belasten Tech-Werte; außerdem: 25 Jahre iPod und Sachdividenden",
       "clips_anzahl": 5,
       "clips_art": "mp3_suche"
     },
@@ -252,7 +264,7 @@
       "veroeffentlicht": "2026-10-21T02:45:00+00:00",
       "clips": true,
       "kapitel": false,
-      "einzeiler": "Raketen-Zahlen von SpaceX, KI-Zweifel an der Börse und der Boom von Tonys",
+      "einzeiler": "Raketen-Zahlen von SpaceX, KI-Zweifel an der Börse und der Boom von Tonies",
       "clips_anzahl": 5,
       "clips_art": "mp3_suche"
     },
@@ -264,7 +276,7 @@
       "veroeffentlicht": "2026-10-16T02:45:00+00:00",
       "clips": true,
       "kapitel": false,
-      "einzeiler": "Börsentrubel um KI-Aktien, Schnäppchenjagd im Nasdaq und Regeln für den goldenen…",
+      "einzeiler": "Börsentrubel um KI-Aktien, Schnäppchenjagd im Nasdaq und Regeln für Abfindungen",
       "clips_anzahl": 5,
       "clips_art": "mp3_suche"
     },

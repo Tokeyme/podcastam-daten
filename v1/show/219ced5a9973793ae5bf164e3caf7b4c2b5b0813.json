@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "Bloodline Banter",
   "apple_collection_id": "1869700162",
-  "erzeugt_am": "2027-01-01T02:47:51+00:00",
+  "erzeugt_am": "2027-01-01T19:29:43+00:00",
   "folgen": [
     {
       "guid": "bloodlinebanter.podbean.com/728c430a-c6ad-3965-bc6a-7dac3cac5897",
@@ -10,11 +10,11 @@
       "pfad": "/v1/episode/538d039d27d0379d9eda6fe5b86125ddf295bcd8.json",
       "titel": "She Hates Sweet Tea.. Get Her OUT",
       "veroeffentlicht": "2026-09-03T05:00:00-05:00",
-      "clips": false,
+      "clips": true,
       "kapitel": true,
       "einzeiler": "Special guest Kirsten joins the hosts to talk food, Texas, and church homecomings.",
-      "clips_anzahl": 0,
-      "clips_art": null
+      "clips_anzahl": 1,
+      "clips_art": "mp3"
     }
   ]
 }

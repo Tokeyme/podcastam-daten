@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "Pardon My Take",
   "apple_collection_id": "1089022756",
-  "erzeugt_am": "2027-01-01T02:47:51+00:00",
+  "erzeugt_am": "2027-01-01T19:29:43+00:00",
   "folgen": [
     {
       "guid": "07844e4a-e609-47fe-9b61-46491f719a71",
@@ -11,8 +11,8 @@
       "titel": "Stavros Halkias, The Clippers Go To Jail, Mt Rushmore Duel, CFB Week 1 + Fyre Fest",
       "veroeffentlicht": "2026-09-04T01:59:10+00:00",
       "clips": false,
-      "kapitel": true,
-      "einzeiler": "College football week one, comedy discussions, and sports updates with Stavros Halkias.",
+      "kapitel": false,
+      "einzeiler": "The Clippers' big penalty, a Mt. Rushmore duel, and comedian Stavros Halkias in studio",
       "clips_anzahl": 0,
       "clips_art": null
     },
@@ -23,8 +23,8 @@
       "titel": "Max Strus, Training Camp Updates, The Dodgers Situation Gets Weirder, Mt Rushmore of Things We Could Master Overnight + Fyre Fest",
       "veroeffentlicht": "2026-08-21T03:45:15+00:00",
       "clips": false,
-      "kapitel": true,
-      "einzeiler": "Max Strus joins the show alongside training camp updates and baseball talk.",
+      "kapitel": false,
+      "einzeiler": "Training camp news, possible trouble for the Dodgers, and NBA player Max Strus",
       "clips_anzahl": 0,
       "clips_art": null
     }

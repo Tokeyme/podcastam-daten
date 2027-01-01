@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "黑猫侦探社",
   "apple_collection_id": "1596363758",
-  "erzeugt_am": "2027-01-01T02:47:51+00:00",
+  "erzeugt_am": "2027-01-01T19:29:43+00:00",
   "folgen": [
+    {
+      "guid": "c1fffa5d-a73a-4cb3-bf44-49a9d77b841c",
+      "audio_url": "https://tk.wavpub.com/WPTK_KBLQjWeuFIzhVbgx.m4a",
+      "pfad": "/v1/episode/ff1febc2fe92606bb54a44dfd3e5c466ac25858a.json",
+      "titel": "咪仔X小伙子：《她的罪名》和私底下的聊天。（S4E29）",
+      "veroeffentlicht": "2026-12-28T00:00:00+08:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "咪仔和小伙子轻松畅聊新书《她的罪名》、生活感悟与播客创作背后的故事。",
+      "clips_anzahl": 5,
+      "clips_art": "aac"
+    },
     {
       "guid": "3bae99a1-f5ad-4571-a2c2-01fdb2e2d45d",
       "audio_url": "https://tk.wavpub.com/WPTK_LssV52RTYyZMma4J.m4a",
@@ -24,7 +36,7 @@
       "veroeffentlicht": "2026-11-10T18:07:45+08:00",
       "clips": true,
       "kapitel": true,
-      "einzeiler": "北卡州军人家庭灭门惨案：历经反转、无罪释放与DNA技术带来的终极审判。",
+      "einzeiler": "北卡州军人家庭三尸命案：历经反转、无罪释放与DNA技术带来的终极审判",
       "clips_anzahl": 3,
       "clips_art": "aac"
     },

@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "{ungeskriptet} - Der Meinungsfreiheit verpflichtet.",
   "apple_collection_id": "1623077169",
-  "erzeugt_am": "2027-01-01T02:47:51+00:00",
+  "erzeugt_am": "2027-01-01T19:29:43+00:00",
   "folgen": [
+    {
+      "guid": "30ac0dee-042f-11f2-ba71-6b52f037fa3c",
+      "audio_url": "https://traffic.megaphone.fm/UNGESKRIPTETMEDIAGMBH8210280413.mp3",
+      "pfad": "/v1/episode/42f42dc6e7e1efe8ecbd98720eae776d3d4912c6.json",
+      "titel": "#370 - 2027: Ich weiß, was passieren wird (Hellseherin)",
+      "veroeffentlicht": "2026-12-30T17:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Hellseherin Birgit Fischer über 2027, Umbrüche in Europa und ihren eigenen Burnout",
+      "clips_anzahl": 5,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "26ebc2e8-ff86-11f1-b1bc-c39981c09b18",
       "audio_url": "https://traffic.megaphone.fm/UNGESKRIPTETMEDIAGMBH2562761018.mp3",
@@ -132,7 +144,7 @@
       "veroeffentlicht": "2026-11-02T17:00:00+00:00",
       "clips": true,
       "kapitel": false,
-      "einzeiler": "Podcast-Host spricht über Vorwürfe, Medienkritik und das Interview mit dem russischen…",
+      "einzeiler": "Der Host über Vorwürfe, Medienkritik und das Interview mit Russlands Botschafter",
       "clips_anzahl": 5,
       "clips_art": "mp3_suche"
     },
@@ -144,7 +156,7 @@
       "veroeffentlicht": "2026-10-31T09:00:00+00:00",
       "clips": true,
       "kapitel": false,
-      "einzeiler": "Genetik statt Umwelt: Warum unsere Veranlagung fast alles im Leben bestimmt",
+      "einzeiler": "Elias Gudwis vertritt die These, dass Gene Menschen stärker prägen als ihr Elternhaus",
       "clips_anzahl": 4,
       "clips_art": "mp3_suche"
     },
@@ -180,7 +192,7 @@
       "veroeffentlicht": "2026-10-19T16:00:00+00:00",
       "clips": true,
       "kapitel": false,
-      "einzeiler": "Wie Easy Glück den Ballermann eroberte und warum sie heute lieber privat und ruhig lebt.",
+      "einzeiler": "Wie Isi Glück den Ballermann eroberte und warum sie heute lieber privat und ruhig lebt.",
       "clips_anzahl": 4,
       "clips_art": "mp3_suche"
     },

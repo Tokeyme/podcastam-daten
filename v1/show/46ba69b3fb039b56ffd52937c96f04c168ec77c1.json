@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "0630 - der News-Podcast",
   "apple_collection_id": "1530957169",
-  "erzeugt_am": "2027-01-01T02:47:51+00:00",
+  "erzeugt_am": "2027-01-01T19:29:43+00:00",
   "folgen": [
+    {
+      "guid": "/a7e0f797adc796abd0e160b859307ec8",
+      "audio_url": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/12/31/b7210245-b26a-4f45-86a1-12da415b0076/b7210245-b26a-4f45-86a1-12da415b0076_MP3-128.mp3",
+      "pfad": "/v1/episode/0be7334a0a64143a15d9c6e07e32b347165071b8.json",
+      "titel": "Erasmus+: Diese Länder sind ab 2027 dabei",
+      "veroeffentlicht": "2026-12-31T14:28:53+00:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "Das Erasmus-Programm wächst: Großbritannien und die Schweiz sind ab 2027 wieder dabei.",
+      "clips_anzahl": 4,
+      "clips_art": "mp3"
+    },
     {
       "guid": "/f1472f0a3f9e57a937b7cfe60a292a75",
       "audio_url": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/12/22/f4ea344e-e6fe-497e-885a-ae802cae9d50/f4ea344e-e6fe-497e-885a-ae802cae9d50_MP3-128.mp3",
@@ -96,7 +108,7 @@
       "veroeffentlicht": "2026-10-16T14:08:32+00:00",
       "clips": true,
       "kapitel": true,
-      "einzeiler": "Jüdische Studierende blockieren AfD-Politiker in Halle und erhalten heftige Morddrohungen.",
+      "einzeiler": "Jüdische Studenten blockieren AfD-Politiker in Halle und erhalten heftige Morddrohungen.",
       "clips_anzahl": 4,
       "clips_art": "mp3"
     },

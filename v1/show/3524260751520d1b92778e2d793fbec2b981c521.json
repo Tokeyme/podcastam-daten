@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "The Pioneer Morning Briefing - Nachrichten aus Politik und Wirtschaft",
   "apple_collection_id": "1428670057",
-  "erzeugt_am": "2027-01-01T02:47:51+00:00",
+  "erzeugt_am": "2027-01-01T19:29:43+00:00",
   "folgen": [
+    {
+      "guid": "fd3054e3fae533f9e4d5534f572014cb",
+      "audio_url": "https://audio.podigee-cdn.net/2693190-m-3bfb4310aaadebdbc252d37896459fa4.mp3?source=feed",
+      "pfad": "/v1/episode/13115f15dbd186e83d5bc8ae22c4666256971e81.json",
+      "titel": "Die 20 Köpfe des Jahres 2026",
+      "veroeffentlicht": "2026-12-31T04:30:00+00:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "Gabor Steingart blickt auf die 20 wichtigsten Persönlichkeiten des Jahres 2026 zurück.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3"
+    },
     {
       "guid": "71888f23e3e6ba832998d7498f8af7f2",
       "audio_url": "https://audio.podigee-cdn.net/2688281-m-4c8deb9377143a40c156cbddbee212c3.mp3?source=feed",
@@ -48,7 +60,7 @@
       "veroeffentlicht": "2026-11-06T04:00:00+00:00",
       "clips": true,
       "kapitel": true,
-      "einzeiler": "Mögliche Kanzlerkandidatur von Ilse Aigner und US-Wahlfolgen im Podcast",
+      "einzeiler": "Ilse Aigner als mögliche Bundespräsidentin und die Folgen der US-Wahl",
       "clips_anzahl": 5,
       "clips_art": "mp3"
     },

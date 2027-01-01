@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Apokalypse & Filterkaffee",
   "apple_collection_id": "1505993848",
-  "erzeugt_am": "2027-01-01T02:47:51+00:00",
+  "erzeugt_am": "2027-01-01T19:29:43+00:00",
   "folgen": [
+    {
+      "guid": "2a1b1caa7450321ae7d69478394f6d38",
+      "audio_url": "https://audio.podigee-cdn.net/2671399-m-4a17d562412474e3fe4e809276277209.mp3?source=feed",
+      "pfad": "/v1/episode/d4461fe2e09154bd63b9bb7bf8a9ee8392396d93.json",
+      "titel": "What the PhuQuoc? (Traumschiff Spezial mit Jakob Lundt)",
+      "veroeffentlicht": "2026-12-31T04:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Micky Beisenherz und Jakob Lundt zerlegen die Traumschiff-Folge aus Vietnam",
+      "clips_anzahl": 5,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "5957b9587775d8b505c212fd52c6b635",
       "audio_url": "https://audio.podigee-cdn.net/2683604-m-80a823d6036702bb4d374e421aee5b91.mp3?source=feed",
@@ -84,7 +96,7 @@
       "veroeffentlicht": "2026-12-16T04:00:00+00:00",
       "clips": true,
       "kapitel": false,
-      "einzeiler": "G20-Gipfel, Sachsen-Anhalt und das EU-Votum zum Verbrenner aus im Podcast",
+      "einzeiler": "G20-Gipfel, Sachsen-Anhalt und das EU-Votum zum Verbrenner-Aus im Podcast",
       "clips_anzahl": 2,
       "clips_art": "mp3_suche"
     },
@@ -228,7 +240,7 @@
       "veroeffentlicht": "2026-11-07T04:01:00+00:00",
       "clips": true,
       "kapitel": false,
-      "einzeiler": "Der Presseclub analysiert die historischen Midterms und Trumps schwere Niederlage in den…",
+      "einzeiler": "Der Presseklub über die Midterms und Trumps schwere Niederlage",
       "clips_anzahl": 3,
       "clips_art": "mp3_suche"
     },
@@ -288,7 +300,7 @@
       "veroeffentlicht": "2026-11-02T04:00:00+00:00",
       "clips": true,
       "kapitel": false,
-      "einzeiler": "Micky Beisenherz und Markus Feldenkirchen besprechen die Nachrichten des Tages.",
+      "einzeiler": "Krawalle nach Jugendprotesten, Streit um Elif Eralp und Spähangriff auf Politiker-Handys",
       "clips_anzahl": 5,
       "clips_art": "mp3_suche"
     },
@@ -324,7 +336,7 @@
       "veroeffentlicht": "2026-10-26T04:00:00+00:00",
       "clips": true,
       "kapitel": false,
-      "einzeiler": "Zeitumstellungsfrust, Kokain-Betrug und Markus Söders manövrierte Kanzlerträume",
+      "einzeiler": "Zeitumstellung, Speisesalz statt Kokain und Markus Söders Schachzug",
       "clips_anzahl": 3,
       "clips_art": "mp3_suche"
     },

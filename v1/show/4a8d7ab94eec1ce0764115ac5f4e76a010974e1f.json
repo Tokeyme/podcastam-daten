@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "All-In with Chamath, Jason, Sacks & Friedberg",
   "apple_collection_id": "1502871393",
-  "erzeugt_am": "2027-01-01T02:47:51+00:00",
+  "erzeugt_am": "2027-01-01T19:29:43+00:00",
   "folgen": [
+    {
+      "guid": "c7643cfc-d503-4b5f-af4d-79f1d56d915d",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E302_Ch.mp3?dest-id=1928300",
+      "pfad": "/v1/episode/b04ae14f3f6fc23400f747ec8ab94060d6fc9ff7.json",
+      "titel": "All-In's 2026 Bestie Awards and Reactions to the US bombing Cuba",
+      "veroeffentlicht": "2026-12-30T20:05:00+00:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "The All-In podcast presents the seventh annual Bestie Awards for 2026.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3"
+    },
     {
       "guid": "5c7ecbc1-3889-43da-bb5e-ae734bf03240",
       "audio_url": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E300_Ch.mp3?dest-id=1928300",
@@ -12,7 +24,7 @@
       "veroeffentlicht": "2026-12-12T01:49:00+00:00",
       "clips": true,
       "kapitel": true,
-      "einzeiler": "Open-source AI surge, regulatory capture by Anthropic, and looming macroeconomic risks",
+      "einzeiler": "The open-source AI surge, Anthropic accused of regulatory capture, and economic risks",
       "clips_anzahl": 3,
       "clips_art": "mp3"
     },
@@ -36,7 +48,7 @@
       "veroeffentlicht": "2026-10-30T21:44:00+00:00",
       "clips": true,
       "kapitel": true,
-      "einzeiler": "Anthropic S-1 filings break records, Google's market drop, and midterm election…",
+      "einzeiler": "Anthropic's S-1 filing, Google's market cap drop, and midterm predictions",
       "clips_anzahl": 4,
       "clips_art": "mp3"
     },

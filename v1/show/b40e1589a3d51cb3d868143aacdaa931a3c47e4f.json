@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "怡楽播客",
   "apple_collection_id": "1523249117",
-  "erzeugt_am": "2027-01-01T02:47:51+00:00",
+  "erzeugt_am": "2027-01-01T19:29:43+00:00",
   "folgen": [
     {
       "guid": "http://cdn.lizhi.fm/audio/2026/12/24/3253104006245618182_hd.mp3",
@@ -14,6 +14,18 @@
       "kapitel": true,
       "einzeiler": "回顾2026年度热词与大事件，盘点生活中的流行语、国际局势和科技变迁。",
       "clips_anzahl": 5,
+      "clips_art": "mp3"
+    },
+    {
+      "guid": "http://cdn.lizhi.fm/audio/2026/12/20/3252480602174681606_hd.mp3",
+      "audio_url": "https://tk.wavpub.com/WPTK_L8gcm5Sf83gWoReh.mp3",
+      "pfad": "/v1/episode/c6dd7aac8ed331d636be0efcfc337129e9a526cf.json",
+      "titel": "996.你翻过来看看我呀",
+      "veroeffentlicht": "2026-12-21T00:05:15+08:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "探讨民间怪谈与离奇经历，涵盖乡镇诡事、深夜办公室遭遇及诡异监控视频。",
+      "clips_anzahl": 3,
       "clips_art": "mp3"
     },
     {

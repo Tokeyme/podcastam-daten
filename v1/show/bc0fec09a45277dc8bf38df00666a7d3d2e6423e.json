@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Fantasy Footballers - Fantasy Football Podcast",
   "apple_collection_id": "917453719",
-  "erzeugt_am": "2027-01-01T02:47:51+00:00",
+  "erzeugt_am": "2027-01-01T19:29:43+00:00",
   "folgen": [
+    {
+      "guid": "ff153753-1316-452a-98bc-58d6e3298cc3",
+      "audio_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/7a686b61-de53-45dc-85c8-4b598a0af518/episodes/fafb1918-cf1e-4b79-90f1-36d50678de6f/audio/128/default.mp3?aid=rss_feed&awCollectionId=7a686b61-de53-45dc-85c8-4b598a0af518&awEpisodeId=fafb1918-cf1e-4b79-90f1-36d50678de6f&feed=sw7PGWfw",
+      "pfad": "/v1/episode/465b3b7d187359cf947a2823425168c15e446987.json",
+      "titel": "Week 17 Waivers + Playoff Miracles, David vs Goliath - Fantasy Football Podcast for 12/29",
+      "veroeffentlicht": "2026-12-29T17:41:52+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Fantasy football waiver wire advice and championship week strategies for week 17.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "0ae43bc2-1584-4a62-ab6c-dfa815d116cc",
       "audio_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/7a686b61-de53-45dc-85c8-4b598a0af518/episodes/1da050d3-2efe-492c-817d-69a1bd8a2dba/audio/128/default.mp3?aid=rss_feed&awCollectionId=7a686b61-de53-45dc-85c8-4b598a0af518&awEpisodeId=1da050d3-2efe-492c-817d-69a1bd8a2dba&feed=sw7PGWfw",
@@ -24,7 +36,7 @@
       "veroeffentlicht": "2026-11-13T17:56:19+00:00",
       "clips": true,
       "kapitel": false,
-      "einzeiler": "Week 10 fantasy football advice, start/sit decisions, injury updates, and matchup…",
+      "einzeiler": "Week 10 start/sit calls, injury updates, and matchup breakdowns",
       "clips_anzahl": 5,
       "clips_art": "mp3_suche"
     },
@@ -96,7 +108,7 @@
       "veroeffentlicht": "2026-10-27T17:31:20+00:00",
       "clips": true,
       "kapitel": false,
-      "einzeiler": "Fantasy football advice for Week 8 waiver wire pickups, trade watch, and quarterback…",
+      "einzeiler": "Week 8 waiver pickups, running back trade watch, and quarterback streamers",
       "clips_anzahl": 4,
       "clips_art": "mp3_suche"
     },
@@ -108,7 +120,7 @@
       "veroeffentlicht": "2026-10-23T17:54:21+00:00",
       "clips": true,
       "kapitel": false,
-      "einzeiler": "The Fantasy Footballers celebrate their 2000th episode with Week 7 matchups and a game…",
+      "einzeiler": "Episode 2000 brings classic quotes, Week 7 matchups, and the Wheel of Shame",
       "clips_anzahl": 5,
       "clips_art": "mp3_suche"
     },
@@ -144,7 +156,7 @@
       "veroeffentlicht": "2026-10-19T17:51:21+00:00",
       "clips": true,
       "kapitel": false,
-      "einzeiler": "Week 6 fantasy football reactions covering top performers, disappointing duds, and…",
+      "einzeiler": "Week 6 fantasy reactions: top performers, disappointing duds, and injuries",
       "clips_anzahl": 5,
       "clips_art": "mp3_suche"
     },
@@ -156,7 +168,7 @@
       "veroeffentlicht": "2026-09-04T17:48:43+00:00",
       "clips": true,
       "kapitel": false,
-      "einzeiler": "Fantasy football experts reveal their top MVP draft picks and league-winning targets for…",
+      "einzeiler": "Fantasy experts reveal their MVP picks and league-winning sleepers for 2026",
       "clips_anzahl": 5,
       "clips_art": "mp3_suche"
     },
@@ -168,7 +180,7 @@
       "veroeffentlicht": "2026-08-20T17:41:29+00:00",
       "clips": false,
       "kapitel": false,
-      "einzeiler": "Fantasy football draft preview covering high-risk bust candidates and major value picks…",
+      "einzeiler": "High-risk fantasy bust candidates and major value picks for 2026 drafts",
       "clips_anzahl": 0,
       "clips_art": null
     }
