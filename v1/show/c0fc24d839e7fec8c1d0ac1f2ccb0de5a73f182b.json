@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "The Joe Rogan Experience",
   "apple_collection_id": "360084272",
-  "erzeugt_am": "2026-12-29T20:30:58+00:00",
+  "erzeugt_am": "2027-01-01T02:47:51+00:00",
   "folgen": [
+    {
+      "guid": "b626661a-04af-11f2-9cea-63ca4e4bd817",
+      "audio_url": "https://traffic.megaphone.fm/GLT2704339099.mp3",
+      "pfad": "/v1/episode/aa299730c0f33d7a1a28e194b4d6a965ec05d791.json",
+      "titel": "#2603 - Brian Simpson",
+      "veroeffentlicht": "2026-12-31T18:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Comedian Brian Simpson joins Joe Rogan to discuss warp drives, wildlife and tech.",
+      "clips_anzahl": 4,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "516cc506-fe6b-11f1-b67e-ffb702629817",
       "audio_url": "https://traffic.megaphone.fm/GLT6683942575.mp3",

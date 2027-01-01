@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "Fresh Air",
   "apple_collection_id": "214089682",
-  "erzeugt_am": "2026-12-29T20:30:58+00:00",
+  "erzeugt_am": "2027-01-01T02:47:51+00:00",
   "folgen": [
+    {
+      "guid": "358993b3-728f-4f90-90ce-77578655a2a5",
+      "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/9b33f7c0-423b-48e6-b5e0-c206cbc8c4d4/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=9b33f7c0-423b-48e6-b5e0-c206cbc8c4d4&feed=jBsBZBHh&t=podcast&e=nx-s1-6089101&p=381444908&d=2702&size=43237944",
+      "pfad": "/v1/episode/9874adfd5bd32ddebb3727914ad39f14661736d9.json",
+      "titel": "Remembering Clint Eastwood",
+      "veroeffentlicht": "2026-12-30T19:06:43+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "Remembering the legendary career of actor and director Clint Eastwood.",
+      "clips_anzahl": 4,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "229640b4-a420-4c83-9e9f-dd6a70b03033",
       "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/44d006ca-747f-4b29-9002-e550feb2a386/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=44d006ca-747f-4b29-9002-e550feb2a386&feed=jBsBZBHh&t=podcast&e=nx-s1-6089091&p=381444908&d=2729&size=43672203",

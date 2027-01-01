@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "The Poisoned Wife",
   "apple_collection_id": "6802159331",
-  "erzeugt_am": "2026-12-29T20:30:58+00:00",
+  "erzeugt_am": "2027-01-01T02:47:51+00:00",
   "folgen": [
     {
       "guid": "23a3d031-2ec1-4e67-8995-b4ac00781f6f",
@@ -10,11 +10,11 @@
       "pfad": "/v1/episode/660451d01b84bc8c93fa5f477f55abf425964720.json",
       "titel": "Episode 2: False Trail",
       "veroeffentlicht": "2026-09-03T06:00:00+00:00",
-      "clips": true,
+      "clips": false,
       "kapitel": true,
       "einzeiler": "Decades after a young mother's poisoning, new questions surround her husband Ray McQueen.",
-      "clips_anzahl": 5,
-      "clips_art": "mp3"
+      "clips_anzahl": 0,
+      "clips_art": null
     },
     {
       "guid": "3f075aff-ef15-410d-b0d6-b4ac006b770a",
@@ -22,11 +22,11 @@
       "pfad": "/v1/episode/43a21854f7eba84a01f6b67e15291afef32f6afc.json",
       "titel": "Episode 1: The Suitcase",
       "veroeffentlicht": "2026-08-20T06:37:12+00:00",
-      "clips": true,
+      "clips": false,
       "kapitel": true,
       "einzeiler": "A box of cold-case files arrives at a newsroom, reigniting a 1986 poisoning investigation.",
-      "clips_anzahl": 4,
-      "clips_art": "mp3"
+      "clips_anzahl": 0,
+      "clips_art": null
     }
   ]
 }

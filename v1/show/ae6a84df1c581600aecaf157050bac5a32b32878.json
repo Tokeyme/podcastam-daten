@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "Cuck My Life Podcast",
   "apple_collection_id": "1741285846",
-  "erzeugt_am": "2026-12-29T20:30:58+00:00",
+  "erzeugt_am": "2027-01-01T02:47:51+00:00",
   "folgen": [
     {
       "guid": "3f639e92-750a-4b88-be58-ca562c857ab6",
@@ -10,11 +10,11 @@
       "pfad": "/v1/episode/e79e7cd967463c8764337eb9805a27afe8c2833a.json",
       "titel": "Ep22: Season 4 Finale",
       "veroeffentlicht": "2026-06-24T10:00:00+00:00",
-      "clips": true,
+      "clips": false,
       "kapitel": true,
       "einzeiler": "The hosts review season four, highlighting memorable guests and cuckolding dynamics.",
-      "clips_anzahl": 5,
-      "clips_art": "aac"
+      "clips_anzahl": 0,
+      "clips_art": null
     }
   ]
 }

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "Rebel Force Radio: Star Wars Podcast",
   "apple_collection_id": "593355728",
-  "erzeugt_am": "2026-12-29T20:30:58+00:00",
+  "erzeugt_am": "2027-01-01T02:47:51+00:00",
   "folgen": [
     {
       "guid": "245553fc-3731-4207-9003-383774ed6215",
@@ -10,11 +10,11 @@
       "pfad": "/v1/episode/de5f1c8ed7f8d42ffba9b18782ed6524db78f864.json",
       "titel": "Celebrating 20 Years of Star Wars Podcasting",
       "veroeffentlicht": "2026-09-04T23:22:00+00:00",
-      "clips": false,
+      "clips": true,
       "kapitel": true,
       "einzeiler": "Reflecting on two decades of Star Wars podcasting with live callers and old memories.",
-      "clips_anzahl": 0,
-      "clips_art": null
+      "clips_anzahl": 5,
+      "clips_art": "mp3"
     }
   ]
 }

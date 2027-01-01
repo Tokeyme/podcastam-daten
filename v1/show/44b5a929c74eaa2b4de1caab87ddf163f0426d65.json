@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "声东击西",
   "apple_collection_id": "1183662640",
-  "erzeugt_am": "2026-12-29T20:30:58+00:00",
+  "erzeugt_am": "2027-01-01T02:47:51+00:00",
   "folgen": [
+    {
+      "guid": "cce02344-3f9a-4d01-80c4-c1d3829e9122",
+      "audio_url": "https://aphid.fireside.fm/d/1437767933/8dd8a56f-9636-415a-8c00-f9ca6778e511/cce02344-3f9a-4d01-80c4-c1d3829e9122.mp3",
+      "pfad": "/v1/episode/be92bb07b5a9128ef24e5639860e8c7511635d4c.json",
+      "titel": "#416 在加速的世界里，重新理解稀缺、连接与「纯过日子」丨2026 年度观察",
+      "veroeffentlicht": "2026-12-31T06:00:00+08:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "在加速的世界里，播客制作人盘点过去一年的洞察，寻找连接与纯过日子的生活。",
+      "clips_anzahl": 4,
+      "clips_art": "mp3"
+    },
     {
       "guid": "82da302d-3c87-4e95-a776-c65737f3ef9f",
       "audio_url": "https://aphid.fireside.fm/d/1437767933/8dd8a56f-9636-415a-8c00-f9ca6778e511/82da302d-3c87-4e95-a776-c65737f3ef9f.mp3",

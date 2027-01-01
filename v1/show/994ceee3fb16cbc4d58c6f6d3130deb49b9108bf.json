@@ -2,7 +2,7 @@
   "schema_version": 1,
   "show": "The Life Scientific",
   "apple_collection_id": "469912037",
-  "erzeugt_am": "2026-12-29T20:30:58+00:00",
+  "erzeugt_am": "2027-01-01T02:47:51+00:00",
   "folgen": [
     {
       "guid": "urn:bbc:podcast:m002vmd6",
@@ -10,11 +10,11 @@
       "pfad": "/v1/episode/4675416217126a41283b7babe76453045bbe5b15.json",
       "titel": "Dean Lomax on discovering ichthyosaurs and defying nay-sayers",
       "veroeffentlicht": "2026-05-26T08:30:00+00:00",
-      "clips": true,
+      "clips": false,
       "kapitel": true,
       "einzeiler": "How a self-taught teenager became a world-leading paleontologist against all odds.",
-      "clips_anzahl": 5,
-      "clips_art": "mp3"
+      "clips_anzahl": 0,
+      "clips_art": null
     }
   ]
 }

@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "The Daily",
   "apple_collection_id": "1200361736",
-  "erzeugt_am": "2026-12-29T20:30:58+00:00",
+  "erzeugt_am": "2027-01-01T02:47:51+00:00",
   "folgen": [
+    {
+      "guid": "0b63569c-6ff2-413c-8ef3-2af4a508137c",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/20a4a5d2-3a2b-4aab-89ee-ea481e83f9bd/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=20a4a5d2-3a2b-4aab-89ee-ea481e83f9bd&feed=Sl5CSM3S",
+      "pfad": "/v1/episode/045050f25303ba1a741fe644218f9b0f9ae28ca8.json",
+      "titel": "How a 1,000-Year-Old Tapestry Took London by Storm (Encore)",
+      "veroeffentlicht": "2026-12-31T11:00:00+00:00",
+      "clips": true,
+      "kapitel": false,
+      "einzeiler": "The nearly 1,000-year-old Bayeux Tapestry makes its historic first-ever return to Britain.",
+      "clips_anzahl": 5,
+      "clips_art": "mp3_suche"
+    },
     {
       "guid": "b8a3f49b-8e0a-4215-8392-56d67311f76b",
       "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/0447c9a5-997b-43fd-aab5-d385955557a1/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=0447c9a5-997b-43fd-aab5-d385955557a1&feed=Sl5CSM3S",

@@ -2,8 +2,20 @@
   "schema_version": 1,
   "show": "发发大王",
   "apple_collection_id": "1468249055",
-  "erzeugt_am": "2026-12-29T20:30:58+00:00",
+  "erzeugt_am": "2027-01-01T02:47:51+00:00",
   "folgen": [
+    {
+      "guid": "xmly_track_1045927912",
+      "audio_url": "https://tk.wavpub.com/WPTK_nsgJScjJTdwCjSyy.m4a",
+      "pfad": "/v1/episode/717b0506f665c360945cf0716915de94fa3c2c02.json",
+      "titel": "434期 - 《赤道人间》：与援非医疗队共度370天",
+      "veroeffentlicht": "2026-12-31T00:10:55+08:00",
+      "clips": true,
+      "kapitel": true,
+      "einzeiler": "对话《赤道人间》作者陆西，讲述与中国援非医疗队共度370天的真实经历",
+      "clips_anzahl": 5,
+      "clips_art": "aac"
+    },
     {
       "guid": "xmly_track_1043661143",
       "audio_url": "https://tk.wavpub.com/WPTK_EkvlQkvoEfdW0ROX.m4a",
